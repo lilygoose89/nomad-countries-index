@@ -129,3 +129,5 @@ details.plan{padding:0}.psum{display:grid;grid-template-columns:44px minmax(160p
 .sliders input[type=range]::-moz-range-thumb{width:28px;height:28px}
 .sliders #vote{width:100%;font-size:1.15rem;padding:16px}
 @media(max-width:800px){.sliders{position:static}}
+
+.sliders #vote{display:block!important;background:#fe5f54;color:#fff;font-weight:600;font-size:1.25rem;padding:18px;margin-top:8px;box-shadow:0 0 0 3px #00272b}
