@@ -1,0 +1,783 @@
+{
+ "lgbtq_equality": {
+  "label": "LGBTQ+ Equality Index (0-100)",
+  "direction": "higher_better",
+  "type": "changeable",
+  "source_name": "Equaldex",
+  "source_url": "https://www.equaldex.com/equality-index",
+  "edition": "Live index as displayed 2026-12-12 (no edition year shown on page)",
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": 66,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 36; Legal Index 63; Public Opinion 70. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "VN": {
+    "value": 52,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 61; Legal Index 51; Public Opinion 53. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "ID": {
+    "value": 13,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 168; Legal Index 14; Public Opinion 11. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "MY": {
+    "value": 17,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 153; Legal Index 7; Public Opinion 27. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "PH": {
+    "value": 54,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 55; Legal Index 49; Public Opinion 59. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "PT": {
+    "value": 77,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 14; Legal Index 94; Public Opinion 60. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "ES": {
+    "value": 83,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 4; Legal Index 100; Public Opinion 66. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "EE": {
+    "value": 58,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 46; Legal Index 72; Public Opinion 44. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "GE": {
+    "value": 30,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 119; Legal Index 46; Public Opinion 13. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "MX": {
+    "value": 70,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 28; Legal Index 86; Public Opinion 55. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "CO": {
+    "value": 70,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 26; Legal Index 92; Public Opinion 49. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   },
+   "CR": {
+    "value": 69,
+    "url": "https://www.equaldex.com/equality-index",
+    "note": "Rank 29; Legal Index 85; Public Opinion 54. Equality Index = average of Legal and Public Opinion indexes, 0-100."
+   }
+  }
+ },
+ "passport_strength": {
+  "label": "Henley Passport Index Rank (Context Only)",
+  "direction": "lower_better",
+  "type": "changeable",
+  "source_name": "Henley Passport Index, via Wikipedia 'Henley Passport Index'",
+  "source_url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+  "edition": "2026 Henley Passport Index (Wikipedia table '2026 rank')",
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": 59,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 76. Context only."
+   },
+   "VN": {
+    "value": 85,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 48. Context only."
+   },
+   "ID": {
+    "value": 64,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 70. Context only."
+   },
+   "MY": {
+    "value": 6,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 183. Context only."
+   },
+   "PH": {
+    "value": 69,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 65. Context only."
+   },
+   "PT": {
+    "value": 5,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 184. Context only."
+   },
+   "ES": {
+    "value": 4,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 185. Context only."
+   },
+   "EE": {
+    "value": 8,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 181. Context only."
+   },
+   "GE": {
+    "value": 41,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 120. Context only."
+   },
+   "MX": {
+    "value": 20,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 156. Context only."
+   },
+   "CO": {
+    "value": 34,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 130. Context only."
+   },
+   "CR": {
+    "value": 24,
+    "url": "https://en.wikipedia.org/wiki/Henley_Passport_Index",
+    "note": "Visa-free destinations 148. Context only."
+   }
+  }
+ },
+ "internet_speed": {
+  "label": "Fixed Broadband Median Download Speed (Mbps)",
+  "direction": "higher_better",
+  "type": "fixed",
+  "source_name": "Speedtest.net (Ookla), via Wikipedia 'List of countries by internet connection speeds'",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+  "edition": "Speedtest.net data for March 2026 (as stated on the Wikipedia page)",
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": 279.65,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 14 in the Wikipedia fixed-broadband table."
+   },
+   "VN": {
+    "value": 281.72,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 12 in the Wikipedia fixed-broadband table."
+   },
+   "ID": {
+    "value": 45.91,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 115 in the Wikipedia fixed-broadband table."
+   },
+   "MY": {
+    "value": 168.07,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 45 in the Wikipedia fixed-broadband table."
+   },
+   "PH": {
+    "value": 109.86,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 62 in the Wikipedia fixed-broadband table."
+   },
+   "PT": {
+    "value": 243.84,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 22 in the Wikipedia fixed-broadband table."
+   },
+   "ES": {
+    "value": 277.98,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 15 in the Wikipedia fixed-broadband table."
+   },
+   "EE": {
+    "value": 95.32,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 69 in the Wikipedia fixed-broadband table."
+   },
+   "GE": {
+    "value": 44.73,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 118 in the Wikipedia fixed-broadband table."
+   },
+   "MX": {
+    "value": 104.25,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 64 in the Wikipedia fixed-broadband table."
+   },
+   "CO": {
+    "value": 214.3,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 31 in the Wikipedia fixed-broadband table."
+   },
+   "CR": {
+    "value": 169.03,
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_internet_connection_speeds",
+    "note": "Position 44 in the Wikipedia fixed-broadband table."
+   }
+  }
+ },
+ "air_quality_pm25": {
+  "label": "National Population-Weighted Annual Average PM2.5 (µg/m³)",
+  "direction": "lower_better",
+  "type": "fixed",
+  "source_name": "IQAir, 2025 World Air Quality Report (copy hosted by Greenpeace Malaysia)",
+  "source_url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+  "edition": "2025 World Air Quality Report (published March 2026)",
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": 17.8,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 48 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "VN": {
+    "value": 29.7,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 18 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "ID": {
+    "value": 30.0,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 17 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "MY": {
+    "value": 16.0,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 60 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "PH": {
+    "value": 19.0,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 41 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "PT": {
+    "value": 7.9,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 114 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "ES": {
+    "value": 9.1,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 105 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "EE": {
+    "value": 4.9,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 131 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "GE": {
+    "value": 16.9,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 56 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "MX": {
+    "value": 17.6,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 50 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "CO": {
+    "value": 11.1,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 88 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   },
+   "CR": {
+    "value": 6.1,
+    "url": "https://www.greenpeace.org/static/planet4-malaysia-stateless/2026/03/664a3943-2025-world-air-quality-report.pdf",
+    "note": "Rank 126 of 143 (1 = most polluted). iqair.com returned 429 to direct fetch, so values read from the report PDF."
+   }
+  }
+ },
+ "startup_ecosystem_rank": {
+  "label": "Global Startup Ecosystem Index Country Rank",
+  "direction": "lower_better",
+  "type": "changeable",
+  "source_name": "StartupBlink, Global Startup Ecosystem Index 2026 (report PDF hosted by start-up.ma; text read via Exa)",
+  "source_url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+  "edition": "Global Startup Ecosystem Index 2026",
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": 49,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "VN": {
+    "value": 50,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "ID": {
+    "value": 45,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "MY": {
+    "value": 41,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "PH": {
+    "value": 63,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "PT": {
+    "value": 31,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "ES": {
+    "value": 13,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "EE": {
+    "value": 12,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "GE": {
+    "value": 66,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "MX": {
+    "value": 47,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "CO": {
+    "value": 35,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   },
+   "CR": {
+    "value": 76,
+    "url": "https://www.start-up.ma/wp-content/uploads/2026/05/startupecosystemreport-2026.pdf",
+    "note": "Rank in 'Top Countries' table."
+   }
+  }
+ },
+ "double_tax_treaties": {
+  "label": "Double Taxation Agreements in Force (Count)",
+  "direction": "higher_better",
+  "type": "changeable",
+  "source_name": "Nomadino, 'Double Taxation Agreements 2026' leaderboard (aggregator; says counts are checked against government treaty lists, PwC and OECD)",
+  "source_url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+  "edition": "2026",
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": 61,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "VN": {
+    "value": 80,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "ID": {
+    "value": 69,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "MY": {
+    "value": 74,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "PH": {
+    "value": 41,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "PT": {
+    "value": 79,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "ES": {
+    "value": 93,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "EE": {
+    "value": 60,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "GE": {
+    "value": 57,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "MX": {
+    "value": 68,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "CO": {
+    "value": 15,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   },
+   "CR": {
+    "value": 8,
+    "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists."
+   }
+  }
+ },
+ "bready_business_entry": {
+  "label": "B-READY Business Entry",
+  "direction": "higher_better",
+  "type": "changeable",
+  "source_name": null,
+  "source_url": null,
+  "edition": null,
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "VN": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "ID": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "MY": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "PH": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "PT": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "ES": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "EE": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "GE": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "MX": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "CO": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "CR": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   }
+  }
+ },
+ "foreign_ownership": {
+  "label": "100% Foreign Ownership Generally Allowed",
+  "direction": "higher_better",
+  "type": "changeable",
+  "source_name": null,
+  "source_url": null,
+  "edition": null,
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "VN": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "ID": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "MY": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "PH": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "PT": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "ES": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "EE": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "GE": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "MX": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "CO": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "CR": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   }
+  }
+ },
+ "nonstop_destinations": {
+  "label": "Nonstop Destinations from Main Airport",
+  "direction": "higher_better",
+  "type": "changeable",
+  "source_name": null,
+  "source_url": null,
+  "edition": null,
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "VN": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "ID": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "MY": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "PH": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "PT": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "ES": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "EE": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "GE": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "MX": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "CO": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   },
+   "CR": {
+    "value": null,
+    "url": null,
+    "note": "not found yet"
+   }
+  }
+ },
+ "safety_gpi_2026_wikipedia": {
+  "label": "Global Peace Index Rank",
+  "direction": "lower_better",
+  "type": "fixed",
+  "source_name": "Global Peace Index (Institute for Economics & Peace), via Wikipedia 'Global Peace Index'",
+  "source_url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+  "edition": "2026 Global Peace Index (Wikipedia table). The brief asked for 2025; 2025 ranks not yet retrieved.",
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": 101,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 2.089 (lower = more peaceful)."
+   },
+   "VN": {
+    "value": 41,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 1.738 (lower = more peaceful)."
+   },
+   "ID": {
+    "value": 69,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 1.918 (lower = more peaceful)."
+   },
+   "MY": {
+    "value": 12,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 1.513 (lower = more peaceful)."
+   },
+   "PH": {
+    "value": 102,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 2.092 (lower = more peaceful)."
+   },
+   "PT": {
+    "value": 7,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 1.427 (lower = more peaceful)."
+   },
+   "ES": {
+    "value": 27,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 1.654 (lower = more peaceful)."
+   },
+   "EE": {
+    "value": 25,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 1.623 (lower = more peaceful)."
+   },
+   "GE": {
+    "value": 94,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 2.066 (lower = more peaceful)."
+   },
+   "MX": {
+    "value": 139,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 2.65 (lower = more peaceful)."
+   },
+   "CO": {
+    "value": 141,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 2.735 (lower = more peaceful)."
+   },
+   "CR": {
+    "value": 62,
+    "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+    "note": "GPI 2026 score 1.86 (lower = more peaceful)."
+   }
+  }
+ },
+ "safety_gpi": {
+  "label": "Global Peace Index 2025 Rank",
+  "direction": "lower_better",
+  "type": "fixed",
+  "source_name": "Institute for Economics & Peace, Global Peace Index public release data (GPI_public_release_2025.xlsx)",
+  "source_url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+  "edition": "Global Peace Index 2025",
+  "last_checked": "2026-12-12",
+  "values": {
+   "TH": {
+    "value": 86,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 2.017 (lower = more peaceful)."
+   },
+   "VN": {
+    "value": 39,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 1.721 (lower = more peaceful)."
+   },
+   "ID": {
+    "value": 49,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 1.786 (lower = more peaceful)."
+   },
+   "MY": {
+    "value": 13,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 1.469 (lower = more peaceful)."
+   },
+   "PH": {
+    "value": 105,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 2.148 (lower = more peaceful)."
+   },
+   "PT": {
+    "value": 7,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 1.371 (lower = more peaceful)."
+   },
+   "ES": {
+    "value": 25,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 1.578 (lower = more peaceful)."
+   },
+   "EE": {
+    "value": 24,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 1.559 (lower = more peaceful)."
+   },
+   "GE": {
+    "value": 109,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 2.185 (lower = more peaceful)."
+   },
+   "MX": {
+    "value": 135,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 2.636 (lower = more peaceful)."
+   },
+   "CO": {
+    "value": 140,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 2.695 (lower = more peaceful)."
+   },
+   "CR": {
+    "value": 54,
+    "url": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+    "note": "GPI 2025 score 1.843 (lower = more peaceful)."
+   }
+  }
+ }
+}

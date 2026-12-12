@@ -1,249 +1,432 @@
 {
+ "disclaimer": "Research, not legal advice. Check official sources before acting.",
  "code": "VN",
  "name": "Vietnam",
  "region": "Southeast Asia",
- "scores": {
+ "score": {
+  "score": 60,
+  "coverage": 62
+ },
+ "goalScores": {
   "tax": {
-   "score": 50,
-   "coverage": 25
+   "score": 61,
+   "coverage": 57
   },
   "tourism": {
-   "score": 88,
-   "coverage": 25
+   "score": 59,
+   "coverage": 64
   },
   "startups": {
-   "score": 58,
-   "coverage": 38
-  },
-  "all": {
-   "score": 64,
-   "coverage": 38
+   "score": 60,
+   "coverage": 64
   }
  },
- "changeable": [
+ "factors": [
   {
-   "factor": "nomad_visa",
+   "key": "nomad_visa",
    "name": "Remote Work Visa",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "visa",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "No dedicated remote work visa found in official sources yet.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "long_stay",
+   "key": "long_stay",
    "name": "Long Stay or Residence Path",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "visa",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "startup_visa",
+   "key": "startup_visa",
    "name": "Startup or Founder Visa",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "business",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Founder routes found only on third-party sites so far.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "bank_account",
+   "key": "bank_account",
    "name": "Bank Account Access",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "banking",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "business_registration",
+   "key": "business_registration",
    "name": "Business Registration",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "business",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "National Business Registration Portal.",
    "source": "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "tax_clarity",
+   "key": "tax_clarity",
    "name": "Clear Tax Rules",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "tax",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Law on Personal Income Tax No. 109/2025/QH15, in force from 1 July 2026 (official Government gazette).",
    "source": "https://congbao.chinhphu.vn/van-ban/luat-so-109-2025-qh15-468671.htm",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "nomad_event",
+   "key": "nomad_event",
    "name": "Annual Nomad Event",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
+   "category": "lifestyle",
+   "raw": "Strong",
+   "normalised": 1,
    "note": "Da Nang Nomad Fest, listed for 19–28 March 2027.",
    "source": "https://www.danangnomadfest.com/",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "community",
+   "key": "community",
    "name": "Nomad Community",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "lifestyle",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
-  }
- ],
- "context": [
+  },
   {
-   "factor": "english",
+   "key": "internet",
+   "name": "Internet Speed",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "353.05",
+   "normalised": 0.9362505902723123,
+   "note": "Median fixed broadband download 353.05 Mbps, world rank 20 (Speedtest Global Index, Sep 2026).",
+   "source": "https://www.speedtest.net/global-index/vietnam",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "safety",
+   "name": "Safety and Peace",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "1.738",
+   "normalised": 0.7622324159021406,
+   "note": "Global Peace Index 2026: rank 41, score 1.738 (lower is more peaceful).",
+   "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "healthcare",
+   "name": "Health Care",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "62.8",
+   "normalised": 0.2985781990521326,
+   "note": "Health Care Index 62.8 (Numbeo).",
+   "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "air",
+   "name": "Air Quality",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "29.7",
+   "normalised": 0.011952191235059789,
+   "note": "Average PM2.5 29.7 µg/m³ in 2025 (IQAir World Air Quality Report).",
+   "source": "https://www.iqair.com/world-most-polluted-countries",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "english",
    "name": "English Proficiency",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "489",
+   "normalised": 0.41708542713567837,
    "note": "EF English Proficiency Index: ranked #62, score 489.",
    "source": "https://www.ef.com/wwen/epi/regions/asia/vietnam/",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "climate",
-   "name": "Climate",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Average yearly temperature 24.79 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
-   "source": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "flights",
-   "name": "International Flight Access",
-   "type": "fixed",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
-  },
-  {
-   "factor": "tourism_profile",
-   "name": "Tourism Profile",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "17.5 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
-   "source": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "cost_of_living",
+   "key": "cost",
    "name": "Cost of Living",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Cost of Living Index 26.9 (Numbeo, 2026 mid-year).",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "26.9",
+   "normalised": 0.9365994236311238,
+   "note": "Cost of Living Index 26.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
    "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "expat_founders",
-   "name": "Foreign-Founded Businesses",
-   "type": "signal",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "key": "tourism",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "17.5",
+   "normalised": 0.1551246537396122,
+   "note": "17.5 million international arrivals in 2024.",
+   "source": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "startup_eco",
+   "name": "Startup Ecosystem",
+   "type": "fixed",
+   "category": "business",
+   "raw": "50",
+   "normalised": 0.40625,
+   "note": "Ranked #50 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+   "source": "https://www.startupblink.com/startup-ecosystem/vietnam",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "lgbtq",
+   "name": "LGBTQ+ Legal Climate",
+   "type": "changeable",
+   "category": "lifestyle",
+   "raw": "51",
+   "normalised": 0.4731182795698925,
+   "note": "Equaldex Legal Index 51 of 100 (Equality Index 52).",
+   "source": "https://www.equaldex.com/equality-index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "double_tax_treaties",
+   "name": "Double Taxation Agreements in Force",
+   "type": "changeable",
+   "category": "tax",
+   "raw": "80",
+   "normalised": 0.8470588235294118,
+   "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+   "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   }
  ],
- "exaSources": {
-  "nomad_visa": {
-   "query": "Vietnam official digital nomad remote worker visa requirements duration renewal",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://thuvienphapluat.vn/van-ban/EN/Quyen-dan-su/Integrated-document-30-VBHN-VPQH-2023-Law-Entry-Exit-Transit-and-Residence-of-Foreigners/604515/tieng-anh.aspx",
-    "https://izibuzi.com/money/vietnam-digital-nomad-visa-2026/",
-    "https://news.tuoitre.vn/foreigners-entering-vietnam-on-e-visas-rules-for-those-wishing-to-work-103261210153434187.htm",
-    "https://tuphap.com/en/practical-legal-guide-for-foreign-digital-nomads-in-vietnam-tuphap-en",
-    "https://thuvienphapluat.vn/van-ban/Quyen-dan-su/Integrated-document-4446-VBHN-BNG-2025-Circular-procedures-for-issuance-of-visas-to-foreigners-in-Vietnam-668858.aspx"
-   ]
+ "context": [
+  {
+   "name": "Climate",
+   "note": "Average yearly temperature 24.79 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+   "ver": "Checked"
   },
-  "startup_visa": {
-   "query": "Vietnam official startup visa entrepreneur residence permit for foreign founders",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://nhapcanhvietnam.com/en/vietnam-entrepreneur-visa/",
-    "https://lawyervn.net/en/procedures/visa/vietnam-start-up-visa.html",
-    "https://dulieuphapluat.vn/van-ban/quyen-dan-su-van-ban/van-ban-hop-nhat-62vbhn-vpqh-nam-2026-hop-nhat-luat-nhap-canh-xuat-canh-qua-canh-cu-tru-cua-nguoi-nuoc-ngoai-tai-viet-nam-do-van-phong-chinh-phu-ban-hanh-1251718.html",
-    "https://vietnamembassy-denmark.vn/vietnam-visa-investors-experts/",
-    "https://www.amchamhanoi.com/wp-content/uploads/2025/12/Visas-and-Work-Permits-for-Expats.pdf"
-   ]
+  {
+   "name": "Foreign-Founded Businesses",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   },
-  "bank_account": {
-   "query": "Vietnam can foreigners open a bank account requirements non-resident",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.hsbc.com.vn/en-vn/accounts/products/current/",
-    "https://www.ascentium.com/vietnam/insights/open-bank-account-vietnam",
-    "https://www.maivnconsulting.com/vi/resources/mo-tai-khoan-ngan-hang-tai-viet-nam-huong-dan-cho-nguoi-nuoc-ngoai",
-    "https://comingo.gov.vn/Dieu-kien-va-thu-tuc-mo-tai-khoan-ngan-hang-cho-nguoi-nuoc-ngoai-tai-Viet-Nam-03020206-110462.html?lang=vn",
-    "https://dai-nam.com/en/guides/opening-a-bank-account-in-vietnam-for-foreigners"
-   ]
-  },
-  "business_registration": {
-   "query": "Vietnam how foreigners register a company official government business registration",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
-    "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2025-nd-cp-ve-dang-ky-doanh-nghiep-119250702175708554.htm",
-    "https://dichvucong.gov.vn/p/home/dvc-chi-tiet-thu-tuc-hanh-chinh.html?ma_thu_tuc=1.001791",
-    "https://investvietnam.gov.vn/en/establishment-of-company.nd/procedures-of-establishment-of-foreign-invested-company.html",
-    "https://chinhphu.vn/?docid=211033&pageid=27160"
-   ]
-  },
-  "remote_tax": {
-   "query": "Vietnam tax residency rules for remote workers digital nomads foreign income",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://thuvienphapluat.vn/van-ban/EN/Thue-Phi-Le-Phi/Decree-253-2026-ND-CP-guidance-for-implementation-of-the-Law-on-Personal-Income-Tax/714881/tieng-anh.aspx",
-    "https://english.luatvietnam.vn/law-on-personal-income-tax-no-109-2025-qh15-dated-december-10-2025-of-the-national-assembly-422733-doc1.html",
-    "https://tpm.com.vn/a-guide-to-filing-personal-income-tax-pit-for-foreigners-residing-in-vietnam-with-foreign-sourced-income/",
-    "https://www.vietnam-briefing.com/doing-business-guide/vietnam/taxation-and-accounting/individual-income-tax",
-    "https://www.hpt.group/insights/vietnam-tax-residency-guide"
-   ]
-  },
-  "community": {
-   "query": "Vietnam digital nomad festival conference coworking community association",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.danangnomadfest.com/",
-    "https://www.danangnomadfest.com/about",
-    "https://nowwhere.city/places/da-nang-nomad-fest",
-    "https://linkedin.com/company/danangnomadfest",
-    "https://danangfantasticity.com/en/news/vietnam-nomad-fest-2025-a-global-gathering-for-digital-nomads-in-da-nang-hoi-an"
-   ]
+  {
+   "name": "International Flight Access",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   }
+ ],
+ "topChanges": {
+  "ranked": [
+   {
+    "factor": "lgbtq",
+    "name": "LGBTQ+ Legal Climate",
+    "priority": 7.4,
+    "gap": 0.53,
+    "weight": 2,
+    "peersAhead": 7,
+    "current": {
+     "norm": 0.4731182795698925,
+     "raw": "51",
+     "note": "Equaldex Legal Index 51 of 100 (Equality Index 52).",
+     "src": "https://www.equaldex.com/equality-index",
+     "ver": "Checked"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "100",
+     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+     "src": "https://www.equaldex.com/equality-index",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 0.6021505376344086,
+      "raw": "63",
+      "note": "Equaldex Legal Index 63 of 100 (Equality Index 66).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 0.9354838709677419,
+      "raw": "94",
+      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "100",
+      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 0.6989247311827957,
+      "raw": "72",
+      "note": "Equaldex Legal Index 72 of 100 (Equality Index 58).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "MX",
+      "name": "Mexico",
+      "norm": 0.8494623655913979,
+      "raw": "86",
+      "note": "Equaldex Legal Index 86 of 100 (Equality Index 70).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "CO",
+      "name": "Colombia",
+      "norm": 0.9139784946236559,
+      "raw": "92",
+      "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "CR",
+      "name": "Costa Rica",
+      "norm": 0.8387096774193549,
+      "raw": "85",
+      "note": "Equaldex Legal Index 85 of 100 (Equality Index 69).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "business_registration",
+    "name": "Business Registration",
+    "priority": 2,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 1,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "National Business Registration Portal.",
+     "src": "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+     "ver": "Checked"
+    },
+    "model": "PT",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Empresa 2.0: create a company online in a few steps.",
+     "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Empresa 2.0: create a company online in a few steps.",
+      "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "double_tax_treaties",
+    "name": "Double Taxation Agreements in Force",
+    "priority": 0.6,
+    "gap": 0.15,
+    "weight": 4,
+    "peersAhead": 1,
+    "current": {
+     "norm": 0.8470588235294118,
+     "raw": "80",
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "ver": "Unverified"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "93",
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "ver": "Unverified"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "93",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     }
+    ]
+   }
+  ],
+  "needsSourcing": [
+   "Remote Work Visa",
+   "Long Stay or Residence Path",
+   "Startup or Founder Visa",
+   "Bank Account Access",
+   "Nomad Community"
+  ]
  }
 }

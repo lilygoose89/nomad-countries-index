@@ -1,249 +1,304 @@
 {
+ "disclaimer": "Research, not legal advice. Check official sources before acting.",
  "code": "ES",
  "name": "Spain",
  "region": "Europe",
- "scores": {
+ "score": {
+  "score": 82,
+  "coverage": 93
+ },
+ "goalScores": {
   "tax": {
-   "score": 75,
-   "coverage": 75
+   "score": 82,
+   "coverage": 95
   },
   "tourism": {
-   "score": 91,
-   "coverage": 63
+   "score": 85,
+   "coverage": 92
   },
   "startups": {
-   "score": 75,
-   "coverage": 88
-  },
-  "all": {
    "score": 80,
-   "coverage": 88
+   "coverage": 93
   }
  },
- "changeable": [
+ "factors": [
   {
-   "factor": "nomad_visa",
+   "key": "nomad_visa",
    "name": "Remote Work Visa",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
+   "category": "visa",
+   "raw": "Strong",
+   "normalised": 1,
    "note": "Law 28/2022 (Startups Law) creates a visa and residence permit for international teleworkers.",
    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "long_stay",
+   "key": "long_stay",
    "name": "Long Stay or Residence Path",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
+   "category": "visa",
+   "raw": "Strong",
+   "normalised": 1,
    "note": "The teleworker route is a residence permit, not only a visa.",
    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "startup_visa",
+   "key": "startup_visa",
    "name": "Startup or Founder Visa",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
+   "category": "business",
+   "raw": "Strong",
+   "normalised": 1,
    "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "bank_account",
+   "key": "bank_account",
    "name": "Bank Account Access",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "banking",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Bank offers a non-resident online account opened with a passport.",
    "source": "https://www.bancosantander.es/en/particulares/cuentas-bancarias/cuenta-online-con-pasaporte/",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "business_registration",
+   "key": "business_registration",
    "name": "Business Registration",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "business",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Government guide to creating a company and starting activity.",
    "source": "https://sedepyme.serviciosmin.gob.es/en-us/ComienzoActividadEmpresa/Pages/Home.aspx",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "tax_clarity",
+   "key": "tax_clarity",
    "name": "Clear Tax Rules",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "tax",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Tax Agency rules for when an individual is resident in Spain.",
    "source": "https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "nomad_event",
+   "key": "nomad_event",
    "name": "Annual Nomad Event",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
+   "category": "lifestyle",
+   "raw": "Strong",
+   "normalised": 1,
    "note": "Alicante Nomad Summit.",
    "source": "https://alicantenomadsummit.com/editions/2026/",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "community",
+   "key": "community",
    "name": "Nomad Community",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "lifestyle",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
-  }
- ],
- "context": [
+  },
   {
-   "factor": "english",
+   "key": "internet",
+   "name": "Internet Speed",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "371.18",
+   "normalised": 0.9933259877223359,
+   "note": "Median fixed broadband download 371.18 Mbps, world rank 17 (Speedtest Global Index, Oct 2026).",
+   "source": "https://www.speedtest.net/global-index/spain",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "safety",
+   "name": "Safety and Peace",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "1.654",
+   "normalised": 0.8264525993883792,
+   "note": "Global Peace Index 2026: rank 27, score 1.654 (lower is more peaceful).",
+   "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "healthcare",
+   "name": "Health Care",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "76.7",
+   "normalised": 0.9573459715639815,
+   "note": "Health Care Index 76.7 (Numbeo).",
+   "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "air",
+   "name": "Air Quality",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "9.1",
+   "normalised": 0.8326693227091633,
+   "note": "Average PM2.5 9.1 µg/m³ in 2025 (IQAir World Air Quality Report).",
+   "source": "https://www.iqair.com/world-most-polluted-countries",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "english",
    "name": "English Proficiency",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "539",
+   "normalised": 0.6683417085427136,
    "note": "EF English Proficiency Index: ranked #33, score 539.",
    "source": "https://www.ef.com/wwen/epi/regions/europe/spain/",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "climate",
-   "name": "Climate",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Average yearly temperature 13.07 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
-   "source": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "flights",
-   "name": "International Flight Access",
-   "type": "fixed",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
-  },
-  {
-   "factor": "tourism_profile",
-   "name": "Tourism Profile",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "96.8 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
-   "source": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "cost_of_living",
+   "key": "cost",
    "name": "Cost of Living",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Cost of Living Index 51.4 (Numbeo, 2026 mid-year).",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "51.4",
+   "normalised": 0.23054755043227665,
+   "note": "Cost of Living Index 51.4 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
    "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "expat_founders",
-   "name": "Foreign-Founded Businesses",
-   "type": "signal",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "key": "tourism",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "96.8",
+   "normalised": 1,
+   "note": "96.8 million international arrivals in 2025.",
+   "source": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "startup_eco",
+   "name": "Startup Ecosystem",
+   "type": "fixed",
+   "category": "business",
+   "raw": "13",
+   "normalised": 0.984375,
+   "note": "Ranked #13 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+   "source": "https://www.startupblink.com/startup-ecosystem/spain",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "lgbtq",
+   "name": "LGBTQ+ Legal Climate",
+   "type": "changeable",
+   "category": "lifestyle",
+   "raw": "100",
+   "normalised": 1,
+   "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+   "source": "https://www.equaldex.com/equality-index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "double_tax_treaties",
+   "name": "Double Taxation Agreements in Force",
+   "type": "changeable",
+   "category": "tax",
+   "raw": "93",
+   "normalised": 1,
+   "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+   "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   }
  ],
- "exaSources": {
-  "nomad_visa": {
-   "query": "Spain official digital nomad remote worker visa requirements duration renewal",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.inclusion.gob.es/documents/410169/0/report_report_2301%2BInstrucci%C3%B3n%2Bconjunta%2BTeletrabajadores%2Bde%2Bcar%C3%A1cter%2Binternacional_rev13_FIRMADAS.pdf",
-    "https://prie.comercio.gob.es/en-us/paginas/teletrabajadores-caracter-internacional.aspx",
-    "https://one.gob.es/en/procedures/residence-application-digital-nomads",
-    "https://ciudadaniaexterior.inclusion.gob.es/documents/d/unidadgrandesempresas/digital-nomad-faqs-english",
-    "https://www.exteriores.gob.es/Embajadas/singapur/en/ServiciosConsulares/Paginas/Consular/Digital-Nomad-Visa.aspx"
-   ]
+ "context": [
+  {
+   "name": "Climate",
+   "note": "Average yearly temperature 13.07 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+   "ver": "Checked"
   },
-  "startup_visa": {
-   "query": "Spain official startup visa entrepreneur residence permit for foreign founders",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://one.gob.es/en/procedures/residence-application-entrepreneurs",
-    "https://www.boe.es/buscar/pdf/2013/BOE-A-2013-10074-consolidado.pdf",
-    "https://inclusion.gob.es/web/unidadgrandesempresas/emprendedores",
-    "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
-    "https://www.enisa.es/File/download.aspx?Attribute=enisa_archive&Entity=enisa_recursos&Id=7f197184-c397-f111-8075-7c1e52fc9a13&file=guia-visados-2026.pdf"
-   ]
+  {
+   "name": "Foreign-Founded Businesses",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   },
-  "bank_account": {
-   "query": "Spain can foreigners open a bank account requirements non-resident",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.bancosantander.es/en/particulares/cuentas-bancarias/cuenta-online-con-pasaporte/",
-    "https://www.bancsabadell.com/bsnacional/en/blog/opening-a-bank-account-in-spain-without-being-a-resident/",
-    "https://www.bbva.es/finanzas-vistazo/ef/finanzas-personales/como-puede-un-extranjero-abrir-una-cuenta-bancaria-en-espana.html",
-    "https://migratiolex.com/how-to-open-a-bank-account-in-spain-without-a-nie-a-complete-guide-for-expats-digital-nomads-and-entrepreneurs/",
-    "https://www.revolut.com/en-US/blog/post/opening-a-bank-account-in-spain/"
-   ]
-  },
-  "business_registration": {
-   "query": "Spain how foreigners register a company official government business registration",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://sedepyme.serviciosmin.gob.es/en-us/ComienzoActividadEmpresa/Pages/Home.aspx",
-    "https://www.one.gob.es/en/procedures/start-your-business",
-    "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/registro-cambio-cierre/crear",
-    "https://administracion.gob.es/en/tramites-electronicos/miempresaentramites/iniciativas/circe",
-    "https://www.investinspain.org/en/doing-business/setting-up-a-business"
-   ]
-  },
-  "remote_tax": {
-   "query": "Spain tax residency rules for remote workers digital nomads foreign income",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html",
-    "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/regimenes-opcionales/regimen-especial-impatriados.html",
-    "https://www.one.gob.es/en/procedures/application-digital-nomad-visa",
-    "https://beckhamtax.es/digital-nomads/en/",
-    "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/fiscalidad/impuesto-renta"
-   ]
-  },
-  "community": {
-   "query": "Spain digital nomad festival conference coworking community association",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://alicantenomadsummit.com/editions/2026/",
-    "https://www.nomadway.app/destinations/spain/",
-    "https://linkedin.com/company/acw-asociacion-coworking",
-    "https://www.movewise.net/en/digital-nomad-festival-top-events-and-global-conferences",
-    "https://valencialife.es/international-nomad-summit-for-digital-nomads-in-alicante-valencia/"
-   ]
+  {
+   "name": "International Flight Access",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   }
+ ],
+ "topChanges": {
+  "ranked": [
+   {
+    "factor": "business_registration",
+    "name": "Business Registration",
+    "priority": 2,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 1,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "Government guide to creating a company and starting activity.",
+     "src": "https://sedepyme.serviciosmin.gob.es/en-us/ComienzoActividadEmpresa/Pages/Home.aspx",
+     "ver": "Checked"
+    },
+    "model": "PT",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Empresa 2.0: create a company online in a few steps.",
+     "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Empresa 2.0: create a company online in a few steps.",
+      "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+      "ver": "Checked"
+     }
+    ]
+   }
+  ],
+  "needsSourcing": [
+   "Nomad Community"
+  ]
  }
 }

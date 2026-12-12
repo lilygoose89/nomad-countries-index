@@ -1,249 +1,536 @@
 {
+ "disclaimer": "Research, not legal advice. Check official sources before acting.",
  "code": "CO",
  "name": "Colombia",
  "region": "Latin America",
- "scores": {
+ "score": {
+  "score": 56,
+  "coverage": 84
+ },
+ "goalScores": {
   "tax": {
-   "score": 65,
-   "coverage": 63
+   "score": 51,
+   "coverage": 86
   },
   "tourism": {
-   "score": 88,
-   "coverage": 50
+   "score": 60,
+   "coverage": 80
   },
   "startups": {
-   "score": 58,
-   "coverage": 75
-  },
-  "all": {
-   "score": 68,
-   "coverage": 75
+   "score": 57,
+   "coverage": 86
   }
  },
- "changeable": [
+ "factors": [
   {
-   "factor": "nomad_visa",
+   "key": "nomad_visa",
    "name": "Remote Work Visa",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
+   "category": "visa",
+   "raw": "Strong",
+   "normalised": 1,
    "note": "Visa V for digital nomads: remote work for foreign companies, or starting a digital content or IT venture. Income of at least three monthly minimum wages over the last 3 months.",
    "source": "https://cancilleria.gov.co/node/26950",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "long_stay",
+   "key": "long_stay",
    "name": "Long Stay or Residence Path",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "visa",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "startup_visa",
+   "key": "startup_visa",
    "name": "Startup or Founder Visa",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "business",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Visa M for foreigners who have set up or bought into a company (Partner or Owner).",
    "source": "https://www.cancilleria.gov.co/node/26972",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "bank_account",
+   "key": "bank_account",
    "name": "Bank Account Access",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "banking",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Bank guide to opening an account as a foreigner.",
    "source": "https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/requisitos-abir-cuenta-bancolombia-extranjeros",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "business_registration",
+   "key": "business_registration",
    "name": "Business Registration",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "business",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Single business window (VUI) steps to incorporate a company.",
    "source": "https://vui.gov.co/en/portfolio-proceedings/incorporation-company",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "tax_clarity",
+   "key": "tax_clarity",
    "name": "Clear Tax Rules",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "tax",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Tax authority (DIAN) Concept 9079 of 2023.",
    "source": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_9079_2023.htm",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "nomad_event",
+   "key": "nomad_event",
    "name": "Annual Nomad Event",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
+   "category": "lifestyle",
+   "raw": "Strong",
+   "normalised": 1,
    "note": "Nomada Festival, Santa Marta, listed for 4–8 September 2027.",
    "source": "https://nomadafestival.com/colombia/",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "community",
+   "key": "community",
    "name": "Nomad Community",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "lifestyle",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
-  }
- ],
- "context": [
+  },
   {
-   "factor": "english",
+   "key": "internet",
+   "name": "Internet Speed",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "315.35",
+   "normalised": 0.8175665040138518,
+   "note": "Median fixed broadband download 315.35 Mbps, world rank 28 (Speedtest Global Index, Oct 2026).",
+   "source": "https://www.speedtest.net/global-index/colombia",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "safety",
+   "name": "Safety and Peace",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "2.735",
+   "normalised": 0,
+   "note": "Global Peace Index 2026: rank 141, score 2.735 (lower is more peaceful).",
+   "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "healthcare",
+   "name": "Health Care",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "68.9",
+   "normalised": 0.5876777251184838,
+   "note": "Health Care Index 68.9 (Numbeo).",
+   "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "air",
+   "name": "Air Quality",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "11.1",
+   "normalised": 0.7529880478087648,
+   "note": "Average PM2.5 11.1 µg/m³ in 2025 (IQAir World Air Quality Report).",
+   "source": "https://www.iqair.com/world-most-polluted-countries",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "english",
    "name": "English Proficiency",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "481",
+   "normalised": 0.3768844221105528,
    "note": "EF English Proficiency Index: ranked #68, score 481.",
    "source": "https://www.ef.com/wwen/epi/regions/latin-america/colombia/",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "climate",
-   "name": "Climate",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Average yearly temperature 25.00 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
-   "source": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "flights",
-   "name": "International Flight Access",
-   "type": "fixed",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
-  },
-  {
-   "factor": "tourism_profile",
-   "name": "Tourism Profile",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "6.2 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
-   "source": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "cost_of_living",
+   "key": "cost",
    "name": "Cost of Living",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Cost of Living Index 35.6 (Numbeo, 2026 mid-year).",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "35.6",
+   "normalised": 0.6858789625360229,
+   "note": "Cost of Living Index 35.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
    "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "expat_founders",
-   "name": "Foreign-Founded Businesses",
-   "type": "signal",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "key": "tourism",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "6.2",
+   "normalised": 0.03473258043895163,
+   "note": "6.2 million international arrivals in 2025.",
+   "source": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "startup_eco",
+   "name": "Startup Ecosystem",
+   "type": "fixed",
+   "category": "business",
+   "raw": "35",
+   "normalised": 0.640625,
+   "note": "Ranked #35 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+   "source": "https://www.startupblink.com/startup-ecosystem/colombia",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "lgbtq",
+   "name": "LGBTQ+ Legal Climate",
+   "type": "changeable",
+   "category": "lifestyle",
+   "raw": "92",
+   "normalised": 0.9139784946236559,
+   "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
+   "source": "https://www.equaldex.com/equality-index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "double_tax_treaties",
+   "name": "Double Taxation Agreements in Force",
+   "type": "changeable",
+   "category": "tax",
+   "raw": "15",
+   "normalised": 0.08235294117647059,
+   "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+   "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   }
  ],
- "exaSources": {
-  "nomad_visa": {
-   "query": "Colombia official digital nomad remote worker visa requirements duration renewal",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://cancilleria.gov.co/node/26950",
-    "https://www.cancilleria.gov.co/normograma/compilacion/docs/pdf/resolucion_minrelaciones_5477_2022.pdf",
-    "https://www.luquelaw.co/clkr/norms/resolucion-5477-2022/read/titulo-ii~1",
-    "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Visa-n%C3%B3mada-digital.aspx",
-    "https://www.cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/abece-de-visas"
-   ]
+ "context": [
+  {
+   "name": "Climate",
+   "note": "Average yearly temperature 25.00 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+   "ver": "Checked"
   },
-  "startup_visa": {
-   "query": "Colombia official startup visa entrepreneur residence permit for foreign founders",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.cancilleria.gov.co/node/26972",
-    "https://www.cancilleria.gov.co/normograma/compilacion/docs/pdf/resolucion_minrelaciones_5477_2022.pdf",
-    "https://www.cancilleria.gov.co/en/special-temporary-visa-partner-or-owner-commercial-establishment-or-commercial-company-or-owner-0",
-    "https://relotide.com/countries/colombia/business-owner-visa",
-    "https://www.colombianvisaservices.com/blog/colombia-investor-vs-business-vs-entrepreneur-visa"
-   ]
+  {
+   "name": "Foreign-Founded Businesses",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   },
-  "bank_account": {
-   "query": "Colombia can foreigners open a bank account requirements non-resident",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/requisitos-abir-cuenta-bancolombia-extranjeros",
-    "https://www.decconsultores.com/en/bankaccounts-foreigner/",
-    "https://www.ambitojuridico.com/noticias/blog-juridico/financiero-cambiario-y-seguros/pueden-los-extranjeros-abrir-cuentas",
-    "https://blog.stanfordbaker.com/posts/opening-colombian-bank-account-foreigner",
-    "https://www.expat.com/en/guide/south-america/colombia/15618-finances-and-banking-in-colombia.html"
-   ]
-  },
-  "business_registration": {
-   "query": "Colombia how foreigners register a company official government business registration",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://vui.gov.co/en/portfolio-proceedings/incorporation-company",
-    "https://www.vue.gov.co/tramites-y-consultas/creacion-empresa-persona-natural-juridica",
-    "https://www.ccb.org.co/en/services/create-your-company/incorporate-your-company",
-    "https://www.vue.gov.co/",
-    "https://vui.gov.co/es/preguntas-frecuentes/tramites"
-   ]
-  },
-  "remote_tax": {
-   "query": "Colombia tax residency rules for remote workers digital nomads foreign income",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_9079_2023.htm",
-    "https://taxsummaries.pwc.com/colombia/individual/residence",
-    "https://www.gydconsulting.com/tributacion-de-los-nomadas-digitales-en-colombia-concepto-dian-n-777/",
-    "https://www.fernshore.com/destinations/colombia/tax/",
-    "https://colombiamove.com/blog/colombia-tax-residency-183-day-rule-expats-2026/"
-   ]
-  },
-  "community": {
-   "query": "Colombia digital nomad festival conference coworking community association",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://nomadafestival.com/colombia/",
-    "https://www.nomadafestival.com/",
-    "https://www.linkedin.com/posts/dnacol_digitalnomads-nomadafestival-santamarta-activity-7460024672546455552-eape",
-    "https://linkedin.com/company/dnacol",
-    "https://www.linkedin.com/posts/dnacol_history-made-in-santa-marta-the-first-ever-activity-7520538275552460803-Q-4h"
-   ]
+  {
+   "name": "International Flight Access",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   }
+ ],
+ "topChanges": {
+  "ranked": [
+   {
+    "factor": "double_tax_treaties",
+    "name": "Double Taxation Agreements in Force",
+    "priority": 36.7,
+    "gap": 0.92,
+    "weight": 4,
+    "peersAhead": 10,
+    "current": {
+     "norm": 0.08235294117647059,
+     "raw": "15",
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "ver": "Unverified"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "93",
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "ver": "Unverified"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 0.6235294117647059,
+      "raw": "61",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "VN",
+      "name": "Vietnam",
+      "norm": 0.8470588235294118,
+      "raw": "80",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ID",
+      "name": "Indonesia",
+      "norm": 0.7176470588235294,
+      "raw": "69",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MY",
+      "name": "Malaysia",
+      "norm": 0.7764705882352941,
+      "raw": "74",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "PH",
+      "name": "Philippines",
+      "norm": 0.38823529411764707,
+      "raw": "41",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 0.8352941176470589,
+      "raw": "79",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "93",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 0.611764705882353,
+      "raw": "60",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "GE",
+      "name": "Georgia",
+      "norm": 0.5764705882352941,
+      "raw": "57",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MX",
+      "name": "Mexico",
+      "norm": 0.7058823529411765,
+      "raw": "68",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     }
+    ]
+   },
+   {
+    "factor": "startup_visa",
+    "name": "Startup or Founder Visa",
+    "priority": 10,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 5,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "Visa M for foreigners who have set up or bought into a company (Partner or Owner).",
+     "src": "https://www.cancilleria.gov.co/node/26972",
+     "ver": "Checked"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+     "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+     "ver": "Checked"
+    },
+    "timeline": "Law 28/2022 dated 21 December 2022",
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
+      "src": "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+      "ver": "Checked"
+     },
+     {
+      "code": "MY",
+      "name": "Malaysia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Malaysia Tech Entrepreneur Programme, run by MDEC.",
+      "src": "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "StartUP Visa residence permit for immigrant entrepreneurs (Art. 89, no. 4).",
+      "src": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-imigrantes-empreendedores-startup-visa-art-89-o-n-o-4",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+      "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Residence permit for start-up entrepreneurs (Police and Border Guard Board).",
+      "src": "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "business_registration",
+    "name": "Business Registration",
+    "priority": 2,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 1,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "Single business window (VUI) steps to incorporate a company.",
+     "src": "https://vui.gov.co/en/portfolio-proceedings/incorporation-company",
+     "ver": "Checked"
+    },
+    "model": "PT",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Empresa 2.0: create a company online in a few steps.",
+     "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Empresa 2.0: create a company online in a few steps.",
+      "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "lgbtq",
+    "name": "LGBTQ+ Legal Climate",
+    "priority": 0.3,
+    "gap": 0.09,
+    "weight": 2,
+    "peersAhead": 2,
+    "current": {
+     "norm": 0.9139784946236559,
+     "raw": "92",
+     "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
+     "src": "https://www.equaldex.com/equality-index",
+     "ver": "Checked"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "100",
+     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+     "src": "https://www.equaldex.com/equality-index",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 0.9354838709677419,
+      "raw": "94",
+      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "100",
+      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     }
+    ]
+   }
+  ],
+  "needsSourcing": [
+   "Long Stay or Residence Path",
+   "Nomad Community"
+  ]
  }
 }

@@ -10,7 +10,7 @@
     "Adapt a long-stay visa so remote work is explicitly allowed",
     "Publish clear income and document rules on one official page"
    ],
-   "weights": {
+   "goalWeights": {
     "tax": 3,
     "tourism": 3,
     "startups": 1
@@ -18,60 +18,44 @@
    "strong": [
     {
      "code": "TH",
-     "name": "Thailand",
      "note": "Destination Thailand Visa (DTV) for digital nomads, remote workers and freelancers working for entities outside Thailand. Multiple entry for 5 years, up to 180 days per entry.",
      "source": "https://london.thaiembassy.org/en/page/dtv-for-workcation"
     },
     {
      "code": "ID",
-     "name": "Indonesia",
      "note": "E33G remote worker visa: 1 year, multiple re-entry, no local sponsor. Requires USD 60,000 a year in income and a USD 2,000 balance. Estimated cost IDR 7,000,000.",
      "source": "https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/e33g-visa-guide-en.pdf"
     },
     {
      "code": "MY",
-     "name": "Malaysia",
      "note": "DE Rantau Nomad Pass. Minimum annual income USD 36,000 for tech talent and USD 60,000 for non-tech.",
      "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf"
     },
     {
      "code": "PT",
-     "name": "Portugal",
      "note": "Residence permit for remote professional activity, with a matching residence visa (AIMA).",
      "source": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe"
     },
     {
      "code": "ES",
-     "name": "Spain",
      "note": "Law 28/2022 (Startups Law) creates a visa and residence permit for international teleworkers.",
      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739"
     },
     {
      "code": "EE",
-     "name": "Estonia",
      "note": "Digital Nomad Visa: up to 1 year. Income of at least €4,500 a month (gross) over the previous six months. State fee €120.",
      "source": "https://washington.mfa.ee/digital-nomad-visa/"
     },
     {
      "code": "CO",
-     "name": "Colombia",
      "note": "Visa V for digital nomads: remote work for foreign companies, or starting a digital content or IT venture. Income of at least three monthly minimum wages over the last 3 months.",
      "source": "https://cancilleria.gov.co/node/26950"
     },
     {
      "code": "CR",
-     "name": "Costa Rica",
      "note": "Digital Nomads immigration category (Law 10008).",
      "source": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Digital-Nomads.aspx"
     }
-   ],
-   "partial": [
-    "PH"
-   ],
-   "notYetSourced": [
-    "VN",
-    "GE",
-    "MX"
    ]
   },
   {
@@ -83,7 +67,7 @@
     "Offer a path from remote work visa to residence",
     "Let visa holders bring their families"
    ],
-   "weights": {
+   "goalWeights": {
     "tax": 2,
     "tourism": 3,
     "startups": 2
@@ -91,35 +75,19 @@
    "strong": [
     {
      "code": "MY",
-     "name": "Malaysia",
      "note": "Initial stay of 3 to 12 months, with up to three 12-month renewals, for a maximum of 48 months.",
      "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf"
     },
     {
      "code": "PT",
-     "name": "Portugal",
      "note": "The remote work route leads to a residence permit, not only a visa.",
      "source": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe"
     },
     {
      "code": "ES",
-     "name": "Spain",
      "note": "The teleworker route is a residence permit, not only a visa.",
      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739"
     }
-   ],
-   "partial": [
-    "TH",
-    "MX"
-   ],
-   "notYetSourced": [
-    "VN",
-    "ID",
-    "PH",
-    "EE",
-    "GE",
-    "CO",
-    "CR"
    ]
   },
   {
@@ -131,7 +99,7 @@
     "Let remote work visa holders switch into it in-country",
     "Link it to accelerators and investment agencies"
    ],
-   "weights": {
+   "goalWeights": {
     "tax": 1,
     "tourism": 0,
     "startups": 3
@@ -139,45 +107,29 @@
    "strong": [
     {
      "code": "TH",
-     "name": "Thailand",
      "note": "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
      "source": "https://smart-visa.boi.go.th/smart/pages/smart_s.html"
     },
     {
      "code": "MY",
-     "name": "Malaysia",
      "note": "Malaysia Tech Entrepreneur Programme, run by MDEC.",
      "source": "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf"
     },
     {
      "code": "PT",
-     "name": "Portugal",
      "note": "StartUP Visa residence permit for immigrant entrepreneurs (Art. 89, no. 4).",
      "source": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-imigrantes-empreendedores-startup-visa-art-89-o-n-o-4"
     },
     {
      "code": "ES",
-     "name": "Spain",
      "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739"
     },
     {
      "code": "EE",
-     "name": "Estonia",
      "note": "Residence permit for start-up entrepreneurs (Police and Border Guard Board).",
      "source": "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs"
     }
-   ],
-   "partial": [
-    "PH",
-    "GE",
-    "CO"
-   ],
-   "notYetSourced": [
-    "VN",
-    "ID",
-    "MX",
-    "CR"
    ]
   },
   {
@@ -189,28 +141,12 @@
     "Accept a passport and remote work visa as enough ID",
     "Encourage banks to offer non-resident accounts"
    ],
-   "weights": {
+   "goalWeights": {
     "tax": 2,
     "tourism": 1,
     "startups": 2
    },
-   "strong": [],
-   "partial": [
-    "TH",
-    "ID",
-    "PT",
-    "ES",
-    "EE",
-    "GE",
-    "MX",
-    "CO",
-    "CR"
-   ],
-   "notYetSourced": [
-    "VN",
-    "MY",
-    "PH"
-   ]
+   "strong": []
   },
   {
    "lever": "business_registration",
@@ -221,7 +157,7 @@
     "Publish English-language guidance",
     "Allow registration from abroad"
    ],
-   "weights": {
+   "goalWeights": {
     "tax": 1,
     "tourism": 0,
     "startups": 3
@@ -229,25 +165,10 @@
    "strong": [
     {
      "code": "PT",
-     "name": "Portugal",
      "note": "Empresa 2.0: create a company online in a few steps.",
      "source": "https://registo.justica.gov.pt/Empresa/Criar-empresa"
     }
-   ],
-   "partial": [
-    "TH",
-    "VN",
-    "ID",
-    "MY",
-    "PH",
-    "ES",
-    "EE",
-    "GE",
-    "MX",
-    "CO",
-    "CR"
-   ],
-   "notYetSourced": []
+   ]
   },
   {
    "lever": "tax_clarity",
@@ -258,28 +179,12 @@
     "State clear day-count thresholds",
     "Offer a simple regime for remote work visa holders"
    ],
-   "weights": {
+   "goalWeights": {
     "tax": 3,
     "tourism": 1,
     "startups": 2
    },
-   "strong": [],
-   "partial": [
-    "TH",
-    "VN",
-    "ID",
-    "MY",
-    "PT",
-    "ES",
-    "EE",
-    "CO",
-    "CR"
-   ],
-   "notYetSourced": [
-    "PH",
-    "GE",
-    "MX"
-   ]
+   "strong": []
   },
   {
    "lever": "nomad_event",
@@ -290,7 +195,7 @@
     "List nomad events on official calendars",
     "Pair events with coworking and coliving weeks"
    ],
-   "weights": {
+   "goalWeights": {
     "tax": 0,
     "tourism": 3,
     "startups": 1
@@ -298,55 +203,39 @@
    "strong": [
     {
      "code": "TH",
-     "name": "Thailand",
      "note": "Nomad Summit, an annual gathering: the Chiang Mai 2027 edition is listed for 15–24 Jan 2027. The organiser reports 10+ editions since 2015.",
      "source": "https://www.nomadsummit.com/"
     },
     {
      "code": "VN",
-     "name": "Vietnam",
      "note": "Da Nang Nomad Fest, listed for 19–28 March 2027.",
      "source": "https://www.danangnomadfest.com/"
     },
     {
      "code": "PH",
-     "name": "Philippines",
      "note": "Nomads in Paradise festival, El Nido, listed for 30 April–9 May 2027.",
      "source": "https://nomads-in-paradise.com/"
     },
     {
      "code": "PT",
-     "name": "Portugal",
      "note": "The Nomad World, Porto.",
      "source": "https://www.thenomadworld.org/"
     },
     {
      "code": "ES",
-     "name": "Spain",
      "note": "Alicante Nomad Summit.",
      "source": "https://alicantenomadsummit.com/editions/2026/"
     },
     {
      "code": "EE",
-     "name": "Estonia",
      "note": "Nomad Summit Remote Work Edition, Tallinn, 3–5 Jul 2026, on the official e-Residency events calendar.",
      "source": "https://www.e-resident.gov.ee/events-calendar/nomad-summit-remote-work-edition/"
     },
     {
      "code": "CO",
-     "name": "Colombia",
      "note": "Nomada Festival, Santa Marta, listed for 4–8 September 2027.",
      "source": "https://nomadafestival.com/colombia/"
     }
-   ],
-   "partial": [
-    "MY"
-   ],
-   "notYetSourced": [
-    "ID",
-    "GE",
-    "MX",
-    "CR"
    ]
   },
   {
@@ -358,7 +247,7 @@
     "Host meetups that bring locals and remote workers together",
     "Map coworking and community spaces"
    ],
-   "weights": {
+   "goalWeights": {
     "tax": 1,
     "tourism": 2,
     "startups": 2
@@ -366,30 +255,14 @@
    "strong": [
     {
      "code": "TH",
-     "name": "Thailand",
      "note": "Bangkok Digital Nomads runs weekly meetups for nomads and locals; its next meetup is listed for 13 Dec.",
      "source": "https://bangkokdigitalnomads.org/"
     },
     {
      "code": "PT",
-     "name": "Portugal",
      "note": "Digital Nomads Association Portugal.",
      "source": "https://dnaportugal.pt/en/"
     }
-   ],
-   "partial": [
-    "ID",
-    "GE",
-    "MX"
-   ],
-   "notYetSourced": [
-    "VN",
-    "MY",
-    "PH",
-    "ES",
-    "EE",
-    "CO",
-    "CR"
    ]
   }
  ]

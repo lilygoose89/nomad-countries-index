@@ -1,249 +1,627 @@
 {
+ "disclaimer": "Research, not legal advice. Check official sources before acting.",
  "code": "GE",
  "name": "Georgia",
  "region": "Caucasus",
- "scores": {
+ "score": {
+  "score": 40,
+  "coverage": 68
+ },
+ "goalScores": {
   "tax": {
-   "score": 50,
-   "coverage": 50
+   "score": 43,
+   "coverage": 62
   },
   "tourism": {
-   "score": 50,
-   "coverage": 25
+   "score": 38,
+   "coverage": 60
   },
   "startups": {
-   "score": 50,
-   "coverage": 50
-  },
-  "all": {
-   "score": 50,
-   "coverage": 50
+   "score": 41,
+   "coverage": 79
   }
  },
- "changeable": [
+ "factors": [
   {
-   "factor": "nomad_visa",
+   "key": "nomad_visa",
    "name": "Remote Work Visa",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "visa",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "The Remotely from Georgia programme is reported to have ended (third-party source). Not yet confirmed officially.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "long_stay",
+   "key": "long_stay",
    "name": "Long Stay or Residence Path",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "visa",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "startup_visa",
+   "key": "startup_visa",
    "name": "Startup or Founder Visa",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "business",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Government residency guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status.",
    "source": "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "bank_account",
+   "key": "bank_account",
    "name": "Bank Account Access",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "banking",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Bank page for non-resident customers.",
    "source": "https://bankofgeorgia.ge/en/retail/non-resident",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "business_registration",
+   "key": "business_registration",
    "name": "Business Registration",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "business",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Public Registry fees and terms for business registration.",
    "source": "https://napr.gov.ge/EN/page/fees-and-terms",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "tax_clarity",
+   "key": "tax_clarity",
    "name": "Clear Tax Rules",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "tax",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Only third-party sources found so far.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "nomad_event",
+   "key": "nomad_event",
    "name": "Annual Nomad Event",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "lifestyle",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "community",
+   "key": "community",
    "name": "Nomad Community",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "lifestyle",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Regular nomad meetups in Tbilisi.",
    "source": "https://nomads.com/meetups/tbilisi",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
-  }
- ],
- "context": [
+  },
   {
-   "factor": "english",
+   "key": "internet",
+   "name": "Internet Speed",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "55.65",
+   "normalised": 0,
+   "note": "Median fixed broadband download 55.65 Mbps, world rank 132 (Speedtest Global Index, Oct 2026).",
+   "source": "https://www.speedtest.net/global-index/georgia",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "safety",
+   "name": "Safety and Peace",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "2.066",
+   "normalised": 0.511467889908257,
+   "note": "Global Peace Index 2026: rank 94, score 2.066 (lower is more peaceful).",
+   "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "healthcare",
+   "name": "Health Care",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "56.5",
+   "normalised": 0,
+   "note": "Health Care Index 56.5 (Numbeo).",
+   "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "air",
+   "name": "Air Quality",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "16.9",
+   "normalised": 0.5219123505976095,
+   "note": "Average PM2.5 16.9 µg/m³ in 2025 (IQAir World Air Quality Report).",
+   "source": "https://www.iqair.com/world-most-polluted-countries",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "english",
    "name": "English Proficiency",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "540",
+   "normalised": 0.6733668341708543,
    "note": "EF English Proficiency Index: ranked #32, score 540.",
    "source": "https://www.ef.com/wwen/epi/regions/europe/georgia/",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "climate",
-   "name": "Climate",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Average yearly temperature 9.01 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
-   "source": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "flights",
-   "name": "International Flight Access",
-   "type": "fixed",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
-  },
-  {
-   "factor": "tourism_profile",
-   "name": "Tourism Profile",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "5,521,866 international tourist trips in 2025 (Georgian National Tourism Administration).",
-   "source": "https://api.gnta.ge/storage/files/doc/georgian-tourism-in-figures-2025.pdf",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "cost_of_living",
+   "key": "cost",
    "name": "Cost of Living",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Cost of Living Index 34.9 (Numbeo, 2026 mid-year).",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "34.9",
+   "normalised": 0.7060518731988472,
+   "note": "Cost of Living Index 34.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
    "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "expat_founders",
-   "name": "Foreign-Founded Businesses",
-   "type": "signal",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "key": "tourism",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "5.52",
+   "normalised": 0.027487747709354353,
+   "note": "5.52 million international arrivals in 2025.",
+   "source": "https://api.gnta.ge/storage/files/doc/georgian-tourism-in-figures-2025.pdf",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "startup_eco",
+   "name": "Startup Ecosystem",
+   "type": "fixed",
+   "category": "business",
+   "raw": "66",
+   "normalised": 0.15625,
+   "note": "Ranked #66 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+   "source": "https://www.startupblink.com/startup-ecosystem/georgia",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "lgbtq",
+   "name": "LGBTQ+ Legal Climate",
+   "type": "changeable",
+   "category": "lifestyle",
+   "raw": "46",
+   "normalised": 0.41935483870967744,
+   "note": "Equaldex Legal Index 46 of 100 (Equality Index 30).",
+   "source": "https://www.equaldex.com/equality-index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "double_tax_treaties",
+   "name": "Double Taxation Agreements in Force",
+   "type": "changeable",
+   "category": "tax",
+   "raw": "57",
+   "normalised": 0.5764705882352941,
+   "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+   "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   }
  ],
- "exaSources": {
-  "nomad_visa": {
-   "query": "Georgia official digital nomad remote worker visa requirements duration renewal",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://new.matsne.gov.ge/en/document/download/2278806/20/en/pdf",
-    "https://legal.ge/en/service/migration-and-immigration-law-en/digital-nomad-visas-1411-en",
-    "https://doit.gov.ge/en/view",
-    "https://www.nomadzine.com/visa/georgia",
-    "https://www.stampednomad.com/visas/georgia-digital-nomad-visa"
-   ]
+ "context": [
+  {
+   "name": "Climate",
+   "note": "Average yearly temperature 9.01 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+   "ver": "Checked"
   },
-  "startup_visa": {
-   "query": "Georgia official startup visa entrepreneur residence permit for foreign founders",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
-    "https://doit.gov.ge/en/view",
-    "https://legal.ge/en/service/migration-and-immigration-law-en/self-employment-visa-en",
-    "https://www.euraxess.ge/georgia/information-assistance/living-georgia/residence-permit",
-    "https://citizeo.com/resources/pathways/ge_d2_business_residence"
-   ]
+  {
+   "name": "Foreign-Founded Businesses",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   },
-  "bank_account": {
-   "query": "Georgia can foreigners open a bank account requirements non-resident",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://bankofgeorgia.ge/en/retail/non-resident",
-    "https://georgiainsider.ge/open-bank-account-georgia.html",
-    "https://www.legal500.com/intelligence/georgia/finance-and-banking/georgian-bank-accounts-opening-for-expats",
-    "https://entergeorgia.com/how-to/open-bank-account-georgia-foreigner/",
-    "https://georgiaexpats.com/guides/banking/"
-   ]
-  },
-  "business_registration": {
-   "query": "Georgia how foreigners register a company official government business registration",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://napr.gov.ge/EN/page/fees-and-terms",
-    "https://www.investingeorgia.org/resources/how-to-register-a-business/",
-    "https://napr.gov.ge/EN/page/consultation-cards/business-registration-consultation",
-    "https://www.enterprisegeorgia.gov.ge/uploads/files/publications/5b4dd7ca6010a-1.pdf",
-    "https://napr.gov.ge/EN/page/frequently-asked-questions/business-registration-faq"
-   ]
-  },
-  "remote_tax": {
-   "query": "Georgia tax residency rules for remote workers digital nomads foreign income",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://mybookkeeper.ge/blog/does-georgia-tax-foreign-income/",
-    "https://residencyingeorgia.com/georgia-tax-residency/foreign-income",
-    "https://relocation.ge/en/georgia-for-digital-nomads/",
-    "https://nomadalmanac.com/countries/georgia/tax",
-    "https://mmlaw.ge/en/foreigners/working-remotely-from-georgia/"
-   ]
-  },
-  "community": {
-   "query": "Georgia digital nomad festival conference coworking community association",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://nomads.com/meetups/tbilisi",
-    "https://cospace.ge/newsletter",
-    "https://wifitribe.co/chapter-georgia-tbilisi/",
-    "https://cospace.world/en",
-    "https://itsocialevent.com/blog/tbilisi~how-to-network-as-a-developer-or-digital-nomad-in-tbilisi"
-   ]
+  {
+   "name": "International Flight Access",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   }
+ ],
+ "topChanges": {
+  "ranked": [
+   {
+    "factor": "double_tax_treaties",
+    "name": "Double Taxation Agreements in Force",
+    "priority": 13.6,
+    "gap": 0.42,
+    "weight": 4,
+    "peersAhead": 8,
+    "current": {
+     "norm": 0.5764705882352941,
+     "raw": "57",
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "ver": "Unverified"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "93",
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "ver": "Unverified"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 0.6235294117647059,
+      "raw": "61",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "VN",
+      "name": "Vietnam",
+      "norm": 0.8470588235294118,
+      "raw": "80",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ID",
+      "name": "Indonesia",
+      "norm": 0.7176470588235294,
+      "raw": "69",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MY",
+      "name": "Malaysia",
+      "norm": 0.7764705882352941,
+      "raw": "74",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 0.8352941176470589,
+      "raw": "79",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "93",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 0.611764705882353,
+      "raw": "60",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MX",
+      "name": "Mexico",
+      "norm": 0.7058823529411765,
+      "raw": "68",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     }
+    ]
+   },
+   {
+    "factor": "lgbtq",
+    "name": "LGBTQ+ Legal Climate",
+    "priority": 10.5,
+    "gap": 0.58,
+    "weight": 2,
+    "peersAhead": 9,
+    "current": {
+     "norm": 0.41935483870967744,
+     "raw": "46",
+     "note": "Equaldex Legal Index 46 of 100 (Equality Index 30).",
+     "src": "https://www.equaldex.com/equality-index",
+     "ver": "Checked"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "100",
+     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+     "src": "https://www.equaldex.com/equality-index",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 0.6021505376344086,
+      "raw": "63",
+      "note": "Equaldex Legal Index 63 of 100 (Equality Index 66).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "VN",
+      "name": "Vietnam",
+      "norm": 0.4731182795698925,
+      "raw": "51",
+      "note": "Equaldex Legal Index 51 of 100 (Equality Index 52).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "PH",
+      "name": "Philippines",
+      "norm": 0.45161290322580644,
+      "raw": "49",
+      "note": "Equaldex Legal Index 49 of 100 (Equality Index 54).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 0.9354838709677419,
+      "raw": "94",
+      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "100",
+      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 0.6989247311827957,
+      "raw": "72",
+      "note": "Equaldex Legal Index 72 of 100 (Equality Index 58).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "MX",
+      "name": "Mexico",
+      "norm": 0.8494623655913979,
+      "raw": "86",
+      "note": "Equaldex Legal Index 86 of 100 (Equality Index 70).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "CO",
+      "name": "Colombia",
+      "norm": 0.9139784946236559,
+      "raw": "92",
+      "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "CR",
+      "name": "Costa Rica",
+      "norm": 0.8387096774193549,
+      "raw": "85",
+      "note": "Equaldex Legal Index 85 of 100 (Equality Index 69).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "startup_visa",
+    "name": "Startup or Founder Visa",
+    "priority": 10,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 5,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "Government residency guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status.",
+     "src": "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+     "ver": "Checked"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+     "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+     "ver": "Checked"
+    },
+    "timeline": "Law 28/2022 dated 21 December 2022",
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
+      "src": "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+      "ver": "Checked"
+     },
+     {
+      "code": "MY",
+      "name": "Malaysia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Malaysia Tech Entrepreneur Programme, run by MDEC.",
+      "src": "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "StartUP Visa residence permit for immigrant entrepreneurs (Art. 89, no. 4).",
+      "src": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-imigrantes-empreendedores-startup-visa-art-89-o-n-o-4",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+      "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Residence permit for start-up entrepreneurs (Police and Border Guard Board).",
+      "src": "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "community",
+    "name": "Nomad Community",
+    "priority": 5,
+    "gap": 0.5,
+    "weight": 5,
+    "peersAhead": 2,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "Regular nomad meetups in Tbilisi.",
+     "src": "https://nomads.com/meetups/tbilisi",
+     "ver": "Checked"
+    },
+    "model": "TH",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Bangkok Digital Nomads runs weekly meetups for nomads and locals; its next meetup is listed for 13 Dec.",
+     "src": "https://bangkokdigitalnomads.org/",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Bangkok Digital Nomads runs weekly meetups for nomads and locals; its next meetup is listed for 13 Dec.",
+      "src": "https://bangkokdigitalnomads.org/",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Digital Nomads Association Portugal.",
+      "src": "https://dnaportugal.pt/en/",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "business_registration",
+    "name": "Business Registration",
+    "priority": 2,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 1,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "Public Registry fees and terms for business registration.",
+     "src": "https://napr.gov.ge/EN/page/fees-and-terms",
+     "ver": "Checked"
+    },
+    "model": "PT",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Empresa 2.0: create a company online in a few steps.",
+     "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Empresa 2.0: create a company online in a few steps.",
+      "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+      "ver": "Checked"
+     }
+    ]
+   }
+  ],
+  "needsSourcing": [
+   "Remote Work Visa",
+   "Long Stay or Residence Path",
+   "Clear Tax Rules",
+   "Annual Nomad Event"
+  ]
  }
 }

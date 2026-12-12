@@ -1,249 +1,681 @@
 {
+ "disclaimer": "Research, not legal advice. Check official sources before acting.",
  "code": "PH",
  "name": "Philippines",
  "region": "Southeast Asia",
- "scores": {
+ "score": {
+  "score": 52,
+  "coverage": 69
+ },
+ "goalScores": {
   "tax": {
-   "score": 50,
-   "coverage": 38
+   "score": 47,
+   "coverage": 62
   },
   "tourism": {
-   "score": 75,
-   "coverage": 25
+   "score": 55,
+   "coverage": 72
   },
   "startups": {
-   "score": 56,
-   "coverage": 50
-  },
-  "all": {
-   "score": 61,
-   "coverage": 50
+   "score": 51,
+   "coverage": 71
   }
  },
- "changeable": [
+ "factors": [
   {
-   "factor": "nomad_visa",
+   "key": "nomad_visa",
    "name": "Remote Work Visa",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "visa",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Executive Order No. 86 (April 2025) authorizes the Department of Foreign Affairs to issue Digital Nomad Visas.",
    "source": "https://www.lawphil.net/executive/execord/eo2025/eo_86_2025.html",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "long_stay",
+   "key": "long_stay",
    "name": "Long Stay or Residence Path",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "visa",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "startup_visa",
+   "key": "startup_visa",
    "name": "Startup or Founder Visa",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "business",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "Republic Act No. 11337, the Innovative Startup Act.",
    "source": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "bank_account",
+   "key": "bank_account",
    "name": "Bank Account Access",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "banking",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "business_registration",
+   "key": "business_registration",
    "name": "Business Registration",
    "type": "changeable",
-   "status": 1,
-   "statusLabel": "Partial",
+   "category": "business",
+   "raw": "Partial",
+   "normalised": 0.5,
    "note": "OneSEC one-day e-registration of companies.",
    "source": "https://esparc.sec.gov.ph/application/select-one-sec",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "tax_clarity",
+   "key": "tax_clarity",
    "name": "Clear Tax Rules",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "tax",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Only third-party sources found so far.",
    "source": null,
    "verification": null,
    "lastChecked": null
   },
   {
-   "factor": "nomad_event",
+   "key": "nomad_event",
    "name": "Annual Nomad Event",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
+   "category": "lifestyle",
+   "raw": "Strong",
+   "normalised": 1,
    "note": "Nomads in Paradise festival, El Nido, listed for 30 April–9 May 2027.",
    "source": "https://nomads-in-paradise.com/",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "community",
+   "key": "community",
    "name": "Nomad Community",
    "type": "changeable",
-   "status": null,
-   "statusLabel": "Not yet sourced",
+   "category": "lifestyle",
+   "raw": "Not yet sourced",
+   "normalised": null,
    "note": "Not yet sourced.",
    "source": null,
    "verification": null,
    "lastChecked": null
-  }
- ],
- "context": [
+  },
   {
-   "factor": "english",
+   "key": "internet",
+   "name": "Internet Speed",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "193.47",
+   "normalised": 0.43387376042814413,
+   "note": "Median fixed broadband download 193.47 Mbps, world rank 72 (Speedtest Global Index, Oct 2026).",
+   "source": "https://www.speedtest.net/global-index/philippines",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "safety",
+   "name": "Safety and Peace",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "2.092",
+   "normalised": 0.4915902140672782,
+   "note": "Global Peace Index 2026: rank 102, score 2.092 (lower is more peaceful).",
+   "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "healthcare",
+   "name": "Health Care",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "67",
+   "normalised": 0.49763033175355464,
+   "note": "Health Care Index 67 (Numbeo).",
+   "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "air",
+   "name": "Air Quality",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "19",
+   "normalised": 0.43824701195219123,
+   "note": "Average PM2.5 19 µg/m³ in 2025 (IQAir World Air Quality Report).",
+   "source": "https://www.iqair.com/world-most-polluted-countries",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "english",
    "name": "English Proficiency",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "565",
+   "normalised": 0.7989949748743719,
    "note": "EF English Proficiency Index: ranked #25, score 565.",
    "source": "https://www.ef.com/wwen/epi/regions/asia/philippines/",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "climate",
-   "name": "Climate",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Average yearly temperature 27.10 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
-   "source": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "flights",
-   "name": "International Flight Access",
-   "type": "fixed",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
-  },
-  {
-   "factor": "tourism_profile",
-   "name": "Tourism Profile",
-   "type": "fixed",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Over 6.4 million foreign visitor arrivals in 2025 (Department of Tourism, via the Philippine Information Agency).",
-   "source": "https://pia.gov.ph/news/dot-ph-tourism-tells-story-of-resilience-amid-headwinds/",
-   "verification": "Checked",
-   "lastChecked": "2026-12-12"
-  },
-  {
-   "factor": "cost_of_living",
+   "key": "cost",
    "name": "Cost of Living",
-   "type": "slow",
-   "status": 1,
-   "statusLabel": "Partial",
-   "note": "Cost of Living Index 29.1 (Numbeo, 2026 mid-year).",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "29.1",
+   "normalised": 0.8731988472622477,
+   "note": "Cost of Living Index 29.1 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
    "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
    "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
-   "factor": "expat_founders",
-   "name": "Foreign-Founded Businesses",
-   "type": "signal",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "key": "tourism",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "6.4",
+   "normalised": 0.03686341359471554,
+   "note": "6.4 million international arrivals in 2025.",
+   "source": "https://pia.gov.ph/news/dot-ph-tourism-tells-story-of-resilience-amid-headwinds/",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "startup_eco",
+   "name": "Startup Ecosystem",
+   "type": "fixed",
+   "category": "business",
+   "raw": "63",
+   "normalised": 0.203125,
+   "note": "Ranked #63 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+   "source": "https://www.startupblink.com/startup-ecosystem/philippines",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "lgbtq",
+   "name": "LGBTQ+ Legal Climate",
+   "type": "changeable",
+   "category": "lifestyle",
+   "raw": "49",
+   "normalised": 0.45161290322580644,
+   "note": "Equaldex Legal Index 49 of 100 (Equality Index 54).",
+   "source": "https://www.equaldex.com/equality-index",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "double_tax_treaties",
+   "name": "Double Taxation Agreements in Force",
+   "type": "changeable",
+   "category": "tax",
+   "raw": "41",
+   "normalised": 0.38823529411764707,
+   "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+   "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   }
  ],
- "exaSources": {
-  "nomad_visa": {
-   "query": "Philippines official digital nomad remote worker visa requirements duration renewal",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.lawphil.net/executive/execord/eo2025/eo_86_2025.html",
-    "https://pco.gov.ph/news_releases/pbbm-allows-issuance-of-dnvs-to-non-immigrant-aliens/",
-    "https://governance.neda.gov.ph/marcos-approves-visas-for-digital-nomads/",
-    "https://kpmg.com/xx/en/our-insights/gms-flash-alert/flash-alert-2025-088.html",
-    "https://chambers.com/articles/tracing-the-widening-arc-from-work-permits-to-world-wanderers-key-updates-in-philippine-immigration-2"
-   ]
+ "context": [
+  {
+   "name": "Climate",
+   "note": "Average yearly temperature 27.10 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+   "ver": "Checked"
   },
-  "startup_visa": {
-   "query": "Philippines official startup visa entrepreneur residence permit for foreign founders",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://ttfc.law/blog/2026-03-06-philippine-startup-visa-foreign-founders-ra-11337/",
-    "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
-    "https://source.gosupra.com/widget/provision/269001",
-    "https://www.dost.gov.ph/phocadownload/Downloads/Resources/IRR/IRR-R.A.-11337-Innovative-Startup-Act_signed.pdf",
-    "https://immigration.gov.ph/visas/special-visa-for-employment-generation/"
-   ]
+  {
+   "name": "Foreign-Founded Businesses",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   },
-  "bank_account": {
-   "query": "Philippines can foreigners open a bank account requirements non-resident",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.sterlingbankasia.com/personal/deposit/solo-savings-account",
-    "https://www.securitybank.com/personal/accounts/foreign-currency/us-dollar/",
-    "https://www.expatden.com/philippines/open-bank-account-philippines/",
-    "https://wise.com/ph/blog/foreigner-open-bank-account",
-    "https://globallawexperts.com/news/opening-a-bank-account-in-the-philippines-peculiarities-of-the-local-banking-system"
-   ]
-  },
-  "business_registration": {
-   "query": "Philippines how foreigners register a company official government business registration",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://esparc.sec.gov.ph/application/select-one-sec",
-    "https://esparc.sec.gov.ph/application/select-regular",
-    "https://orus.bir.gov.ph/faqs",
-    "https://boi.gov.ph/wp-content/uploads/2026/02/Doing-Business-in-the-Philippines-2026.pdf",
-    "https://boi.gov.ph/how-to-setup-business/setting-up/enterprise-types/"
-   ]
-  },
-  "remote_tax": {
-   "query": "Philippines tax residency rules for remote workers digital nomads foreign income",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://www.lawyer-philippines.com/articles/resident-alien-taxation-in-the-philippines-ra-8424-how-srrv-visa-status-affects-tax-on-foreign-income",
-    "https://www.icnl.org/wp-content/uploads/RA10963.pdf",
-    "https://bir-online-tools.com/blog/posts/digital-nomads-remote-workers-foreign-employer-bir-tax/",
-    "https://www.respicio.ph/commentaries/income-tax-liabilities-for-digital-nomads-and-us-company-employees-in-the-philippines",
-    "https://www.respicio.ph/commentaries/philippine-tax-residency-on-a-tourist-visa"
-   ]
-  },
-  "community": {
-   "query": "Philippines digital nomad festival conference coworking community association",
-   "retrieved": "2026-12-12",
-   "urls": [
-    "https://nomads-in-paradise.com/",
-    "https://digitalnomadassociationphilippines.com/",
-    "https://digitalnomadassociationphilippines.com/events/",
-    "https://www.thedigitalnomad.asia/event_listing_category/philippines/",
-    "https://reorient.guide/events/philippines/nomads-in-paradise"
-   ]
+  {
+   "name": "International Flight Access",
+   "note": "Not yet sourced.",
+   "src": null,
+   "ver": null
   }
+ ],
+ "topChanges": {
+  "ranked": [
+   {
+    "factor": "nomad_visa",
+    "name": "Remote Work Visa",
+    "priority": 28,
+    "gap": 0.5,
+    "weight": 7,
+    "peersAhead": 8,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "Executive Order No. 86 (April 2025) authorizes the Department of Foreign Affairs to issue Digital Nomad Visas.",
+     "src": "https://www.lawphil.net/executive/execord/eo2025/eo_86_2025.html",
+     "ver": "Checked"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Law 28/2022 (Startups Law) creates a visa and residence permit for international teleworkers.",
+     "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+     "ver": "Checked"
+    },
+    "timeline": "Law 28/2022 dated 21 December 2022",
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Destination Thailand Visa (DTV) for digital nomads, remote workers and freelancers working for entities outside Thailand. Multiple entry for 5 years, up to 180 days per entry.",
+      "src": "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+      "ver": "Checked"
+     },
+     {
+      "code": "ID",
+      "name": "Indonesia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "E33G remote worker visa: 1 year, multiple re-entry, no local sponsor. Requires USD 60,000 a year in income and a USD 2,000 balance. Estimated cost IDR 7,000,000.",
+      "src": "https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/e33g-visa-guide-en.pdf",
+      "ver": "Checked"
+     },
+     {
+      "code": "MY",
+      "name": "Malaysia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "DE Rantau Nomad Pass. Minimum annual income USD 36,000 for tech talent and USD 60,000 for non-tech.",
+      "src": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Residence permit for remote professional activity, with a matching residence visa (AIMA).",
+      "src": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Law 28/2022 (Startups Law) creates a visa and residence permit for international teleworkers.",
+      "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Digital Nomad Visa: up to 1 year. Income of at least €4,500 a month (gross) over the previous six months. State fee €120.",
+      "src": "https://washington.mfa.ee/digital-nomad-visa/",
+      "ver": "Checked"
+     },
+     {
+      "code": "CO",
+      "name": "Colombia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Visa V for digital nomads: remote work for foreign companies, or starting a digital content or IT venture. Income of at least three monthly minimum wages over the last 3 months.",
+      "src": "https://cancilleria.gov.co/node/26950",
+      "ver": "Checked"
+     },
+     {
+      "code": "CR",
+      "name": "Costa Rica",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Digital Nomads immigration category (Law 10008).",
+      "src": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Digital-Nomads.aspx",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "double_tax_treaties",
+    "name": "Double Taxation Agreements in Force",
+    "priority": 22,
+    "gap": 0.61,
+    "weight": 4,
+    "peersAhead": 9,
+    "current": {
+     "norm": 0.38823529411764707,
+     "raw": "41",
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "ver": "Unverified"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "93",
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "ver": "Unverified"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 0.6235294117647059,
+      "raw": "61",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "VN",
+      "name": "Vietnam",
+      "norm": 0.8470588235294118,
+      "raw": "80",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ID",
+      "name": "Indonesia",
+      "norm": 0.7176470588235294,
+      "raw": "69",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MY",
+      "name": "Malaysia",
+      "norm": 0.7764705882352941,
+      "raw": "74",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 0.8352941176470589,
+      "raw": "79",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "93",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 0.611764705882353,
+      "raw": "60",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "GE",
+      "name": "Georgia",
+      "norm": 0.5764705882352941,
+      "raw": "57",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MX",
+      "name": "Mexico",
+      "norm": 0.7058823529411765,
+      "raw": "68",
+      "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+      "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+      "ver": "Unverified"
+     }
+    ]
+   },
+   {
+    "factor": "startup_visa",
+    "name": "Startup or Founder Visa",
+    "priority": 10,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 5,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "Republic Act No. 11337, the Innovative Startup Act.",
+     "src": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
+     "ver": "Checked"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+     "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+     "ver": "Checked"
+    },
+    "timeline": "Law 28/2022 dated 21 December 2022",
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
+      "src": "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+      "ver": "Checked"
+     },
+     {
+      "code": "MY",
+      "name": "Malaysia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Malaysia Tech Entrepreneur Programme, run by MDEC.",
+      "src": "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "StartUP Visa residence permit for immigrant entrepreneurs (Art. 89, no. 4).",
+      "src": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-imigrantes-empreendedores-startup-visa-art-89-o-n-o-4",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+      "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Residence permit for start-up entrepreneurs (Police and Border Guard Board).",
+      "src": "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "lgbtq",
+    "name": "LGBTQ+ Legal Climate",
+    "priority": 8.8,
+    "gap": 0.55,
+    "weight": 2,
+    "peersAhead": 8,
+    "current": {
+     "norm": 0.45161290322580644,
+     "raw": "49",
+     "note": "Equaldex Legal Index 49 of 100 (Equality Index 54).",
+     "src": "https://www.equaldex.com/equality-index",
+     "ver": "Checked"
+    },
+    "model": "ES",
+    "modelFact": {
+     "norm": 1,
+     "raw": "100",
+     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+     "src": "https://www.equaldex.com/equality-index",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "TH",
+      "name": "Thailand",
+      "norm": 0.6021505376344086,
+      "raw": "63",
+      "note": "Equaldex Legal Index 63 of 100 (Equality Index 66).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "VN",
+      "name": "Vietnam",
+      "norm": 0.4731182795698925,
+      "raw": "51",
+      "note": "Equaldex Legal Index 51 of 100 (Equality Index 52).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 0.9354838709677419,
+      "raw": "94",
+      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "100",
+      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 0.6989247311827957,
+      "raw": "72",
+      "note": "Equaldex Legal Index 72 of 100 (Equality Index 58).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "MX",
+      "name": "Mexico",
+      "norm": 0.8494623655913979,
+      "raw": "86",
+      "note": "Equaldex Legal Index 86 of 100 (Equality Index 70).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "CO",
+      "name": "Colombia",
+      "norm": 0.9139784946236559,
+      "raw": "92",
+      "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     },
+     {
+      "code": "CR",
+      "name": "Costa Rica",
+      "norm": 0.8387096774193549,
+      "raw": "85",
+      "note": "Equaldex Legal Index 85 of 100 (Equality Index 69).",
+      "src": "https://www.equaldex.com/equality-index",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "business_registration",
+    "name": "Business Registration",
+    "priority": 2,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 1,
+    "current": {
+     "norm": 0.5,
+     "raw": "Partial",
+     "note": "OneSEC one-day e-registration of companies.",
+     "src": "https://esparc.sec.gov.ph/application/select-one-sec",
+     "ver": "Checked"
+    },
+    "model": "PT",
+    "modelFact": {
+     "norm": 1,
+     "raw": "Strong",
+     "note": "Empresa 2.0: create a company online in a few steps.",
+     "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "Strong",
+      "note": "Empresa 2.0: create a company online in a few steps.",
+      "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+      "ver": "Checked"
+     }
+    ]
+   }
+  ],
+  "needsSourcing": [
+   "Long Stay or Residence Path",
+   "Bank Account Access",
+   "Clear Tax Rules",
+   "Nomad Community"
+  ]
  }
 }

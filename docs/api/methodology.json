@@ -1,123 +1,240 @@
 {
- "objectives": {
-  "tax": {
-   "name": "Capture Tax Revenue",
-   "short": "Tax",
-   "blurb": "Turn longer stays into registered, tax-paying residents and businesses."
-  },
-  "tourism": {
-   "name": "Boost Tourism Through Longer Stays",
-   "short": "Tourism",
-   "blurb": "Remote workers stay weeks or months, not days. Make that easy and they spend locally all year."
-  },
-  "startups": {
-   "name": "Attract Builders and Founders",
-   "short": "Startups",
-   "blurb": "Let remote workers discover the country first, then give the builders among them a clear path to start a company."
-  }
- },
- "factors": {
-  "nomad_visa": {
+ "factors": [
+  {
+   "key": "nomad_visa",
    "name": "Remote Work Visa",
    "type": "changeable",
-   "w": {
+   "category": "visa",
+   "direction": 1,
+   "goalWeights": {
     "tax": 3,
     "tourism": 3,
     "startups": 1
-   }
+   },
+   "defaultWeight": 7
   },
-  "long_stay": {
+  {
+   "key": "long_stay",
    "name": "Long Stay or Residence Path",
    "type": "changeable",
-   "w": {
+   "category": "visa",
+   "direction": 1,
+   "goalWeights": {
     "tax": 2,
     "tourism": 3,
     "startups": 2
-   }
+   },
+   "defaultWeight": 7
   },
-  "startup_visa": {
+  {
+   "key": "startup_visa",
    "name": "Startup or Founder Visa",
    "type": "changeable",
-   "w": {
+   "category": "business",
+   "direction": 1,
+   "goalWeights": {
     "tax": 1,
     "tourism": 0,
     "startups": 3
-   }
+   },
+   "defaultWeight": 4
   },
-  "bank_account": {
+  {
+   "key": "bank_account",
    "name": "Bank Account Access",
    "type": "changeable",
-   "w": {
+   "category": "banking",
+   "direction": 1,
+   "goalWeights": {
     "tax": 2,
     "tourism": 1,
     "startups": 2
-   }
+   },
+   "defaultWeight": 5
   },
-  "business_registration": {
+  {
+   "key": "business_registration",
    "name": "Business Registration",
    "type": "changeable",
-   "w": {
+   "category": "business",
+   "direction": 1,
+   "goalWeights": {
     "tax": 1,
     "tourism": 0,
     "startups": 3
-   }
+   },
+   "defaultWeight": 4
   },
-  "tax_clarity": {
+  {
+   "key": "tax_clarity",
    "name": "Clear Tax Rules",
    "type": "changeable",
-   "w": {
+   "category": "tax",
+   "direction": 1,
+   "goalWeights": {
     "tax": 3,
     "tourism": 1,
     "startups": 2
-   }
+   },
+   "defaultWeight": 6
   },
-  "nomad_event": {
+  {
+   "key": "nomad_event",
    "name": "Annual Nomad Event",
    "type": "changeable",
-   "w": {
+   "category": "lifestyle",
+   "direction": 1,
+   "goalWeights": {
     "tax": 0,
     "tourism": 3,
     "startups": 1
-   }
+   },
+   "defaultWeight": 4
   },
-  "community": {
+  {
+   "key": "community",
    "name": "Nomad Community",
    "type": "changeable",
-   "w": {
+   "category": "lifestyle",
+   "direction": 1,
+   "goalWeights": {
     "tax": 1,
     "tourism": 2,
     "startups": 2
-   }
+   },
+   "defaultWeight": 5
   },
-  "english": {
+  {
+   "key": "internet",
+   "name": "Internet Speed",
+   "type": "fixed",
+   "category": "lifestyle",
+   "direction": 1,
+   "goalWeights": {
+    "tax": 1,
+    "tourism": 1,
+    "startups": 2
+   },
+   "defaultWeight": 4
+  },
+  {
+   "key": "safety",
+   "name": "Safety and Peace",
+   "type": "fixed",
+   "category": "lifestyle",
+   "direction": -1,
+   "goalWeights": {
+    "tax": 1,
+    "tourism": 2,
+    "startups": 1
+   },
+   "defaultWeight": 4
+  },
+  {
+   "key": "healthcare",
+   "name": "Health Care",
+   "type": "fixed",
+   "category": "lifestyle",
+   "direction": 1,
+   "goalWeights": {
+    "tax": 1,
+    "tourism": 1,
+    "startups": 1
+   },
+   "defaultWeight": 3
+  },
+  {
+   "key": "air",
+   "name": "Air Quality",
+   "type": "fixed",
+   "category": "lifestyle",
+   "direction": -1,
+   "goalWeights": {
+    "tax": 0,
+    "tourism": 1,
+    "startups": 0
+   },
+   "defaultWeight": 1
+  },
+  {
+   "key": "english",
    "name": "English Proficiency",
-   "type": "slow"
+   "type": "fixed",
+   "category": "lifestyle",
+   "direction": 1,
+   "goalWeights": {
+    "tax": 1,
+    "tourism": 1,
+    "startups": 2
+   },
+   "defaultWeight": 4
   },
-  "climate": {
-   "name": "Climate",
-   "type": "fixed"
-  },
-  "flights": {
-   "name": "International Flight Access",
-   "type": "fixed"
-  },
-  "tourism_profile": {
-   "name": "Tourism Profile",
-   "type": "fixed"
-  },
-  "cost_of_living": {
+  {
+   "key": "cost",
    "name": "Cost of Living",
-   "type": "slow"
+   "type": "fixed",
+   "category": "lifestyle",
+   "direction": -1,
+   "goalWeights": {
+    "tax": 0,
+    "tourism": 2,
+    "startups": 1
+   },
+   "defaultWeight": 3
   },
-  "expat_founders": {
-   "name": "Foreign-Founded Businesses",
-   "type": "signal"
+  {
+   "key": "tourism",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "category": "lifestyle",
+   "direction": 1,
+   "goalWeights": {
+    "tax": 0,
+    "tourism": 3,
+    "startups": 0
+   },
+   "defaultWeight": 3
+  },
+  {
+   "key": "startup_eco",
+   "name": "Startup Ecosystem",
+   "type": "fixed",
+   "category": "business",
+   "direction": -1,
+   "goalWeights": {
+    "tax": 1,
+    "tourism": 0,
+    "startups": 3
+   },
+   "defaultWeight": 4
+  },
+  {
+   "key": "lgbtq",
+   "name": "LGBTQ+ Legal Climate",
+   "type": "changeable",
+   "category": "lifestyle",
+   "direction": 1,
+   "goalWeights": {
+    "tax": 0,
+    "tourism": 1,
+    "startups": 1
+   },
+   "defaultWeight": 2
+  },
+  {
+   "key": "double_tax_treaties",
+   "name": "Double Taxation Agreements in Force",
+   "type": "changeable",
+   "category": "tax",
+   "direction": 1,
+   "goalWeights": {
+    "tax": 3,
+    "tourism": 0,
+    "startups": 1
+   },
+   "defaultWeight": 4
   }
- },
- "scale": {
-  "0": "Absent",
-  "1": "Partial",
-  "2": "Strong",
-  "null": "Not yet sourced, excluded from the score"
- }
+ ],
+ "scoring": "score = sum(weight x normalised value) / sum(weight of sourced factors) x 100; unsourced values are missing, not zero; numeric factors are min-max normalised across the countries; Provisional when sourced weight < 75% of the view's weight",
+ "topChanges": "priority = (best peer normalised value - country normalised value) x default weight x number of peers ahead"
 }
