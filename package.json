@@ -6,6 +6,7 @@
   "build": "node build.mjs"
  },
  "dependencies": {
-  "convex": "^1.17.0"
+  "convex": "^1.17.0",
+  "qrcode": "^1.5.4"
  }
 }
