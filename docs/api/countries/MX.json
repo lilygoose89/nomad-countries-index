@@ -1,0 +1,249 @@
+{
+ "code": "MX",
+ "name": "Mexico",
+ "region": "Latin America",
+ "scores": {
+  "tax": {
+   "score": 50,
+   "coverage": 50
+  },
+  "tourism": {
+   "score": 50,
+   "coverage": 38
+  },
+  "startups": {
+   "score": 50,
+   "coverage": 50
+  },
+  "all": {
+   "score": 50,
+   "coverage": 50
+  }
+ },
+ "changeable": [
+  {
+   "factor": "nomad_visa",
+   "name": "Remote Work Visa",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "No dedicated remote work visa found in official sources yet.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "long_stay",
+   "name": "Long Stay or Residence Path",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Temporary residence visa, issued by Mexican consulates.",
+   "source": "https://consulmex.sre.gob.mx/orlando/images/pdfs/2026/TEMPORARY_RESIDENCE_english.pdf",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "startup_visa",
+   "name": "Startup or Founder Visa",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "bank_account",
+   "name": "Bank Account Access",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Bank offers accounts for non-resident foreigners.",
+   "source": "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "business_registration",
+   "name": "Business Registration",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Government single window for creating a new business (VUMIPYMES).",
+   "source": "https://ventanillamipymes.economia.gob.mx/nueva-empresa/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "tax_clarity",
+   "name": "Clear Tax Rules",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Only third-party sources found so far.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "nomad_event",
+   "name": "Annual Nomad Event",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "community",
+   "name": "Nomad Community",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Mexico City remote workers and digital nomads meetup group.",
+   "source": "https://www.meetup.com/mexico-city-remote-workers-digital-nomads/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  }
+ ],
+ "context": [
+  {
+   "factor": "english",
+   "name": "English Proficiency",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "climate",
+   "name": "Climate",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "flights",
+   "name": "International Flight Access",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "tourism_profile",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "cost_of_living",
+   "name": "Cost of Living",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "expat_founders",
+   "name": "Foreign-Founded Businesses",
+   "type": "signal",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "exaSources": {
+  "nomad_visa": {
+   "query": "Mexico official digital nomad remote worker visa requirements duration renewal",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://consulmex.sre.gob.mx/orlando/images/pdfs/2026/TEMPORARY_RESIDENCE_english.pdf",
+    "http://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf",
+    "https://dof.gob.mx/nota_detalle_popup.php?codigo=5763837",
+    "https://consulmex.sre.gob.mx/denver/images/2025/VISAREQUIREMENTS2025.pdf",
+    "https://lorad.mx/blog/mexico-digital-nomad-visa-2026/"
+   ]
+  },
+  "startup_visa": {
+   "query": "Mexico official startup visa entrepreneur residence permit for foreign founders",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://consejeria.mites.gob.es/mexico/contenidos-mexico/trabajar/como-emprender-un-negocio/emprender-por-cuenta-propia",
+    "https://www.roundfunded.com/en/visa/mexico",
+    "https://ventanillaunica.economia.gob.mx/procedure/323?l=en",
+    "https://ventanillaunica.economia.gob.mx/procedure/296?embed=false&includeSearch=true&l=es",
+    "https://ventanillaunica.economia.gob.mx/objective/295?includeSearch=true&l=en"
+   ]
+  },
+  "bank_account": {
+   "query": "Mexico can foreigners open a bank account requirements non-resident",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
+    "https://www.mexicoexpatsurvivalguide.com/taxes-rfc/banking-setup",
+    "https://stayworkcdmx.com/blog/open-bank-account-mexico-foreigners-2026/",
+    "https://www.westernunion.com/blog/en/us/guide-to-opening-a-bank-account-in-mexico/",
+    "https://wise.com/mx/blog/extranjero-abrir-cuenta-bancaria-mexico"
+   ]
+  },
+  "business_registration": {
+   "query": "Mexico how foreigners register a company official government business registration",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://ventanillamipymes.economia.gob.mx/nueva-empresa/",
+    "https://ventanillaunica.economia.gob.mx/procedure/555?l=es",
+    "https://ventanillaunica.economia.gob.mx/media/guia-inversionista.pdf",
+    "https://ventanillaunica.economia.gob.mx/procedure/564?l=en",
+    "https://en-no.tkegexpat.com/guide/mx/mexico-company-incorporation"
+   ]
+  },
+  "remote_tax": {
+   "query": "Mexico tax residency rules for remote workers digital nomads foreign income",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://citylaw.mx/citylaw-news/tax-foreign-income",
+    "https://camacholimon.com/living-in-mexico-foreign-income-taxes",
+    "https://visasmex.com/tax-residence-mexico-remote-work/",
+    "https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2023/01/TBB-Mexico.pdf",
+    "https://nomadalmanac.com/countries/mexico/tax"
+   ]
+  },
+  "community": {
+   "query": "Mexico digital nomad festival conference coworking community association",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.meetup.com/mexico-city-remote-workers-digital-nomads/",
+    "https://sancristobaldigital.com/sancrisnomadsfest",
+    "https://www.eventbrite.com.mx/o/viva-nomada-112339523291",
+    "https://linkedin.com/company/amxco",
+    "https://luma.com/mexicoremoteworkers"
+   ]
+  }
+ }
+}

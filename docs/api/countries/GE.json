@@ -1,0 +1,249 @@
+{
+ "code": "GE",
+ "name": "Georgia",
+ "region": "Caucasus",
+ "scores": {
+  "tax": {
+   "score": 50,
+   "coverage": 50
+  },
+  "tourism": {
+   "score": 50,
+   "coverage": 25
+  },
+  "startups": {
+   "score": 50,
+   "coverage": 50
+  },
+  "all": {
+   "score": 50,
+   "coverage": 50
+  }
+ },
+ "changeable": [
+  {
+   "factor": "nomad_visa",
+   "name": "Remote Work Visa",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "The Remotely from Georgia programme is reported to have ended (third-party source). Not yet confirmed officially.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "long_stay",
+   "name": "Long Stay or Residence Path",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "startup_visa",
+   "name": "Startup or Founder Visa",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Government guide to IT residency in Georgia.",
+   "source": "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "bank_account",
+   "name": "Bank Account Access",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Bank page for non-resident customers.",
+   "source": "https://bankofgeorgia.ge/en/retail/non-resident",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "business_registration",
+   "name": "Business Registration",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Public Registry fees and terms for business registration.",
+   "source": "https://napr.gov.ge/EN/page/fees-and-terms",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "tax_clarity",
+   "name": "Clear Tax Rules",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Only third-party sources found so far.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "nomad_event",
+   "name": "Annual Nomad Event",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "community",
+   "name": "Nomad Community",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Regular nomad meetups in Tbilisi.",
+   "source": "https://nomads.com/meetups/tbilisi",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  }
+ ],
+ "context": [
+  {
+   "factor": "english",
+   "name": "English Proficiency",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "climate",
+   "name": "Climate",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "flights",
+   "name": "International Flight Access",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "tourism_profile",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "cost_of_living",
+   "name": "Cost of Living",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "expat_founders",
+   "name": "Foreign-Founded Businesses",
+   "type": "signal",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "exaSources": {
+  "nomad_visa": {
+   "query": "Georgia official digital nomad remote worker visa requirements duration renewal",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://new.matsne.gov.ge/en/document/download/2278806/20/en/pdf",
+    "https://legal.ge/en/service/migration-and-immigration-law-en/digital-nomad-visas-1411-en",
+    "https://doit.gov.ge/en/view",
+    "https://www.nomadzine.com/visa/georgia",
+    "https://www.stampednomad.com/visas/georgia-digital-nomad-visa"
+   ]
+  },
+  "startup_visa": {
+   "query": "Georgia official startup visa entrepreneur residence permit for foreign founders",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+    "https://doit.gov.ge/en/view",
+    "https://legal.ge/en/service/migration-and-immigration-law-en/self-employment-visa-en",
+    "https://www.euraxess.ge/georgia/information-assistance/living-georgia/residence-permit",
+    "https://citizeo.com/resources/pathways/ge_d2_business_residence"
+   ]
+  },
+  "bank_account": {
+   "query": "Georgia can foreigners open a bank account requirements non-resident",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://bankofgeorgia.ge/en/retail/non-resident",
+    "https://georgiainsider.ge/open-bank-account-georgia.html",
+    "https://www.legal500.com/intelligence/georgia/finance-and-banking/georgian-bank-accounts-opening-for-expats",
+    "https://entergeorgia.com/how-to/open-bank-account-georgia-foreigner/",
+    "https://georgiaexpats.com/guides/banking/"
+   ]
+  },
+  "business_registration": {
+   "query": "Georgia how foreigners register a company official government business registration",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://napr.gov.ge/EN/page/fees-and-terms",
+    "https://www.investingeorgia.org/resources/how-to-register-a-business/",
+    "https://napr.gov.ge/EN/page/consultation-cards/business-registration-consultation",
+    "https://www.enterprisegeorgia.gov.ge/uploads/files/publications/5b4dd7ca6010a-1.pdf",
+    "https://napr.gov.ge/EN/page/frequently-asked-questions/business-registration-faq"
+   ]
+  },
+  "remote_tax": {
+   "query": "Georgia tax residency rules for remote workers digital nomads foreign income",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://mybookkeeper.ge/blog/does-georgia-tax-foreign-income/",
+    "https://residencyingeorgia.com/georgia-tax-residency/foreign-income",
+    "https://relocation.ge/en/georgia-for-digital-nomads/",
+    "https://nomadalmanac.com/countries/georgia/tax",
+    "https://mmlaw.ge/en/foreigners/working-remotely-from-georgia/"
+   ]
+  },
+  "community": {
+   "query": "Georgia digital nomad festival conference coworking community association",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://nomads.com/meetups/tbilisi",
+    "https://cospace.ge/newsletter",
+    "https://wifitribe.co/chapter-georgia-tbilisi/",
+    "https://cospace.world/en",
+    "https://itsocialevent.com/blog/tbilisi~how-to-network-as-a-developer-or-digital-nomad-in-tbilisi"
+   ]
+  }
+ }
+}

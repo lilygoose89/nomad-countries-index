@@ -1,0 +1,249 @@
+{
+ "code": "TH",
+ "name": "Thailand",
+ "region": "Southeast Asia",
+ "scores": {
+  "tax": {
+   "score": 69,
+   "coverage": 88
+  },
+  "tourism": {
+   "score": 81,
+   "coverage": 75
+  },
+  "startups": {
+   "score": 72,
+   "coverage": 100
+  },
+  "all": {
+   "score": 74,
+   "coverage": 100
+  }
+ },
+ "changeable": [
+  {
+   "factor": "nomad_visa",
+   "name": "Remote Work Visa",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Destination Thailand Visa (DTV) for digital nomads, remote workers and freelancers working for entities outside Thailand. Multiple entry for 5 years, up to 180 days per entry.",
+   "source": "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "long_stay",
+   "name": "Long Stay or Residence Path",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "One 180-day extension per stay without leaving Thailand. Classed as a long-term tourist visa, not residence.",
+   "source": "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "startup_visa",
+   "name": "Startup or Founder Visa",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
+   "source": "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "bank_account",
+   "name": "Bank Account Access",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Government guide to the documents foreigners need to open a bank account.",
+   "source": "https://thailand.go.th/issue-focus-detail/006_049",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "business_registration",
+   "name": "Business Registration",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Board of Investment One Start One Stop guide to registering a business.",
+   "source": "https://osos.boi.go.th/EN/how-to/135/Registering-a-Business/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "tax_clarity",
+   "name": "Clear Tax Rules",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Revenue Department guidance on how foreigners pay tax.",
+   "source": "https://rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "nomad_event",
+   "name": "Annual Nomad Event",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Nomad Summit, a recurring nomad conference.",
+   "source": "https://www.nomadsummit.com/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "community",
+   "name": "Nomad Community",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Bangkok Digital Nomads runs weekly meetups for nomads and locals.",
+   "source": "https://bangkokdigitalnomads.org/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  }
+ ],
+ "context": [
+  {
+   "factor": "english",
+   "name": "English Proficiency",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "climate",
+   "name": "Climate",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "flights",
+   "name": "International Flight Access",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "tourism_profile",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "cost_of_living",
+   "name": "Cost of Living",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "expat_founders",
+   "name": "Foreign-Founded Businesses",
+   "type": "signal",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "exaSources": {
+  "nomad_visa": {
+   "query": "Thailand official digital nomad remote worker visa requirements duration renewal",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.thaievisa.go.th/visa/dtv-visa",
+    "https://phnompenh.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv",
+    "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+    "https://savannakhet.thaiembassy.org/th/publicservice/destination-thailand-visa",
+    "https://image.mfa.go.th/mfa/0/RzaiZWKBzF/consular/Visa/18.Destination_Thailand_Visa_(DTV).pdf.pdf"
+   ]
+  },
+  "startup_visa": {
+   "query": "Thailand official startup visa entrepreneur residence permit for foreign founders",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+    "https://smart-visa.boi.go.th/smart/document/related/Announcement_of_the_Office_of_the_Board_of_Investment_No_Por_5_2568_EN.pdf",
+    "https://smart-visa.boi.go.th/smart/index.html",
+    "https://www.boi.go.th/upload/content/por5_2568.pdf",
+    "https://dep-division2.immigration.go.th/wp-content/uploads/2025/03/8.-SMART-Visa-%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%93%E0%B8%91%E0%B9%8C-BOI.pdf"
+   ]
+  },
+  "bank_account": {
+   "query": "Thailand can foreigners open a bank account requirements non-resident",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.kasikornbank.com/en/personal/account/pages/savings.aspx",
+    "https://thailand.go.th/issue-focus-detail/006_049",
+    "https://www.revolut.com/en-US/blog/post/opening-a-bank-account-in-thailand/",
+    "https://www.kasikornbank.com/en/personal/services/guides/pages/foreigncustomer.aspx",
+    "https://wise.com/en-th/blog/thailand-bank-account-foreigners"
+   ]
+  },
+  "business_registration": {
+   "query": "Thailand how foreigners register a company official government business registration",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://osos.boi.go.th/EN/how-to/135/Registering-a-Business/",
+    "https://www.dbd.go.th/download/downloads/03_boj/intro_step_bj_establish_1.pdf",
+    "https://www.boi.go.th/upload/content/quick_guide_to_starting_a_business_in_thailand_2026.pdf",
+    "https://www.thailand.go.th/useful-information-detail/006_005",
+    "https://www.boi.go.th/upload/content/20230615%20EN%20DBD.pdf"
+   ]
+  },
+  "remote_tax": {
+   "query": "Thailand tax residency rules for remote workers digital nomads foreign income",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf",
+    "https://www.hlbthai.com/wp-content/uploads/2023/09/RD-Instruction-No.-Paw161-2566-Translation.pdf",
+    "https://oneisolve.com/articles/thailand-dtv-180-day-remittance-tax-residency-analysis",
+    "https://www.nishimura.com/en/knowledge/publications/the-revenue-department-has-adjusted-the-criteria-for-tax-collection-when-income-derives-from-sources-outside-thailand-effective-as-of-1-january-2024",
+    "https://thailand.acclime.com/guides/pit-thai-vs-foreign-income/"
+   ]
+  },
+  "community": {
+   "query": "Thailand digital nomad festival conference coworking community association",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.nomadsummit.com/",
+    "https://bangkokdigitalnomads.org/",
+    "https://cosmolocalcnx.com/",
+    "https://nomadfestcreator.com/",
+    "https://reorient.guide/events/thailand"
+   ]
+  }
+ }
+}

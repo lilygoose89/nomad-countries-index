@@ -1,0 +1,676 @@
+{
+ "TH": {
+  "name": "Thailand",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Destination Thailand Visa (DTV) for digital nomads, remote workers and freelancers working for entities outside Thailand. Multiple entry for 5 years, up to 180 days per entry.",
+    "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+    true
+   ],
+   "long_stay": [
+    1,
+    "One 180-day extension per stay without leaving Thailand. Classed as a long-term tourist visa, not residence.",
+    "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+    true
+   ],
+   "startup_visa": [
+    2,
+    "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
+    "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Government guide to the documents foreigners need to open a bank account.",
+    "https://thailand.go.th/issue-focus-detail/006_049",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Board of Investment One Start One Stop guide to registering a business.",
+    "https://osos.boi.go.th/EN/how-to/135/Registering-a-Business/",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Revenue Department guidance on how foreigners pay tax.",
+    "https://rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "Nomad Summit, a recurring nomad conference.",
+    "https://www.nomadsummit.com/",
+    false
+   ],
+   "community": [
+    2,
+    "Bangkok Digital Nomads runs weekly meetups for nomads and locals.",
+    "https://bangkokdigitalnomads.org/",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "VN": {
+  "name": "Vietnam",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    null,
+    "No dedicated remote work visa found in official sources yet.",
+    "",
+    false
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    null,
+    "Founder routes found only on third-party sites so far.",
+    "",
+    false
+   ],
+   "bank_account": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "business_registration": [
+    1,
+    "National Business Registration Portal.",
+    "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Law on Personal Income Tax No. 109/2025/QH15.",
+    "https://english.luatvietnam.vn/law-on-personal-income-tax-no-109-2025-qh15-dated-december-10-2025-of-the-national-assembly",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "Da Nang Nomad Fest, listed for 19–28 March 2027.",
+    "https://www.danangnomadfest.com/",
+    false
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "ID": {
+  "name": "Indonesia",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    2,
+    "E33G remote worker visa, listed by the Directorate General of Immigration.",
+    "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G",
+    false
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Law-firm guide to opening an account without a KITAS (third-party source).",
+    "https://thebalilawyer.com/opening-bank-account-in-indonesia-without-kitas/",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Ministry of Investment (BKPM) licensing process for foreign-owned companies (PT PMA).",
+    "https://newyork.bkpm.go.id/online-single-submission",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Directorate General of Taxes guidance on tax returns for foreign citizens.",
+    "https://www.pajak.go.id/index.php/en/artikel/tax-return-reporting-foreign-citizens-indonesia",
+    false
+   ],
+   "nomad_event": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "community": [
+    1,
+    "Coworking Indonesia, an association of coworking spaces.",
+    "https://coworking.id/",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "MY": {
+  "name": "Malaysia",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    2,
+    "DE Rantau Nomad Pass. Minimum annual income USD 36,000 for tech talent and USD 60,000 for non-tech.",
+    "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+    true
+   ],
+   "long_stay": [
+    2,
+    "Initial stay of 3 to 12 months, with up to three 12-month renewals, for a maximum of 48 months.",
+    "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+    true
+   ],
+   "startup_visa": [
+    2,
+    "Malaysia Tech Entrepreneur Programme, run by MDEC.",
+    "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
+    false
+   ],
+   "bank_account": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Company and business registration (SSM) through the government portal.",
+    "https://www.malaysia.gov.my/en/digital-services/ssm-company-and-business-registration",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Inland Revenue Board rules on residence status.",
+    "https://www.hasil.gov.my/en/individu/taraf-mastautin/",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "Work Anywhere Fest Malaysia, a workation and conference for nomads and remote workers.",
+    "https://fest.workanywhere.my/",
+    false
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    2,
+    "EF English Proficiency Index: ranked 23rd (score 574).",
+    "https://www.ef.com/wwen/epi/",
+    true
+   ]
+  }
+ },
+ "PH": {
+  "name": "Philippines",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    1,
+    "Executive Order No. 86 (April 2025) authorizes the Department of Foreign Affairs to issue Digital Nomad Visas.",
+    "https://www.lawphil.net/executive/execord/eo2025/eo_86_2025.html",
+    true
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    1,
+    "Republic Act No. 11337, the Innovative Startup Act.",
+    "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
+    false
+   ],
+   "bank_account": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "business_registration": [
+    1,
+    "OneSEC one-day e-registration of companies.",
+    "https://esparc.sec.gov.ph/application/select-one-sec",
+    false
+   ],
+   "tax_clarity": [
+    null,
+    "Only third-party sources found so far.",
+    "",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "Nomads in Paradise festival, El Nido, listed for 30 April–9 May 2027.",
+    "https://nomads-in-paradise.com/",
+    false
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "PT": {
+  "name": "Portugal",
+  "region": "Europe",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Residence permit for remote professional activity, with a matching residence visa (AIMA).",
+    "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+    false
+   ],
+   "long_stay": [
+    2,
+    "The remote work route leads to a residence permit, not only a visa.",
+    "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+    false
+   ],
+   "startup_visa": [
+    2,
+    "StartUP Visa residence permit for immigrant entrepreneurs (Art. 89, no. 4).",
+    "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-imigrantes-empreendedores-startup-visa-art-89-o-n-o-4",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Bank guide to opening an account as a foreigner.",
+    "https://www.santander.pt/salto/como-abrir-conta-bancaria-em-portugal-sendo-estrangeiro",
+    false
+   ],
+   "business_registration": [
+    2,
+    "Empresa 2.0: create a company online in a few steps.",
+    "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Tax Authority guide to tax residency rules.",
+    "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/irs/Pages/irs16.aspx",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "The Nomad World, Porto.",
+    "https://www.thenomadworld.org/",
+    false
+   ],
+   "community": [
+    2,
+    "Digital Nomads Association Portugal.",
+    "https://dnaportugal.pt/en/",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    2,
+    "EF English Proficiency Index: ranked 7th (score 605).",
+    "https://www.ef.com/wwen/epi/",
+    true
+   ]
+  }
+ },
+ "ES": {
+  "name": "Spain",
+  "region": "Europe",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Law 28/2022 (Startups Law) creates a visa and residence permit for international teleworkers.",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+    true
+   ],
+   "long_stay": [
+    2,
+    "The teleworker route is a residence permit, not only a visa.",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+    true
+   ],
+   "startup_visa": [
+    2,
+    "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+    true
+   ],
+   "bank_account": [
+    1,
+    "Bank offers a non-resident online account opened with a passport.",
+    "https://www.bancosantander.es/en/particulares/cuentas-bancarias/cuenta-online-con-pasaporte/",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Government guide to creating a company and starting activity.",
+    "https://sedepyme.serviciosmin.gob.es/en-us/ComienzoActividadEmpresa/Pages/Home.aspx",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Tax Agency rules for when an individual is resident in Spain.",
+    "https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "Alicante Nomad Summit.",
+    "https://alicantenomadsummit.com/editions/2026/",
+    false
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "EE": {
+  "name": "Estonia",
+  "region": "Europe",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Digital Nomad Visa: up to 1 year. Income of at least €4,500 a month (gross) over the previous six months. State fee €120.",
+    "https://washington.mfa.ee/digital-nomad-visa/",
+    true
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    2,
+    "Residence permit for start-up entrepreneurs (Police and Border Guard Board).",
+    "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Bank page on opening an account as a non-resident.",
+    "https://www.lhv.ee/en/non-residents",
+    false
+   ],
+   "business_registration": [
+    1,
+    "State portal guide to registering a company.",
+    "https://www.eesti.ee/eraisik/en/artikkel/doing-business/establishing-a-company/registering-a-company",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Tax and Customs Board instructions for determining residency.",
+    "https://emta.ee/en/private-client/foreigner-non-resident/tax-residency/determining-residency",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "Nomad Summit Remote Work Edition, Tallinn, listed on the official e-Residency events calendar.",
+    "https://www.e-resident.gov.ee/events-calendar/nomad-summit-remote-work-edition/",
+    false
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "GE": {
+  "name": "Georgia",
+  "region": "Caucasus",
+  "f": {
+   "nomad_visa": [
+    null,
+    "The Remotely from Georgia programme is reported to have ended (third-party source). Not yet confirmed officially.",
+    "",
+    false
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    1,
+    "Government guide to IT residency in Georgia.",
+    "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Bank page for non-resident customers.",
+    "https://bankofgeorgia.ge/en/retail/non-resident",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Public Registry fees and terms for business registration.",
+    "https://napr.gov.ge/EN/page/fees-and-terms",
+    false
+   ],
+   "tax_clarity": [
+    null,
+    "Only third-party sources found so far.",
+    "",
+    false
+   ],
+   "nomad_event": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "community": [
+    1,
+    "Regular nomad meetups in Tbilisi.",
+    "https://nomads.com/meetups/tbilisi",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "MX": {
+  "name": "Mexico",
+  "region": "Latin America",
+  "f": {
+   "nomad_visa": [
+    null,
+    "No dedicated remote work visa found in official sources yet.",
+    "",
+    false
+   ],
+   "long_stay": [
+    1,
+    "Temporary residence visa, issued by Mexican consulates.",
+    "https://consulmex.sre.gob.mx/orlando/images/pdfs/2026/TEMPORARY_RESIDENCE_english.pdf",
+    false
+   ],
+   "startup_visa": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Bank offers accounts for non-resident foreigners.",
+    "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Government single window for creating a new business (VUMIPYMES).",
+    "https://ventanillamipymes.economia.gob.mx/nueva-empresa/",
+    false
+   ],
+   "tax_clarity": [
+    null,
+    "Only third-party sources found so far.",
+    "",
+    false
+   ],
+   "nomad_event": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "community": [
+    1,
+    "Mexico City remote workers and digital nomads meetup group.",
+    "https://www.meetup.com/mexico-city-remote-workers-digital-nomads/",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "CO": {
+  "name": "Colombia",
+  "region": "Latin America",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Visa V for digital nomads: remote work for foreign companies, or starting a digital content or IT venture. Income of at least three monthly minimum wages over the last 3 months.",
+    "https://cancilleria.gov.co/node/26950",
+    true
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    1,
+    "Visa M for foreigners who have set up or bought into a company (Partner or Owner).",
+    "https://www.cancilleria.gov.co/node/26972",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Bank guide to opening an account as a foreigner.",
+    "https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/requisitos-abir-cuenta-bancolombia-extranjeros",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Single business window (VUI) steps to incorporate a company.",
+    "https://vui.gov.co/en/portfolio-proceedings/incorporation-company",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Tax authority (DIAN) Concept 9079 of 2023.",
+    "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_9079_2023.htm",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "Nomada Festival, Santa Marta, listed for 4–8 September 2027.",
+    "https://nomadafestival.com/colombia/",
+    false
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {}
+ },
+ "CR": {
+  "name": "Costa Rica",
+  "region": "Latin America",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Digital Nomads immigration category (Law 10008).",
+    "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Digital-Nomads.aspx",
+    false
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "bank_account": [
+    1,
+    "State bank compliance note on non-resident customers.",
+    "https://somos.bancobcr.com/blogs/40fa6324-2c41-461d-9807-50ec8bc9998f/entry/Personas_con_categor%C3%ADa_No_residentes?lang=en_us",
+    false
+   ],
+   "business_registration": [
+    1,
+    "CrearEmpresa, the government business creation system.",
+    "https://crearempresa.go.cr/cfmx/plantillas/gobDigital/bienvenidos.cfm",
+    false
+   ],
+   "tax_clarity": [
+    1,
+    "Regulations implementing the Digital Nomads Law, published July 2022 (EY summary).",
+    "https://taxnews.ey.com/news/2022-1063-costa-ricas-government-publishes-regulations-to-implement-the-digital-nomads-law",
+    false
+   ],
+   "nomad_event": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {}
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "code": "VN",
+ "name": "Vietnam",
+ "region": "Southeast Asia",
+ "scores": {
+  "tax": {
+   "score": 50,
+   "coverage": 25
+  },
+  "tourism": {
+   "score": 88,
+   "coverage": 25
+  },
+  "startups": {
+   "score": 58,
+   "coverage": 38
+  },
+  "all": {
+   "score": 64,
+   "coverage": 38
+  }
+ },
+ "changeable": [
+  {
+   "factor": "nomad_visa",
+   "name": "Remote Work Visa",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "No dedicated remote work visa found in official sources yet.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "long_stay",
+   "name": "Long Stay or Residence Path",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "startup_visa",
+   "name": "Startup or Founder Visa",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Founder routes found only on third-party sites so far.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "bank_account",
+   "name": "Bank Account Access",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "business_registration",
+   "name": "Business Registration",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "National Business Registration Portal.",
+   "source": "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "tax_clarity",
+   "name": "Clear Tax Rules",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Law on Personal Income Tax No. 109/2025/QH15.",
+   "source": "https://english.luatvietnam.vn/law-on-personal-income-tax-no-109-2025-qh15-dated-december-10-2025-of-the-national-assembly",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "nomad_event",
+   "name": "Annual Nomad Event",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Da Nang Nomad Fest, listed for 19–28 March 2027.",
+   "source": "https://www.danangnomadfest.com/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "community",
+   "name": "Nomad Community",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "context": [
+  {
+   "factor": "english",
+   "name": "English Proficiency",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "climate",
+   "name": "Climate",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "flights",
+   "name": "International Flight Access",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "tourism_profile",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "cost_of_living",
+   "name": "Cost of Living",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "expat_founders",
+   "name": "Foreign-Founded Businesses",
+   "type": "signal",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "exaSources": {
+  "nomad_visa": {
+   "query": "Vietnam official digital nomad remote worker visa requirements duration renewal",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://thuvienphapluat.vn/van-ban/EN/Quyen-dan-su/Integrated-document-30-VBHN-VPQH-2023-Law-Entry-Exit-Transit-and-Residence-of-Foreigners/604515/tieng-anh.aspx",
+    "https://izibuzi.com/money/vietnam-digital-nomad-visa-2026/",
+    "https://news.tuoitre.vn/foreigners-entering-vietnam-on-e-visas-rules-for-those-wishing-to-work-103261210153434187.htm",
+    "https://tuphap.com/en/practical-legal-guide-for-foreign-digital-nomads-in-vietnam-tuphap-en",
+    "https://thuvienphapluat.vn/van-ban/Quyen-dan-su/Integrated-document-4446-VBHN-BNG-2025-Circular-procedures-for-issuance-of-visas-to-foreigners-in-Vietnam-668858.aspx"
+   ]
+  },
+  "startup_visa": {
+   "query": "Vietnam official startup visa entrepreneur residence permit for foreign founders",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://nhapcanhvietnam.com/en/vietnam-entrepreneur-visa/",
+    "https://lawyervn.net/en/procedures/visa/vietnam-start-up-visa.html",
+    "https://dulieuphapluat.vn/van-ban/quyen-dan-su-van-ban/van-ban-hop-nhat-62vbhn-vpqh-nam-2026-hop-nhat-luat-nhap-canh-xuat-canh-qua-canh-cu-tru-cua-nguoi-nuoc-ngoai-tai-viet-nam-do-van-phong-chinh-phu-ban-hanh-1251718.html",
+    "https://vietnamembassy-denmark.vn/vietnam-visa-investors-experts/",
+    "https://www.amchamhanoi.com/wp-content/uploads/2025/12/Visas-and-Work-Permits-for-Expats.pdf"
+   ]
+  },
+  "bank_account": {
+   "query": "Vietnam can foreigners open a bank account requirements non-resident",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.hsbc.com.vn/en-vn/accounts/products/current/",
+    "https://www.ascentium.com/vietnam/insights/open-bank-account-vietnam",
+    "https://www.maivnconsulting.com/vi/resources/mo-tai-khoan-ngan-hang-tai-viet-nam-huong-dan-cho-nguoi-nuoc-ngoai",
+    "https://comingo.gov.vn/Dieu-kien-va-thu-tuc-mo-tai-khoan-ngan-hang-cho-nguoi-nuoc-ngoai-tai-Viet-Nam-03020206-110462.html?lang=vn",
+    "https://dai-nam.com/en/guides/opening-a-bank-account-in-vietnam-for-foreigners"
+   ]
+  },
+  "business_registration": {
+   "query": "Vietnam how foreigners register a company official government business registration",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2025-nd-cp-ve-dang-ky-doanh-nghiep-119250702175708554.htm",
+    "https://dichvucong.gov.vn/p/home/dvc-chi-tiet-thu-tuc-hanh-chinh.html?ma_thu_tuc=1.001791",
+    "https://investvietnam.gov.vn/en/establishment-of-company.nd/procedures-of-establishment-of-foreign-invested-company.html",
+    "https://chinhphu.vn/?docid=211033&pageid=27160"
+   ]
+  },
+  "remote_tax": {
+   "query": "Vietnam tax residency rules for remote workers digital nomads foreign income",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://thuvienphapluat.vn/van-ban/EN/Thue-Phi-Le-Phi/Decree-253-2026-ND-CP-guidance-for-implementation-of-the-Law-on-Personal-Income-Tax/714881/tieng-anh.aspx",
+    "https://english.luatvietnam.vn/law-on-personal-income-tax-no-109-2025-qh15-dated-december-10-2025-of-the-national-assembly-422733-doc1.html",
+    "https://tpm.com.vn/a-guide-to-filing-personal-income-tax-pit-for-foreigners-residing-in-vietnam-with-foreign-sourced-income/",
+    "https://www.vietnam-briefing.com/doing-business-guide/vietnam/taxation-and-accounting/individual-income-tax",
+    "https://www.hpt.group/insights/vietnam-tax-residency-guide"
+   ]
+  },
+  "community": {
+   "query": "Vietnam digital nomad festival conference coworking community association",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.danangnomadfest.com/",
+    "https://www.danangnomadfest.com/about",
+    "https://nowwhere.city/places/da-nang-nomad-fest",
+    "https://linkedin.com/company/danangnomadfest",
+    "https://danangfantasticity.com/en/news/vietnam-nomad-fest-2025-a-global-gathering-for-digital-nomads-in-da-nang-hoi-an"
+   ]
+  }
+ }
+}

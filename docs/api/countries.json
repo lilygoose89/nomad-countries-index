@@ -1,0 +1,311 @@
+{
+ "lastChecked": "2026-12-12",
+ "disclaimer": "Research, not legal advice. Check official sources before acting.",
+ "objectives": {
+  "tax": {
+   "name": "Capture Tax Revenue",
+   "short": "Tax",
+   "blurb": "Turn longer stays into registered, tax-paying residents and businesses."
+  },
+  "tourism": {
+   "name": "Boost Tourism Through Longer Stays",
+   "short": "Tourism",
+   "blurb": "Remote workers stay weeks or months, not days. Make that easy and they spend locally all year."
+  },
+  "startups": {
+   "name": "Attract Builders and Founders",
+   "short": "Startups",
+   "blurb": "Let remote workers discover the country first, then give the builders among them a clear path to start a company."
+  }
+ },
+ "countries": [
+  {
+   "code": "TH",
+   "name": "Thailand",
+   "region": "Southeast Asia",
+   "scores": {
+    "tax": {
+     "score": 69,
+     "coverage": 88
+    },
+    "tourism": {
+     "score": 81,
+     "coverage": 75
+    },
+    "startups": {
+     "score": 72,
+     "coverage": 100
+    },
+    "all": {
+     "score": 74,
+     "coverage": 100
+    }
+   },
+   "url": "countries/TH.json"
+  },
+  {
+   "code": "VN",
+   "name": "Vietnam",
+   "region": "Southeast Asia",
+   "scores": {
+    "tax": {
+     "score": 50,
+     "coverage": 25
+    },
+    "tourism": {
+     "score": 88,
+     "coverage": 25
+    },
+    "startups": {
+     "score": 58,
+     "coverage": 38
+    },
+    "all": {
+     "score": 64,
+     "coverage": 38
+    }
+   },
+   "url": "countries/VN.json"
+  },
+  {
+   "code": "ID",
+   "name": "Indonesia",
+   "region": "Southeast Asia",
+   "scores": {
+    "tax": {
+     "score": 65,
+     "coverage": 63
+    },
+    "tourism": {
+     "score": 71,
+     "coverage": 50
+    },
+    "startups": {
+     "score": 55,
+     "coverage": 63
+    },
+    "all": {
+     "score": 63,
+     "coverage": 63
+    }
+   },
+   "url": "countries/ID.json"
+  },
+  {
+   "code": "MY",
+   "name": "Malaysia",
+   "region": "Southeast Asia",
+   "scores": {
+    "tax": {
+     "score": 80,
+     "coverage": 63
+    },
+    "tourism": {
+     "score": 95,
+     "coverage": 50
+    },
+    "startups": {
+     "score": 79,
+     "coverage": 75
+    },
+    "all": {
+     "score": 84,
+     "coverage": 75
+    }
+   },
+   "url": "countries/MY.json"
+  },
+  {
+   "code": "PH",
+   "name": "Philippines",
+   "region": "Southeast Asia",
+   "scores": {
+    "tax": {
+     "score": 50,
+     "coverage": 38
+    },
+    "tourism": {
+     "score": 75,
+     "coverage": 25
+    },
+    "startups": {
+     "score": 56,
+     "coverage": 50
+    },
+    "all": {
+     "score": 61,
+     "coverage": 50
+    }
+   },
+   "url": "countries/PH.json"
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "region": "Europe",
+   "scores": {
+    "tax": {
+     "score": 81,
+     "coverage": 88
+    },
+    "tourism": {
+     "score": 92,
+     "coverage": 75
+    },
+    "startups": {
+     "score": 88,
+     "coverage": 100
+    },
+    "all": {
+     "score": 87,
+     "coverage": 100
+    }
+   },
+   "url": "countries/PT.json"
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "region": "Europe",
+   "scores": {
+    "tax": {
+     "score": 75,
+     "coverage": 75
+    },
+    "tourism": {
+     "score": 91,
+     "coverage": 63
+    },
+    "startups": {
+     "score": 75,
+     "coverage": 88
+    },
+    "all": {
+     "score": 80,
+     "coverage": 88
+    }
+   },
+   "url": "countries/ES.json"
+  },
+  {
+   "code": "EE",
+   "name": "Estonia",
+   "region": "Europe",
+   "scores": {
+    "tax": {
+     "score": 70,
+     "coverage": 63
+    },
+    "tourism": {
+     "score": 88,
+     "coverage": 50
+    },
+    "startups": {
+     "score": 71,
+     "coverage": 75
+    },
+    "all": {
+     "score": 75,
+     "coverage": 75
+    }
+   },
+   "url": "countries/EE.json"
+  },
+  {
+   "code": "GE",
+   "name": "Georgia",
+   "region": "Caucasus",
+   "scores": {
+    "tax": {
+     "score": 50,
+     "coverage": 50
+    },
+    "tourism": {
+     "score": 50,
+     "coverage": 25
+    },
+    "startups": {
+     "score": 50,
+     "coverage": 50
+    },
+    "all": {
+     "score": 50,
+     "coverage": 50
+    }
+   },
+   "url": "countries/GE.json"
+  },
+  {
+   "code": "MX",
+   "name": "Mexico",
+   "region": "Latin America",
+   "scores": {
+    "tax": {
+     "score": 50,
+     "coverage": 50
+    },
+    "tourism": {
+     "score": 50,
+     "coverage": 38
+    },
+    "startups": {
+     "score": 50,
+     "coverage": 50
+    },
+    "all": {
+     "score": 50,
+     "coverage": 50
+    }
+   },
+   "url": "countries/MX.json"
+  },
+  {
+   "code": "CO",
+   "name": "Colombia",
+   "region": "Latin America",
+   "scores": {
+    "tax": {
+     "score": 65,
+     "coverage": 63
+    },
+    "tourism": {
+     "score": 88,
+     "coverage": 50
+    },
+    "startups": {
+     "score": 58,
+     "coverage": 75
+    },
+    "all": {
+     "score": 68,
+     "coverage": 75
+    }
+   },
+   "url": "countries/CO.json"
+  },
+  {
+   "code": "CR",
+   "name": "Costa Rica",
+   "region": "Latin America",
+   "scores": {
+    "tax": {
+     "score": 67,
+     "coverage": 50
+    },
+    "tourism": {
+     "score": 80,
+     "coverage": 38
+    },
+    "startups": {
+     "score": 56,
+     "coverage": 50
+    },
+    "all": {
+     "score": 66,
+     "coverage": 50
+    }
+   },
+   "url": "countries/CR.json"
+  }
+ ]
+}

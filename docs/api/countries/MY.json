@@ -1,0 +1,249 @@
+{
+ "code": "MY",
+ "name": "Malaysia",
+ "region": "Southeast Asia",
+ "scores": {
+  "tax": {
+   "score": 80,
+   "coverage": 63
+  },
+  "tourism": {
+   "score": 95,
+   "coverage": 50
+  },
+  "startups": {
+   "score": 79,
+   "coverage": 75
+  },
+  "all": {
+   "score": 84,
+   "coverage": 75
+  }
+ },
+ "changeable": [
+  {
+   "factor": "nomad_visa",
+   "name": "Remote Work Visa",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "DE Rantau Nomad Pass. Minimum annual income USD 36,000 for tech talent and USD 60,000 for non-tech.",
+   "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "long_stay",
+   "name": "Long Stay or Residence Path",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Initial stay of 3 to 12 months, with up to three 12-month renewals, for a maximum of 48 months.",
+   "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "startup_visa",
+   "name": "Startup or Founder Visa",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Malaysia Tech Entrepreneur Programme, run by MDEC.",
+   "source": "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "bank_account",
+   "name": "Bank Account Access",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "business_registration",
+   "name": "Business Registration",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Company and business registration (SSM) through the government portal.",
+   "source": "https://www.malaysia.gov.my/en/digital-services/ssm-company-and-business-registration",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "tax_clarity",
+   "name": "Clear Tax Rules",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Inland Revenue Board rules on residence status.",
+   "source": "https://www.hasil.gov.my/en/individu/taraf-mastautin/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "nomad_event",
+   "name": "Annual Nomad Event",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Work Anywhere Fest Malaysia, a workation and conference for nomads and remote workers.",
+   "source": "https://fest.workanywhere.my/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "community",
+   "name": "Nomad Community",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "context": [
+  {
+   "factor": "english",
+   "name": "English Proficiency",
+   "type": "slow",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "EF English Proficiency Index: ranked 23rd (score 574).",
+   "source": "https://www.ef.com/wwen/epi/",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "climate",
+   "name": "Climate",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "flights",
+   "name": "International Flight Access",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "tourism_profile",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "cost_of_living",
+   "name": "Cost of Living",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "expat_founders",
+   "name": "Foreign-Founded Businesses",
+   "type": "signal",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "exaSources": {
+  "nomad_visa": {
+   "query": "Malaysia official digital nomad remote worker visa requirements duration renewal",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.mdec.my/api/media/file/Enhanced-DERantau-Pass%20Framework-FAQ-v1_%20NM.pdf",
+    "https://www.mdec.my/md-programmes/digital-nomad-pass",
+    "https://rai.malaysia.gov.my/digital-services/apply---de-rantau-nomad-pass",
+    "https://www.mdec.my/static/pdf/derantau/DE%20Rantau%20Pass%20FAQ-Foreign.pdf",
+    "https://www.fragomen.com/insights/malaysia-new-digital-nomad-program-forthcoming.html"
+   ]
+  },
+  "startup_visa": {
+   "query": "Malaysia official startup visa entrepreneur residence permit for foreign founders",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
+    "https://rai.malaysia.gov.my/digital-services/apply--mtep-malaysia-tech-entrepreneur-programme",
+    "https://www.mdec.my/api/media/file/MTEP%20FAQ_2025.pdf",
+    "https://www.mdec.my/api/media/file/MTEP%20Senior%20Mgt%20VC%20Submission%20Checklist%202026.pdf",
+    "https://envoyatlas.com/en/visa-guide/malaysia/entrepreneur-visa/"
+   ]
+  },
+  "bank_account": {
+   "query": "Malaysia can foreigners open a bank account requirements non-resident",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/accounts/current/personal_current_account.page",
+    "https://www.worldfirst.com/my/blog/business-bank-insights/can-foreigners-open-bank-account-malaysia/",
+    "https://www.bankofchina.com.my/en-my/segment/personal-banking/deposit-accounts/foreign-currency-current-account.html",
+    "https://www.bankofchina.com.my/dam/en-my/bottom/foreign_exchange_fe_rules/NR/Opening-and-maintaining-of-account.pdf",
+    "https://malaysia4u.com/foreigner-banking-guide"
+   ]
+  },
+  "business_registration": {
+   "query": "Malaysia how foreigners register a company official government business registration",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.malaysia.gov.my/en/digital-services/ssm-company-and-business-registration",
+    "https://www.ssm.com.my/Pages/Legal_Framework/FAQS-ON-COMPANIES-ACT-2016-AND-TRANSITIONAL-ISSUES/part_c.pdf",
+    "https://malaysiabiz.gov.my/en/portal/company",
+    "https://rai.malaysia.gov.my/digital-services/apply---register-company-mycoid",
+    "https://www.ssm.com.my/Pages/Publication/Compendium/SSM%20compendium.pdf"
+   ]
+  },
+  "remote_tax": {
+   "query": "Malaysia tax residency rules for remote workers digital nomads foreign income",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.hasil.gov.my/en/individu/taraf-mastautin/",
+    "https://www.hasil.gov.my/wp-content/uploads/20240620-guidelines-tax-treatment-in-relation-to-income-received-from-abroad-amendment-june-2024.pdf",
+    "https://zagdim.com/en/malaysia/malaysia-digital-nomad-foreign-income-tax/",
+    "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2023/01/TIES-Malaysia.pdf.coredownload.inline.pdf",
+    "https://www.aseanbriefing.com/doing-business-guide/malaysia/taxation-and-accounting/personal-income-tax-malaysia"
+   ]
+  },
+  "community": {
+   "query": "Malaysia digital nomad festival conference coworking community association",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://fest.workanywhere.my/",
+    "https://book.remotework.com.my/events/work-anywhere-fest-2025",
+    "https://www.meetup.com/digital-nomad/",
+    "https://www.ramentech.jp/en/news/fukuokakualalumpurday",
+    "https://luma.com/72nsdc3h"
+   ]
+  }
+ }
+}

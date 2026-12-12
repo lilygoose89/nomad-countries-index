@@ -1,0 +1,249 @@
+{
+ "code": "EE",
+ "name": "Estonia",
+ "region": "Europe",
+ "scores": {
+  "tax": {
+   "score": 70,
+   "coverage": 63
+  },
+  "tourism": {
+   "score": 88,
+   "coverage": 50
+  },
+  "startups": {
+   "score": 71,
+   "coverage": 75
+  },
+  "all": {
+   "score": 75,
+   "coverage": 75
+  }
+ },
+ "changeable": [
+  {
+   "factor": "nomad_visa",
+   "name": "Remote Work Visa",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Digital Nomad Visa: up to 1 year. Income of at least €4,500 a month (gross) over the previous six months. State fee €120.",
+   "source": "https://washington.mfa.ee/digital-nomad-visa/",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "long_stay",
+   "name": "Long Stay or Residence Path",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "startup_visa",
+   "name": "Startup or Founder Visa",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Residence permit for start-up entrepreneurs (Police and Border Guard Board).",
+   "source": "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "bank_account",
+   "name": "Bank Account Access",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Bank page on opening an account as a non-resident.",
+   "source": "https://www.lhv.ee/en/non-residents",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "business_registration",
+   "name": "Business Registration",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "State portal guide to registering a company.",
+   "source": "https://www.eesti.ee/eraisik/en/artikkel/doing-business/establishing-a-company/registering-a-company",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "tax_clarity",
+   "name": "Clear Tax Rules",
+   "type": "changeable",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Tax and Customs Board instructions for determining residency.",
+   "source": "https://emta.ee/en/private-client/foreigner-non-resident/tax-residency/determining-residency",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "nomad_event",
+   "name": "Annual Nomad Event",
+   "type": "changeable",
+   "status": 2,
+   "statusLabel": "Strong",
+   "note": "Nomad Summit Remote Work Edition, Tallinn, listed on the official e-Residency events calendar.",
+   "source": "https://www.e-resident.gov.ee/events-calendar/nomad-summit-remote-work-edition/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "factor": "community",
+   "name": "Nomad Community",
+   "type": "changeable",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "context": [
+  {
+   "factor": "english",
+   "name": "English Proficiency",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "climate",
+   "name": "Climate",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "flights",
+   "name": "International Flight Access",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "tourism_profile",
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "cost_of_living",
+   "name": "Cost of Living",
+   "type": "slow",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  },
+  {
+   "factor": "expat_founders",
+   "name": "Foreign-Founded Businesses",
+   "type": "signal",
+   "status": null,
+   "statusLabel": "Not yet sourced",
+   "note": "Not yet sourced.",
+   "source": null,
+   "verification": null,
+   "lastChecked": null
+  }
+ ],
+ "exaSources": {
+  "nomad_visa": {
+   "query": "Estonia official digital nomad remote worker visa requirements duration renewal",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+    "https://washington.mfa.ee/digital-nomad-visa/",
+    "https://kyiv.mfa.ee/en/digital-nomad-visa/",
+    "https://www.e-resident.gov.ee/blog/posts/faqs-about-estonias-digital-nomad-visa/",
+    "https://newdelhi.mfa.ee/digital-nomad-visa/"
+   ]
+  },
+  "startup_visa": {
+   "query": "Estonia official startup visa entrepreneur residence permit for foreign founders",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+    "https://startupestonia.ee/startup-visa/",
+    "https://startupestonia.ee/startup-visa/foreign-founder/",
+    "https://startupestonia.ee/frequently-asked-questions/",
+    "https://www.politsei.ee/en/instructions/residence-permit-for-business"
+   ]
+  },
+  "bank_account": {
+   "query": "Estonia can foreigners open a bank account requirements non-resident",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.lhv.ee/en/non-residents",
+    "https://www.tallinn.ee/en/randekeskus/bank-account-estonia",
+    "https://swedbank.ee/private/d2d/accounts/becomeOurCustomer?language=ENG",
+    "https://www.lhv.ee/en/open-account-private-client",
+    "https://wise.com/gb/blog/opening-a-bank-account-in-estonia"
+   ]
+  },
+  "business_registration": {
+   "query": "Estonia how foreigners register a company official government business registration",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.eesti.ee/eraisik/en/artikkel/doing-business/establishing-a-company/registering-a-company",
+    "https://ariregister.rik.ee/eng/application/start",
+    "https://abiinfo.rik.ee/en/applications-and-dashboard/establishment-new-legal-person/establishment-private-limited-company",
+    "https://www.e-resident.gov.ee/start-a-company/",
+    "https://learn.e-resident.gov.ee/hc/en-gb/articles/360000624838-5-steps-to-register-a-company-online"
+   ]
+  },
+  "remote_tax": {
+   "query": "Estonia tax residency rules for remote workers digital nomads foreign income",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://emta.ee/en/private-client/foreigner-non-resident/tax-residency/determining-residency",
+    "https://www.riigiteataja.ee/en/akt/511012024002?leiaKehtiv=",
+    "https://emta.ee/en/private-client/foreigner-non-resident/non-residents",
+    "https://emta.ee/en/private-client/taxes-and-payment/taxable-income/income-derived-foreign-state",
+    "https://learn.e-resident.gov.ee/hc/en-gb/articles/360002468757-Individual-tax-residency"
+   ]
+  },
+  "community": {
+   "query": "Estonia digital nomad festival conference coworking community association",
+   "retrieved": "2026-12-12",
+   "urls": [
+    "https://www.e-resident.gov.ee/events-calendar/nomad-summit-remote-work-edition/",
+    "https://www.meetup.com/digital-nomads-tallinn-by-nomad-summit/",
+    "https://news.err.ee/1609345428/e-residents-and-digital-nomads-travel-through-europe-to-tallinn",
+    "https://linkedin.com/company/nomadsummit",
+    "https://nomads.com/meetups/estonia"
+   ]
+  }
+ }
+}

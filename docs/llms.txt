@@ -1,0 +1,14 @@
+# Nomad Countries Index
+
+> A policy-lever index for remote talent. For each country: which levers it controls (remote work visa, long stay path, startup visa, bank access, business registration, tax clarity, nomad events, community), how strong each is, with source URL, verification status and last-checked date. Research, not legal advice.
+
+## API
+- [All countries and scores](https://lilygoose89.github.io/nomad-countries-index/api/countries.json)
+- [One country](https://lilygoose89.github.io/nomad-countries-index/api/countries/TH.json): replace TH with a code: TH, VN, ID, MY, PH, PT, ES, EE, GE, MX, CO, CR
+- [Levers and who uses them](https://lilygoose89.github.io/nomad-countries-index/api/levers.json)
+- [Methodology and weights](https://lilygoose89.github.io/nomad-countries-index/api/methodology.json)
+
+## Pages
+- [Ranking](https://lilygoose89.github.io/nomad-countries-index/)
+- [Levers](https://lilygoose89.github.io/nomad-countries-index/levers/)
+- [Methodology](https://lilygoose89.github.io/nomad-countries-index/methodology/)
