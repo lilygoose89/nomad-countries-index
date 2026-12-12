@@ -4,6 +4,15 @@
 
 A policy-lever index for remote talent. Open a country and see, in a few minutes, where it is strong, where it can do more, what it can't change quickly, and which levers it controls, with options and examples of countries already pulling each one. Every value links to its source.
 
+> No hidden weights: every number sourced, every formula public, set your own.
+
+## What's New
+- **Choose Your View**: All, Visa, Banking, Business, Tax, Lifestyle and Context, Changeable Only, Fixed Only.
+- **Set Your Priorities**: weight sliders seeded with the published defaults; the URL hash carries your weights (Shared View banner when loaded). Rows with under 75% of the view's weight sourced are marked Provisional and listed after fully sourced rows; unsourced values are missing, not zero.
+- **Top Changes, Ranked** on every country page: priority = gap to best peer × published weight × peers ahead, each as an action plan (Specific, Measurable, Evidence, Timeline only when a source dates it). **Make My Brief** prints the chosen plans with sources and the disclaimer.
+- **Community Weights** on Convex (`convex/`): `votes` table, `submitVote` mutation (validates 0–100 weights for known factors), `aggregate` query (mean weights and vote count). Shown beside the published formula, labelled with the vote count, refreshed every few seconds.
+- **More data** via Exa (`pipeline/exa_context*.py`): internet speed (Speedtest Global Index), Global Peace Index, health care and cost of living (Numbeo), PM2.5 (IQAir), English (EF EPI), tourist arrivals, StartupBlink ecosystem rank, Equaldex legal index, double tax treaties.
+
 ## The Problem
 Remote work policy debates run on opinion. For every study saying remote workers matter, someone waves another saying they don't. Policymakers rarely know what actually matters to remote workers, or which levers are in their hands.
 

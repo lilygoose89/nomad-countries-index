@@ -6,7 +6,7 @@ function weights(){if(mode==="community"&&comm)return comm.w;if(mode==="mine")re
 function score(c,w){var g=0,a=0,t=0;F.forEach(function(f){if(!inView(f))return;var x=+(w[f.k]||0);if(!x)return;t+=x;var v=c.v[f.k][0];if(v==null)return;a+=x;g+=x*v});return{s:a?Math.round(100*g/a):null,cov:t?Math.round(100*a/t):0}}
 function hash(){var p="v="+view+"&m="+mode;if(mode==="mine")p+="&w="+F.map(function(f){return f.k+":"+W[f.k]}).join(",");history.replaceState(null,"","#"+p)}
 function render(){var w=weights();var rows=C.map(function(c){var s=score(c,w);return{c:c,s:s.s,cov:s.cov}});
-rows.sort(function(a,b){return sortK==="name"?a.c.n.localeCompare(b.c.n):(b.s==null?-1:b.s)-(a.s==null?-1:a.s)});
+rows.sort(function(a,b){if(sortK==="name")return a.c.n.localeCompare(b.c.n);var pa=a.cov<75,pb=b.cov<75;if(pa!==pb)return pa?1:-1;return (b.s==null?-1:b.s)-(a.s==null?-1:a.s)});
 var h='<div class="rh"><span>#</span><button data-k="name">Country</button><button data-k="score">Score</button><span></span><span>Sourced</span></div>';
 rows.forEach(function(r,i){var pv=r.cov<75;h+='<a class="rr'+(pv?' prov':'')+'" href="country/'+r.c.c.toLowerCase()+'/"><span class="pos">'+(i+1)+'</span><span class="nm">'+r.c.n+'<small>'+r.c.r+(pv?' · Provisional':'')+'</small></span><span class="barw"><span class="barf" style="width:'+(r.s||0)+'%"></span></span><span class="sc">'+(r.s==null?"–":r.s)+'</span><span class="cov">'+r.cov+'% sourced</span></a>'});
 $("#rank").innerHTML=h;document.querySelectorAll(".rh button").forEach(function(b){b.onclick=function(){sortK=b.dataset.k;render()}});
