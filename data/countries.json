@@ -52,7 +52,20 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #107, score 406.",
+    "https://www.ef.com/wwen/epi/regions/asia/thailand/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "35.5 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ]
+  }
  },
  "VN": {
   "name": "Vietnam",
@@ -107,7 +120,20 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #62, score 489.",
+    "https://www.ef.com/wwen/epi/regions/asia/vietnam/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "17.5 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ]
+  }
  },
  "ID": {
   "name": "Indonesia",
@@ -162,7 +188,14 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #73, score 469.",
+    "https://www.ef.com/wwen/epi/regions/asia/indonesia/",
+    false
+   ]
+  }
  },
  "MY": {
   "name": "Malaysia",
@@ -219,9 +252,15 @@
   },
   "fixed": {
    "english": [
-    2,
-    "EF English Proficiency Index: ranked 23rd (score 574).",
-    "https://www.ef.com/wwen/epi/",
+    1,
+    "EF English Proficiency Index: ranked #23, score 574.",
+    "https://www.ef.com/wwen/epi/regions/asia/malaysia/",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "25.0 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
     true
    ]
   }
@@ -279,7 +318,14 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #25, score 565.",
+    "https://www.ef.com/wwen/epi/regions/asia/philippines/",
+    false
+   ]
+  }
  },
  "PT": {
   "name": "Portugal",
@@ -336,9 +382,15 @@
   },
   "fixed": {
    "english": [
-    2,
-    "EF English Proficiency Index: ranked 7th (score 605).",
-    "https://www.ef.com/wwen/epi/",
+    1,
+    "EF English Proficiency Index: ranked #7, score 605.",
+    "https://www.ef.com/wwen/epi/regions/europe/portugal/",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "29.0 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
     true
    ]
   }
@@ -396,7 +448,20 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #33, score 539.",
+    "https://www.ef.com/wwen/epi/regions/europe/spain/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "96.8 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ]
+  }
  },
  "EE": {
   "name": "Estonia",
@@ -451,7 +516,14 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #31, score 561.",
+    "https://www.ef.com/wwen/epi/regions/europe/estonia/",
+    false
+   ]
+  }
  },
  "GE": {
   "name": "Georgia",
@@ -506,7 +578,14 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #32, score 540.",
+    "https://www.ef.com/wwen/epi/regions/europe/georgia/",
+    false
+   ]
+  }
  },
  "MX": {
   "name": "Mexico",
@@ -561,7 +640,20 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #96, score 431.",
+    "https://www.ef.com/wwen/epi/regions/latin-america/mexico/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "47.8 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ]
+  }
  },
  "CO": {
   "name": "Colombia",
@@ -616,7 +708,20 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #68, score 481.",
+    "https://www.ef.com/wwen/epi/regions/latin-america/colombia/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "6.2 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ]
+  }
  },
  "CR": {
   "name": "Costa Rica",
@@ -671,6 +776,13 @@
     false
    ]
   },
-  "fixed": {}
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #64, score 488.",
+    "https://www.ef.com/wwen/epi/regions/latin-america/costa-rica/",
+    false
+   ]
+  }
  }
 }

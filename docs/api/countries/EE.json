@@ -115,12 +115,12 @@
    "factor": "english",
    "name": "English Proficiency",
    "type": "slow",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "EF English Proficiency Index: ranked #31, score 561.",
+   "source": "https://www.ef.com/wwen/epi/regions/europe/estonia/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   },
   {
    "factor": "climate",

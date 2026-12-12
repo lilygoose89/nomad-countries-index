@@ -115,12 +115,12 @@
    "factor": "english",
    "name": "English Proficiency",
    "type": "slow",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "EF English Proficiency Index: ranked #96, score 431.",
+   "source": "https://www.ef.com/wwen/epi/regions/latin-america/mexico/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   },
   {
    "factor": "climate",
@@ -148,12 +148,12 @@
    "factor": "tourism_profile",
    "name": "Tourism Profile",
    "type": "fixed",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "47.8 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
+   "source": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
   },
   {
    "factor": "cost_of_living",
