@@ -39,5 +39,5 @@ if(live&&U){var RO=["Nomad","Policymaker","Business","Researcher"];function tick
  document.getElementById("top").innerHTML=ps.length?rank(av).slice(0,3).map(function(x){return'<li>'+e(x.c.n)+' <b>'+x.s+'</b></li>'}).join(""):'<li class="muted">Waiting for the first vote</li>';
  document.getElementById("roles").innerHTML=RO.map(function(ro){var rp=sv.filter(function(p){return p.role===ro});return'<div class="role"><h3>'+ro+' <span class="small">('+rp.length+')</span></h3>'+(rp.length?bars(avg(rp)):'<p class="muted">No saved profiles yet</p>')+'</div>'}).join("");
  document.getElementById("people").innerHTML=sv.map(person).join("");
- document.getElementById("cmp").innerHTML=ps.length?cmp(av):'<p class="muted">Waiting for the first vote</p>';
+ document.getElementById("cmp").innerHTML=cmp(av);
  document.getElementById("missed").innerHTML=sv.filter(function(p){return p.missed}).map(function(p){return'<li>“'+e(p.missed)+'” <span class="small">'+e(p.name)+', '+e(p.city)+'</span></li>'}).join("")||'<li class="muted">Nothing yet</li>'})}tick();setInterval(tick,3000)}})();
