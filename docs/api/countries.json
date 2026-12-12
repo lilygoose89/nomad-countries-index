@@ -101,15 +101,15 @@
      "coverage": 63
     },
     "tourism": {
-     "score": 95,
+     "score": 80,
      "coverage": 50
     },
     "startups": {
-     "score": 79,
+     "score": 75,
      "coverage": 75
     },
     "all": {
-     "score": 84,
+     "score": 78,
      "coverage": 75
     }
    },

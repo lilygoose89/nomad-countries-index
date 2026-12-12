@@ -8,15 +8,15 @@
    "coverage": 63
   },
   "tourism": {
-   "score": 95,
+   "score": 80,
    "coverage": 50
   },
   "startups": {
-   "score": 79,
+   "score": 75,
    "coverage": 75
   },
   "all": {
-   "score": 84,
+   "score": 78,
    "coverage": 75
   }
  },
@@ -51,7 +51,7 @@
    "statusLabel": "Strong",
    "note": "Malaysia Tech Entrepreneur Programme, run by MDEC.",
    "source": "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
-   "verification": "Unverified",
+   "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
@@ -73,7 +73,7 @@
    "statusLabel": "Partial",
    "note": "Company and business registration (SSM) through the government portal.",
    "source": "https://www.malaysia.gov.my/en/digital-services/ssm-company-and-business-registration",
-   "verification": "Unverified",
+   "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
@@ -84,18 +84,18 @@
    "statusLabel": "Partial",
    "note": "Inland Revenue Board rules on residence status.",
    "source": "https://www.hasil.gov.my/en/individu/taraf-mastautin/",
-   "verification": "Unverified",
+   "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
    "factor": "nomad_event",
    "name": "Annual Nomad Event",
    "type": "changeable",
-   "status": 2,
-   "statusLabel": "Strong",
-   "note": "Work Anywhere Fest Malaysia, a workation and conference for nomads and remote workers.",
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Work Anywhere Fest Malaysia lists 29 Aug–9 Sep 2025 (TBC) in Kuala Lumpur. No later edition found.",
    "source": "https://fest.workanywhere.my/",
-   "verification": "Unverified",
+   "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
@@ -126,12 +126,12 @@
    "factor": "climate",
    "name": "Climate",
    "type": "fixed",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Average yearly temperature 26.38 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+   "source": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
   },
   {
    "factor": "flights",
@@ -159,12 +159,12 @@
    "factor": "cost_of_living",
    "name": "Cost of Living",
    "type": "slow",
-   "status": null,
-   "statusLabel": "Not yet sourced",
-   "note": "Not yet sourced.",
-   "source": null,
-   "verification": null,
-   "lastChecked": null
+   "status": 1,
+   "statusLabel": "Partial",
+   "note": "Cost of Living Index 34 (Numbeo, 2026 mid-year).",
+   "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+   "verification": "Checked",
+   "lastChecked": "2026-12-12"
   },
   {
    "factor": "expat_founders",

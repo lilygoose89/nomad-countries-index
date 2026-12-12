@@ -25,8 +25,8 @@
     {
      "code": "ID",
      "name": "Indonesia",
-     "note": "E33G remote worker visa, listed by the Directorate General of Immigration.",
-     "source": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G"
+     "note": "E33G remote worker visa: 1 year, multiple re-entry, no local sponsor. Requires USD 60,000 a year in income and a USD 2,000 balance. Estimated cost IDR 7,000,000.",
+     "source": "https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/e33g-visa-guide-en.pdf"
     },
     {
      "code": "MY",
@@ -299,7 +299,7 @@
     {
      "code": "TH",
      "name": "Thailand",
-     "note": "Nomad Summit, a recurring nomad conference.",
+     "note": "Nomad Summit, an annual gathering: the Chiang Mai 2027 edition is listed for 15–24 Jan 2027. The organiser reports 10+ editions since 2015.",
      "source": "https://www.nomadsummit.com/"
     },
     {
@@ -307,12 +307,6 @@
      "name": "Vietnam",
      "note": "Da Nang Nomad Fest, listed for 19–28 March 2027.",
      "source": "https://www.danangnomadfest.com/"
-    },
-    {
-     "code": "MY",
-     "name": "Malaysia",
-     "note": "Work Anywhere Fest Malaysia, a workation and conference for nomads and remote workers.",
-     "source": "https://fest.workanywhere.my/"
     },
     {
      "code": "PH",
@@ -335,7 +329,7 @@
     {
      "code": "EE",
      "name": "Estonia",
-     "note": "Nomad Summit Remote Work Edition, Tallinn, listed on the official e-Residency events calendar.",
+     "note": "Nomad Summit Remote Work Edition, Tallinn, 3–5 Jul 2026, on the official e-Residency events calendar.",
      "source": "https://www.e-resident.gov.ee/events-calendar/nomad-summit-remote-work-edition/"
     },
     {
@@ -345,7 +339,9 @@
      "source": "https://nomadafestival.com/colombia/"
     }
    ],
-   "partial": [],
+   "partial": [
+    "MY"
+   ],
    "notYetSourced": [
     "ID",
     "GE",
@@ -371,7 +367,7 @@
     {
      "code": "TH",
      "name": "Thailand",
-     "note": "Bangkok Digital Nomads runs weekly meetups for nomads and locals.",
+     "note": "Bangkok Digital Nomads runs weekly meetups for nomads and locals; its next meetup is listed for 13 Dec.",
      "source": "https://bangkokdigitalnomads.org/"
     },
     {
