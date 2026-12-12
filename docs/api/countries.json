@@ -2,26 +2,26 @@
  "lastChecked": "2026-12-12",
  "disclaimer": "Research, not legal advice. Check official sources before acting.",
  "defaultWeights": {
-  "nomad_visa": 7,
-  "long_stay": 7,
-  "startup_visa": 4,
-  "bank_account": 5,
-  "business_registration": 4,
-  "tax_clarity": 6,
-  "nomad_event": 4,
-  "community": 5,
-  "internet": 4,
-  "safety": 4,
-  "healthcare": 3,
-  "air": 1,
-  "english": 4,
-  "cost": 3,
-  "tourism": 3,
-  "startup_eco": 4,
-  "lgbtq": 2,
-  "double_tax_treaties": 4,
-  "foreign_ownership": 4,
-  "nonstop_destinations": 3
+  "nomad_visa": 4.5,
+  "long_stay": 4.5,
+  "startup_visa": 1.2,
+  "bank_account": 1.2,
+  "business_registration": 1.2,
+  "tax_clarity": 3,
+  "nomad_event": 0,
+  "community": 0,
+  "internet": 28,
+  "safety": 7.5,
+  "healthcare": 7.5,
+  "air": 11,
+  "english": 0,
+  "cost": 28,
+  "tourism": 0,
+  "startup_eco": 1.2,
+  "lgbtq": 0,
+  "double_tax_treaties": 3,
+  "foreign_ownership": 1.2,
+  "nonstop_destinations": 0
  },
  "countries": [
   {
@@ -29,7 +29,7 @@
    "name": "Thailand",
    "region": "Southeast Asia",
    "score": {
-    "score": 62,
+    "score": 74,
     "coverage": 100
    },
    "goalScores": {
@@ -53,8 +53,8 @@
    "name": "Vietnam",
    "region": "Southeast Asia",
    "score": {
-    "score": 53,
-    "coverage": 65
+    "score": 72,
+    "coverage": 89
    },
    "goalScores": {
     "tax": {
@@ -77,8 +77,8 @@
    "name": "Indonesia",
    "region": "Southeast Asia",
    "score": {
-    "score": 53,
-    "coverage": 81
+    "score": 50,
+    "coverage": 94
    },
    "goalScores": {
     "tax": {
@@ -101,8 +101,8 @@
    "name": "Malaysia",
    "region": "Southeast Asia",
    "score": {
-    "score": 66,
-    "coverage": 88
+    "score": 70,
+    "coverage": 99
    },
    "goalScores": {
     "tax": {
@@ -125,8 +125,8 @@
    "name": "Philippines",
    "region": "Southeast Asia",
    "score": {
-    "score": 46,
-    "coverage": 72
+    "score": 57,
+    "coverage": 92
    },
    "goalScores": {
     "tax": {
@@ -149,7 +149,7 @@
    "name": "Portugal",
    "region": "Europe",
    "score": {
-    "score": 83,
+    "score": 75,
     "coverage": 100
    },
    "goalScores": {
@@ -173,8 +173,8 @@
    "name": "Spain",
    "region": "Europe",
    "score": {
-    "score": 84,
-    "coverage": 94
+    "score": 73,
+    "coverage": 100
    },
    "goalScores": {
     "tax": {
@@ -197,8 +197,8 @@
    "name": "Estonia",
    "region": "Europe",
    "score": {
-    "score": 70,
-    "coverage": 81
+    "score": 48,
+    "coverage": 96
    },
    "goalScores": {
     "tax": {
@@ -221,8 +221,8 @@
    "name": "Georgia",
    "region": "Caucasus",
    "score": {
-    "score": 43,
-    "coverage": 70
+    "score": 38,
+    "coverage": 88
    },
    "goalScores": {
     "tax": {
@@ -245,8 +245,8 @@
    "name": "Mexico",
    "region": "Latin America",
    "score": {
-    "score": 43,
-    "coverage": 74
+    "score": 44,
+    "coverage": 92
    },
    "goalScores": {
     "tax": {
@@ -269,8 +269,8 @@
    "name": "Colombia",
    "region": "Latin America",
    "score": {
-    "score": 57,
-    "coverage": 85
+    "score": 66,
+    "coverage": 96
    },
    "goalScores": {
     "tax": {
@@ -293,8 +293,8 @@
    "name": "Costa Rica",
    "region": "Latin America",
    "score": {
-    "score": 41,
-    "coverage": 75
+    "score": 44,
+    "coverage": 94
    },
    "goalScores": {
     "tax": {

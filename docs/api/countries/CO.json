@@ -4,8 +4,8 @@
  "name": "Colombia",
  "region": "Latin America",
  "score": {
-  "score": 57,
-  "coverage": 85
+  "score": 66,
+  "coverage": 96
  },
  "goalScores": {
   "tax": {
@@ -288,9 +288,9 @@
    {
     "factor": "double_tax_treaties",
     "name": "Double Taxation Agreements in Force",
-    "priority": 36.7,
+    "priority": 27.5,
     "gap": 0.92,
-    "weight": 4,
+    "weight": 3,
     "peersAhead": 10,
     "current": {
      "norm": 0.08235294117647059,
@@ -404,9 +404,9 @@
    {
     "factor": "startup_visa",
     "name": "Startup or Founder Visa",
-    "priority": 10,
+    "priority": 3,
     "gap": 0.5,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 5,
     "current": {
      "norm": 0.5,
@@ -475,9 +475,9 @@
    {
     "factor": "business_registration",
     "name": "Business Registration",
-    "priority": 2,
+    "priority": 0.6,
     "gap": 0.5,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 1,
     "current": {
      "norm": 0.5,
@@ -503,50 +503,6 @@
       "raw": "Strong",
       "note": "Empresa 2.0: create a company online in a few steps.",
       "src": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
-      "ver": "Checked"
-     }
-    ]
-   },
-   {
-    "factor": "lgbtq",
-    "name": "LGBTQ+ Legal Climate",
-    "priority": 0.3,
-    "gap": 0.09,
-    "weight": 2,
-    "peersAhead": 2,
-    "current": {
-     "norm": 0.9139784946236559,
-     "raw": "92",
-     "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "model": "ES",
-    "modelFact": {
-     "norm": 1,
-     "raw": "100",
-     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "PT",
-      "name": "Portugal",
-      "norm": 0.9354838709677419,
-      "raw": "94",
-      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "ES",
-      "name": "Spain",
-      "norm": 1,
-      "raw": "100",
-      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-      "src": "https://www.equaldex.com/equality-index",
       "ver": "Checked"
      }
     ]

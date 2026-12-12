@@ -4,8 +4,8 @@
  "name": "Spain",
  "region": "Europe",
  "score": {
-  "score": 84,
-  "coverage": 94
+  "score": 73,
+  "coverage": 100
  },
  "goalScores": {
   "tax": {
@@ -288,9 +288,9 @@
    {
     "factor": "business_registration",
     "name": "Business Registration",
-    "priority": 2,
+    "priority": 0.6,
     "gap": 0.5,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 1,
     "current": {
      "norm": 0.5,

@@ -4,7 +4,7 @@
  "name": "Portugal",
  "region": "Europe",
  "score": {
-  "score": 83,
+  "score": 75,
   "coverage": 100
  },
  "goalScores": {
@@ -288,9 +288,9 @@
    {
     "factor": "double_tax_treaties",
     "name": "Double Taxation Agreements in Force",
-    "priority": 1.3,
+    "priority": 1,
     "gap": 0.16,
-    "weight": 4,
+    "weight": 3,
     "peersAhead": 2,
     "current": {
      "norm": 0.8352941176470589,
@@ -326,41 +326,6 @@
       "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
       "src": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
       "ver": "Unverified"
-     }
-    ]
-   },
-   {
-    "factor": "lgbtq",
-    "name": "LGBTQ+ Legal Climate",
-    "priority": 0.1,
-    "gap": 0.06,
-    "weight": 2,
-    "peersAhead": 1,
-    "current": {
-     "norm": 0.9354838709677419,
-     "raw": "94",
-     "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "model": "ES",
-    "modelFact": {
-     "norm": 1,
-     "raw": "100",
-     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "ES",
-      "name": "Spain",
-      "norm": 1,
-      "raw": "100",
-      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
      }
     ]
    }

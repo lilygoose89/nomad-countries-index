@@ -4,8 +4,8 @@
  "name": "Estonia",
  "region": "Europe",
  "score": {
-  "score": 70,
-  "coverage": 81
+  "score": 48,
+  "coverage": 96
  },
  "goalScores": {
   "tax": {
@@ -288,9 +288,9 @@
    {
     "factor": "double_tax_treaties",
     "name": "Double Taxation Agreements in Force",
-    "priority": 10.9,
+    "priority": 8.2,
     "gap": 0.39,
-    "weight": 4,
+    "weight": 3,
     "peersAhead": 7,
     "current": {
      "norm": 0.611764705882353,
@@ -375,82 +375,11 @@
     ]
    },
    {
-    "factor": "lgbtq",
-    "name": "LGBTQ+ Legal Climate",
-    "priority": 3,
-    "gap": 0.3,
-    "weight": 2,
-    "peersAhead": 5,
-    "current": {
-     "norm": 0.6989247311827957,
-     "raw": "72",
-     "note": "Equaldex Legal Index 72 of 100 (Equality Index 58).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "model": "ES",
-    "modelFact": {
-     "norm": 1,
-     "raw": "100",
-     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "PT",
-      "name": "Portugal",
-      "norm": 0.9354838709677419,
-      "raw": "94",
-      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "ES",
-      "name": "Spain",
-      "norm": 1,
-      "raw": "100",
-      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "MX",
-      "name": "Mexico",
-      "norm": 0.8494623655913979,
-      "raw": "86",
-      "note": "Equaldex Legal Index 86 of 100 (Equality Index 70).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "CO",
-      "name": "Colombia",
-      "norm": 0.9139784946236559,
-      "raw": "92",
-      "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "CR",
-      "name": "Costa Rica",
-      "norm": 0.8387096774193549,
-      "raw": "85",
-      "note": "Equaldex Legal Index 85 of 100 (Equality Index 69).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     }
-    ]
-   },
-   {
     "factor": "business_registration",
     "name": "Business Registration",
-    "priority": 2,
+    "priority": 0.6,
     "gap": 0.5,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 1,
     "current": {
      "norm": 0.5,

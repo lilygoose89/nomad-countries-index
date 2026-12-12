@@ -23,6 +23,14 @@ if(fs.existsSync(R+"/data/dimensions.json")){ const dd=J(R+"/data/dimensions.jso
 const F=[]; for(const k of LEV){const f=M.factors[k]; F.push({key:k,name:f.name,type:"changeable",cat:LCAT[k],kind:"lever",g:OBJ.map(o=>f.w[o])});}
 for(const [k,m] of Object.entries(metrics)) F.push({key:k,name:m.name,type:m.type,cat:m.cat,kind:"metric",dir:m.dir,g:MG[k]||[m.w,m.w,m.w]});
 for(const f of F) f.def=f.g.reduce((a,b)=>a+b,0);
+// Survey weights: same groups and defaults as /room/ (Grider 2021). Group weight applies to each factor in the group, as on /room/.
+const SVW={cost:28,internet:28,safety:15,healthcare:15,air:11,nomad_visa:9,long_stay:9,tax_clarity:6,double_tax_treaties:6,startup_visa:6,bank_account:6,business_registration:6,startup_eco:6,foreign_ownership:6};
+const GSZ={}; for(const f of F) if(SVW[f.key]!=null) GSZ[SVW[f.key]+":"+f.key]=1;
+const GRP={cost:["cost"],internet:["internet"],safety:["safety","healthcare"],air:["air"],visa:["nomad_visa","long_stay"],tax:["tax_clarity","double_tax_treaties"],biz:["startup_visa","bank_account","business_registration","startup_eco","foreign_ownership"]};
+const GW={cost:28,internet:28,safety:15,air:11,visa:9,tax:6,biz:6};
+for(const f of F) f.pub=f.def;
+for(const f of F) f.def=0;
+for(const [g,ks] of Object.entries(GRP)){ const have=ks.filter(k=>F.some(f=>f.key===k)); for(const k of have){ const f=F.find(f=>f.key===k); f.def=Math.round(GW[g]/have.length*100)/100; } }
 // Values with normalisation
 const V={}; for(const c of CODES) V[c]={};
 for(const k of LEV) for(const c of CODES){const x=D[c].f[k]; V[c][k]={norm:x&&x[0]!=null?x[0]/2:null,raw:x&&x[0]!=null?["Absent","Partial","Strong"][x[0]]:"Not yet sourced",note:x?.[1]||"Not yet sourced.",src:x?.[2]||null,ver:x?.[2]?(x[3]?"Checked":"Unverified"):null};}
@@ -38,7 +46,36 @@ function top(c){const out=[],need=[];for(const f of F){if(f.type!=="changeable")
  const best=Math.max(...peers.map(p=>V[p][f.key].norm)), gap=best-x.norm, pr=Math.round(gap*f.def*peers.length*10)/10;
  const bp=peers.filter(p=>V[p][f.key].norm===best).sort((a,b)=>(V[b][f.key].ver==="Checked")-(V[a][f.key].ver==="Checked")||(X.dates[b+"."+f.key]?1:0)-(X.dates[a+"."+f.key]?1:0));
  out.push({factor:f.key,name:f.name,priority:pr,gap:Math.round(gap*100)/100,weight:f.def,peersAhead:peers.length,current:x,model:bp[0],modelFact:V[bp[0]][f.key],timeline:X.dates[bp[0]+"."+f.key]||null,evidence:peers.map(p=>({code:p,name:D[p].name,...V[p][f.key]}))});}
- out.sort((a,b)=>b.priority-a.priority);return {ranked:out,needsSourcing:need.map(f=>f.name)};}
+ out.sort((a,b)=>b.priority-a.priority);return {ranked:out.filter(o=>o.priority>0),needsSourcing:need.map(f=>f.name)};}
+
+const DIM=fs.existsSync("/workspace/rory/nci-data2/dimensions.json")?J("/workspace/rory/nci-data2/dimensions.json"):{};
+const PASS=DIM.passport_strength;
+function pct(key,c){const f=F.find(x=>x.key===key); if(!f)return null; const v=V[c][key]; if(!v||v.norm==null)return null; return v.norm;}
+function verdict(key,c,words){const p=pct(key,c); if(p==null)return null; return p>=0.67?words[0]:p>=0.34?words[1]:words[2];}
+const TILES=[
+ {k:"internet",n:"Internet Speed",w:["Fast","Average","Slow"],fmt:v=>v+" Mbps"},
+ {k:"cost",n:"Cost of Living",w:["Low Cost","Mid Cost","High Cost"],fmt:v=>"Index "+v},
+ {k:"safety",n:"Safety",w:["Safe","Average","Less Safe"],fmt:v=>"GPI "+v},
+ {k:"air",n:"Air Quality",w:["Clean","Moderate","Poor"],fmt:v=>v+" µg/m³"},
+ {k:"nomad_visa",n:"Nomad Visa",w:["Strong","Partial","Absent"],fmt:(v,x)=>x.raw},
+ {k:"tax_clarity",n:"Tax Rules",w:["Strong","Partial","Absent"],fmt:(v,x)=>x.raw},
+ {k:"double_tax_treaties",n:"Tax Treaties",w:["Many","Some","Few"],fmt:v=>v+" treaties"},
+ {k:"foreign_ownership",n:"Foreign Ownership",w:["Open","Partial","Restricted"],fmt:(v,x)=>x.raw},
+ {k:"startup_eco",n:"Startup Ecosystem",w:["Strong","Average","Developing"],fmt:v=>"#"+v},
+ {k:"lgbtq",n:"LGBTQ+ Climate",w:["Open","Moderate","Restrictive"],fmt:v=>"Index "+v},
+ {k:"nonstop_destinations",n:"Flight Access",w:["Many Routes","Some Routes","Few Routes"],fmt:v=>v+" destinations"},
+];
+function glance(c){
+ const tiles=TILES.map(t=>{const f=F.find(x=>x.key===t.k); const x=f?V[c][t.k]:null;
+  if(!x||x.norm==null) return '<div class="tile nodata"><p class="tn2">'+t.n+'</p><p class="tv">No Data Yet</p></div>';
+  let vd=verdict(t.k,c,t.w); if(["nomad_visa","tax_clarity","foreign_ownership"].includes(t.k)) vd=t.k==="foreign_ownership"?(Number(x.raw)===1?"Open":Number(x.raw)===0.5?"Partial":"Restricted"):x.raw; const num=isNaN(Number(x.raw))?null:Number(x.raw);
+  const big=t.k==="foreign_ownership"?(num===1?"Yes":num===0.5?"Partial":"No"):t.fmt(num??x.raw,x);
+  return '<div class="tile"><p class="tn2">'+t.n+'</p><p class="tv">'+esc(big)+'</p><p class="vd">'+vd+'</p><p class="ts">'+(x.src?'<a href="'+esc(x.src)+'">'+esc(host(x.src))+'</a> · ':'')+'Checked 12 Dec 2026</p></div>';}).join("");
+ const pv=PASS&&PASS.values&&PASS.values[c];
+ const pass=pv&&pv.value!=null?'<div class="tile"><p class="tn2">Passport Strength</p><p class="tv">#'+esc(pv.value)+'</p><p class="vd">Passport Rank</p><p class="ts"><a href="'+esc(pv.url||PASS.source_url)+'">wikipedia.org</a> · Checked 12 Dec 2026</p></div>':'<div class="tile nodata"><p class="tn2">Passport Strength</p><p class="tv">No Data Yet</p></div>';
+ const none=(n)=>'<div class="tile nodata"><p class="tn2">'+n+'</p><p class="tv">No Data Yet</p></div>';
+ return '<section class="wrap glance"><h2>At a Glance</h2><div class="tiles">'+tiles+pass+none("Nomad Community Size")+none("Coworking Spaces")+'</div></section>';
+}
 // API
 const api={};for(const c of CODES){api[c]={code:c,name:D[c].name,region:D[c].region,score:score(c,DEF),goalScores:Object.fromEntries(OBJ.map((o,i)=>[o,score(c,Object.fromEntries(F.map(f=>[f.key,f.g[i]])))])),factors:F.map(f=>({key:f.key,name:f.name,type:f.type,category:f.cat,raw:V[c][f.key].raw,normalised:V[c][f.key].norm,note:V[c][f.key].note,source:V[c][f.key].src,verification:V[c][f.key].ver,lastChecked:V[c][f.key].src?CHK:null})),context:ctxOnly(c),topChanges:top(c)};}
 const disc="Research, not legal advice. Check official sources before acting.";
@@ -71,16 +108,21 @@ const li=x=>'<li><strong>'+esc(x.name)+'.</strong> '+esc(x.note)+' '+badge(x)+'<
 for(const c of CODES){const a=api[c],t=a.topChanges,nm=esc(D[c].name);
  const fl=F.map(f=>({...V[c][f.key],name:f.name,type:f.type,key:f.key}));
  const strong=fl.filter(x=>x.norm!=null&&x.norm>=0.75), weak=fl.filter(x=>x.norm!=null&&x.norm<0.4);
- const plan=(r,i)=>'<article class="plan"><label class="tick"><input type="checkbox" class="bk" data-i="'+i+'"> Add to Brief</label><p class="rankno">'+(i===0?'#1 Priority':i===1?'#2: If You Can\'t Do #1':'#'+(i+1))+'</p><h3>'+esc(r.name)+'</h3><p class="small">Priority '+r.priority+' = gap '+r.gap+' × weight '+r.weight+' × '+r.peersAhead+' peers ahead</p>'+
+ const plan=(r,i)=>'<details class="plan"><summary class="psum"><span class="rankno">#'+(i+1)+'</span><span class="pn">'+esc(r.name)+'</span><span class="ttrack"><span class="tfill" style="width:'+Math.round(100*r.priority/(t.ranked[0].priority||1))+'%"></span></span><span class="tp">'+r.priority+'</span></summary><div class="pbody"><label class="tick"><input type="checkbox" class="bk" data-i="'+i+'"> Add to Brief</label>'+(i<2?'<p class="rankno">'+(i===0?'#1 Priority':'#2: If You Can\'t Do #1')+'</p>':'')+'<p class="small">Priority '+r.priority+' = gap '+r.gap+' × weight '+r.weight+' × '+r.peersAhead+' peers ahead</p>'+
   '<dl><dt>Specific</dt><dd>Adopt what '+esc(D[r.model].name)+' did: '+esc(r.modelFact.note)+' '+badge(r.modelFact)+'</dd><dt>Measurable</dt><dd>Moves '+esc(r.name)+'. Today in '+nm+': '+esc(r.current.raw)+'. '+esc(r.current.note)+' '+badge(r.current)+'</dd>'+
-  '<dt>Evidence</dt><dd><ul>'+r.evidence.map(e=>'<li><a href="'+B+'country/'+e.code.toLowerCase()+'/">'+esc(e.name)+'</a>: '+esc(e.note)+' '+badge(e)+'</li>').join("")+'</ul></dd>'+(r.timeline?'<dt>Timeline</dt><dd>'+esc(D[r.model].name)+': '+esc(r.timeline)+'.</dd>':'')+'</dl></article>';
- const body='<section class="wrap chead"><p class="crumb"><a href="'+B+'">Index</a> / '+esc(D[c].region)+'</p><h1>'+nm+'</h1><div class="scores"><div><span class="num">'+(a.score.score??"–")+'</span><span class="lab">Published Score</span></div>'+OBJ.map(o=>'<div><span class="num">'+(a.goalScores[o].score??"–")+'</span><span class="lab">'+M.objectives[o].short+'</span></div>').join("")+'<div><span class="num">'+a.score.coverage+'%</span><span class="lab">Sourced</span></div></div><p class="howto"><a href="#how">How This Works ↓</a></p></section>'+
- '<section class="wrap punch"><h2>Top Changes, Ranked</h2><div class="tbars">'+t.ranked.slice(0,6).map((r,i)=>'<a class="tbar" href="#plans"><span class="rk">'+(i+1)+'</span><span class="tn">'+esc(r.name)+'</span><span class="ttrack"><span class="tfill" style="width:'+Math.round(100*r.priority/Math.max(...t.ranked.map(x=>x.priority)))+'%"></span></span><span class="tp">'+r.priority+'</span></a>').join("")+'</div><p class="small">Priority = gap to best peer × weight × peers ahead.</p></section>'+
- '<section class="wrap" id="plans"><h2>Action Plans</h2><p class="muted">Ranked by the data: how far '+nm+' is behind the best peer, times the factor\'s weight, times how many peers already do better. '+(t.ranked[0]?'#1 priority is <strong>'+esc(t.ranked[0].name)+'</strong>'+(t.ranked[1]?'; if you can\'t do this, #2 is <strong>'+esc(t.ranked[1].name)+'</strong>.':'.'):'')+'</p><div class="plans">'+t.ranked.map(plan).join("")+'</div>'+(t.needsSourcing.length?'<p class="small">Not yet ranked, needs sourcing: '+t.needsSourcing.map(esc).join(", ")+'.</p>':'')+'<p><button class="btn" id="brief">Make My Brief</button></p></section>'+
+  '<dt>Evidence</dt><dd><ul>'+r.evidence.map(e=>'<li><a href="'+B+'country/'+e.code.toLowerCase()+'/">'+esc(e.name)+'</a>: '+esc(e.note)+' '+badge(e)+'</li>').join("")+'</ul></dd>'+(r.timeline?'<dt>Timeline</dt><dd>'+esc(D[r.model].name)+': '+esc(r.timeline)+'.</dd>':'')+'</dl></div></details>';
+ const body='<section class="wrap chead"><p class="crumb"><a href="'+B+'">Index</a> / '+esc(D[c].region)+'</p><h1>'+nm+'</h1><div class="scores"><div><span class="num">'+(a.score.score??"–")+'</span><span class="lab">Survey-Weighted Score</span></div>'+OBJ.map(o=>'<div><span class="num">'+(a.goalScores[o].score??"–")+'</span><span class="lab">'+M.objectives[o].short+'</span></div>').join("")+'<div><span class="num">'+a.score.coverage+'%</span><span class="lab">Sourced</span></div></div><p class="surveyline"><a href="#how">Ranked by What 4,000+ Nomads Say Matters Most</a></p><p class="howto"><a href="#how">How This Works ↓</a></p></section>'+
+ glance(c)+
+ (()=>{const G=[["Cost of Living",["cost"],28],["Internet",["internet"],28],["Safety",["safety","healthcare"],15],["Nature, Outdoors and Climate",["air"],11],["Nomad-Friendly Visa",["nomad_visa","long_stay"],9],["Policy Lever: Tax",["tax_clarity","double_tax_treaties"],6],["Policy Lever: Business and Banking",["startup_visa","bank_account","business_registration","startup_eco","foreign_ownership"],6]];
+ const rows=G.map(([n,ks,w])=>{const have=ks.filter(k=>F.some(f=>f.key===k));const vals=have.map(k=>V[c][k]).filter(x=>x.norm!=null);const avg=vals.length?vals.reduce((q,x)=>q+x.norm,0)/vals.length:null;return {n,w,avg,pts:avg==null?0:Math.round(w*avg*10)/10,raw:vals.map((x,ix)=>{const k=have[ix];const f=F.find(f=>f.key===k);return (f&&f.type!=='numeric'&&[0,0.5,1].includes(Number(x.raw)))?['Restricted','Partial','Open'][Number(x.raw)*2]:String(x.raw)}).join(" · ")||"Not yet sourced"}});
+ const mx=Math.max(...rows.map(r=>r.pts),1);
+ return '<section class="wrap punch"><h2>What Makes '+nm+' Attractive to Nomads</h2><div class="tbars">'+rows.map(r=>'<div class="tbar abar"><span class="tn">'+esc(r.n)+'<small class="gw">Weight '+r.w+'</small></span><span class="ttrack"><span class="tfill" style="width:'+Math.round(100*r.pts/mx)+'%"></span></span><span class="tp">'+r.pts+'</span><span class="traw">'+esc(r.raw)+'</span></div>').join("")+'<div class="tbar abar"><span class="tn">Café and Coworking Culture<small class="gw">Weight 3</small></span><span class="ttrack"></span><span class="tp">–</span><span class="traw">Not yet scored</span></div></div><p class="small">Points = survey weight × '+nm+"'s score on that factor.</p></section>"})()+
+'<section class="wrap punch"><h2>Top Changes, Ranked</h2><div class="tbars">'+t.ranked.map((r,i)=>'<a class="tbar" href="#plans"><span class="rk">'+(i+1)+'</span><span class="tn">'+esc(r.name)+'</span><span class="ttrack"><span class="tfill" style="width:'+Math.round(100*r.priority/Math.max(...t.ranked.map(x=>x.priority)))+'%"></span></span><span class="tp">'+r.priority+'</span></a>').join("")+'</div></section>'+
+ '<section class="wrap" id="plans"><h2>Action Plans</h2><div class="plans">'+t.ranked.map(plan).join("")+'</div>'+'<p><button class="btn" id="brief">Make My Brief</button></p></section>'+
  '<section class="wrap two"><div><h2>Where '+nm+' Is Strong</h2><ul class="facts">'+strong.map(li).join("")+'</ul></div><div><h2>Where It Is Behind</h2><ul class="facts">'+weak.map(li).join("")+'</ul></div></section>'+
  '<section class="wrap"><h2>What '+nm+' Can\'t Change Quickly</h2><p class="muted">Some countries start ahead and need to do less. Others start behind and must work harder on what they control.</p><ul class="facts">'+fl.filter(x=>x.type==="fixed").map(li).join("")+ctxOnly(c).map(li).join("")+'</ul></section>'+
  '<section class="wrap"><h2>What '+nm+' Can Change</h2><ul class="facts">'+fl.filter(x=>x.type==="changeable").map(x=>'<li><strong>'+esc(x.name)+': '+esc(x.raw)+'.</strong> '+esc(x.note)+' '+badge(x)+(M.levers[x.key]&&x.norm!==1?'<br><span class="small">Options: '+M.levers[x.key].options.map(esc).join("; ")+'.</span>':'')+'</li>').join("")+'</ul><p class="small">Machine-readable: <a href="'+B+'api/countries/'+c+'.json">api/countries/'+c+'.json</a></p></section>'+
- '<section class="wrap explain" id="how"><h2>How This Works</h2><p class="line">'+LINE+'</p><p class="muted">Ranked by the data: how far '+nm+' is behind the best peer, times the factor\'s weight, times how many peers already do better.</p></section>'+
+ '<section class="wrap explain" id="how"><h2>How This Works</h2><p class="line">'+LINE+'</p><p class="muted">Ranked by the data: how far '+nm+' is behind the best peer, times the factor\'s weight, times how many peers already do better. '+(t.ranked[0]?'#1 priority is <strong>'+esc(t.ranked[0].name)+'</strong>'+(t.ranked[1]?'; if you can\'t do this, #2 is <strong>'+esc(t.ranked[1].name)+'</strong>.':'.'):'')+'</p><p class="small">Priority = gap to best peer × weight × peers ahead.</p>'+(t.needsSourcing.length?'<p class="small">Not yet ranked, needs sourcing: '+t.needsSourcing.map(esc).join(", ")+'.</p>':'')+'<p id="grider">Weights follow the Global Digital Nomad Study by Carlos Grider (<a href="https://abrotherabroad.com/digital-nomad-statistics/">ABrotherAbroad.com</a>, 4,000+ nomads, 2021): cost of living and internet 56%, safety 15%, nature 11%, visa 9%, café and coworking 3%. Policy levers Tax and Business and Banking are set at 6 each. A group\'s weight is split across its factors.</p></section>'+
  '<section id="briefout" class="brief" hidden></section><script>window.BRIEF='+JSON.stringify({country:D[c].name,disc,line:LINE})+'<\/script><script src="'+B+'brief.js"><\/script>';
  w("country/"+c.toLowerCase()+"/index.html",page(D[c].name+" · Nomad Countries Index","",body,"Top policy changes for "+D[c].name+", ranked by sourced data."));}
 // Levers

@@ -11,7 +11,7 @@
     "tourism": 3,
     "startups": 1
    },
-   "defaultWeight": 7
+   "defaultWeight": 4.5
   },
   {
    "key": "long_stay",
@@ -24,7 +24,7 @@
     "tourism": 3,
     "startups": 2
    },
-   "defaultWeight": 7
+   "defaultWeight": 4.5
   },
   {
    "key": "startup_visa",
@@ -37,7 +37,7 @@
     "tourism": 0,
     "startups": 3
    },
-   "defaultWeight": 4
+   "defaultWeight": 1.2
   },
   {
    "key": "bank_account",
@@ -50,7 +50,7 @@
     "tourism": 1,
     "startups": 2
    },
-   "defaultWeight": 5
+   "defaultWeight": 1.2
   },
   {
    "key": "business_registration",
@@ -63,7 +63,7 @@
     "tourism": 0,
     "startups": 3
    },
-   "defaultWeight": 4
+   "defaultWeight": 1.2
   },
   {
    "key": "tax_clarity",
@@ -76,7 +76,7 @@
     "tourism": 1,
     "startups": 2
    },
-   "defaultWeight": 6
+   "defaultWeight": 3
   },
   {
    "key": "nomad_event",
@@ -89,7 +89,7 @@
     "tourism": 3,
     "startups": 1
    },
-   "defaultWeight": 4
+   "defaultWeight": 0
   },
   {
    "key": "community",
@@ -102,7 +102,7 @@
     "tourism": 2,
     "startups": 2
    },
-   "defaultWeight": 5
+   "defaultWeight": 0
   },
   {
    "key": "internet",
@@ -115,7 +115,7 @@
     "tourism": 1,
     "startups": 2
    },
-   "defaultWeight": 4
+   "defaultWeight": 28
   },
   {
    "key": "safety",
@@ -128,7 +128,7 @@
     "tourism": 2,
     "startups": 1
    },
-   "defaultWeight": 4
+   "defaultWeight": 7.5
   },
   {
    "key": "healthcare",
@@ -141,7 +141,7 @@
     "tourism": 1,
     "startups": 1
    },
-   "defaultWeight": 3
+   "defaultWeight": 7.5
   },
   {
    "key": "air",
@@ -154,7 +154,7 @@
     "tourism": 1,
     "startups": 0
    },
-   "defaultWeight": 1
+   "defaultWeight": 11
   },
   {
    "key": "english",
@@ -167,7 +167,7 @@
     "tourism": 1,
     "startups": 2
    },
-   "defaultWeight": 4
+   "defaultWeight": 0
   },
   {
    "key": "cost",
@@ -180,7 +180,7 @@
     "tourism": 2,
     "startups": 1
    },
-   "defaultWeight": 3
+   "defaultWeight": 28
   },
   {
    "key": "tourism",
@@ -193,7 +193,7 @@
     "tourism": 3,
     "startups": 0
    },
-   "defaultWeight": 3
+   "defaultWeight": 0
   },
   {
    "key": "startup_eco",
@@ -206,7 +206,7 @@
     "tourism": 0,
     "startups": 3
    },
-   "defaultWeight": 4
+   "defaultWeight": 1.2
   },
   {
    "key": "lgbtq",
@@ -219,7 +219,7 @@
     "tourism": 1,
     "startups": 1
    },
-   "defaultWeight": 2
+   "defaultWeight": 0
   },
   {
    "key": "double_tax_treaties",
@@ -232,7 +232,7 @@
     "tourism": 0,
     "startups": 1
    },
-   "defaultWeight": 4
+   "defaultWeight": 3
   },
   {
    "key": "foreign_ownership",
@@ -245,7 +245,7 @@
     "tourism": 0,
     "startups": 3
    },
-   "defaultWeight": 4
+   "defaultWeight": 1.2
   },
   {
    "key": "nonstop_destinations",
@@ -258,7 +258,7 @@
     "tourism": 2,
     "startups": 1
    },
-   "defaultWeight": 3
+   "defaultWeight": 0
   }
  ],
  "scoring": "score = sum(weight x normalised value) / sum(weight of sourced factors) x 100; unsourced values are missing, not zero; numeric factors are min-max normalised across the countries; Provisional when sourced weight < 75% of the view's weight",

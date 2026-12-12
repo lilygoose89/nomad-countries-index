@@ -4,8 +4,8 @@
  "name": "Philippines",
  "region": "Southeast Asia",
  "score": {
-  "score": 46,
-  "coverage": 72
+  "score": 57,
+  "coverage": 92
  },
  "goalScores": {
   "tax": {
@@ -288,9 +288,9 @@
    {
     "factor": "nomad_visa",
     "name": "Remote Work Visa",
-    "priority": 28,
+    "priority": 18,
     "gap": 0.5,
-    "weight": 7,
+    "weight": 4.5,
     "peersAhead": 8,
     "current": {
      "norm": 0.5,
@@ -384,91 +384,11 @@
     ]
    },
    {
-    "factor": "foreign_ownership",
-    "name": "100% Foreign Ownership Generally Allowed",
-    "priority": 24,
-    "gap": 1,
-    "weight": 4,
-    "peersAhead": 6,
-    "current": {
-     "norm": 0,
-     "raw": "0.5",
-     "note": "Partial. Coded from source text: The Philippines' Foreign Investment Negative List (FINL) outlines sectors in which foreign investment is restricted.",
-     "src": "https://www.state.gov/reports/2025-investment-climate-statements/philippines",
-     "ver": "Checked"
-    },
-    "model": "ID",
-    "modelFact": {
-     "norm": 1,
-     "raw": "1",
-     "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
-     "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "ID",
-      "name": "Indonesia",
-      "norm": 1,
-      "raw": "1",
-      "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
-      "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
-      "ver": "Checked"
-     },
-     {
-      "code": "PT",
-      "name": "Portugal",
-      "norm": 1,
-      "raw": "1",
-      "note": "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
-      "src": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
-      "ver": "Checked"
-     },
-     {
-      "code": "ES",
-      "name": "Spain",
-      "norm": 1,
-      "raw": "1",
-      "note": "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting ",
-      "src": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
-      "ver": "Checked"
-     },
-     {
-      "code": "EE",
-      "name": "Estonia",
-      "norm": 1,
-      "raw": "1",
-      "note": "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
-      "src": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
-      "ver": "Checked"
-     },
-     {
-      "code": "GE",
-      "name": "Georgia",
-      "norm": 1,
-      "raw": "1",
-      "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
-      "src": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
-      "ver": "Checked"
-     },
-     {
-      "code": "CO",
-      "name": "Colombia",
-      "norm": 1,
-      "raw": "1",
-      "note": "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restric",
-      "src": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
-      "ver": "Checked"
-     }
-    ]
-   },
-   {
     "factor": "double_tax_treaties",
     "name": "Double Taxation Agreements in Force",
-    "priority": 22,
+    "priority": 16.5,
     "gap": 0.61,
-    "weight": 4,
+    "weight": 3,
     "peersAhead": 9,
     "current": {
      "norm": 0.38823529411764707,
@@ -571,11 +491,91 @@
     ]
    },
    {
+    "factor": "foreign_ownership",
+    "name": "100% Foreign Ownership Generally Allowed",
+    "priority": 7.2,
+    "gap": 1,
+    "weight": 1.2,
+    "peersAhead": 6,
+    "current": {
+     "norm": 0,
+     "raw": "0.5",
+     "note": "Partial. Coded from source text: The Philippines' Foreign Investment Negative List (FINL) outlines sectors in which foreign investment is restricted.",
+     "src": "https://www.state.gov/reports/2025-investment-climate-statements/philippines",
+     "ver": "Checked"
+    },
+    "model": "ID",
+    "modelFact": {
+     "norm": 1,
+     "raw": "1",
+     "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
+     "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "ID",
+      "name": "Indonesia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting ",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
+      "ver": "Checked"
+     },
+     {
+      "code": "GE",
+      "name": "Georgia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
+      "ver": "Checked"
+     },
+     {
+      "code": "CO",
+      "name": "Colombia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restric",
+      "src": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
+      "ver": "Checked"
+     }
+    ]
+   },
+   {
     "factor": "startup_visa",
     "name": "Startup or Founder Visa",
-    "priority": 10,
+    "priority": 3,
     "gap": 0.5,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 5,
     "current": {
      "norm": 0.5,
@@ -642,109 +642,11 @@
     ]
    },
    {
-    "factor": "lgbtq",
-    "name": "LGBTQ+ Legal Climate",
-    "priority": 8.8,
-    "gap": 0.55,
-    "weight": 2,
-    "peersAhead": 8,
-    "current": {
-     "norm": 0.45161290322580644,
-     "raw": "49",
-     "note": "Equaldex Legal Index 49 of 100 (Equality Index 54).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "model": "ES",
-    "modelFact": {
-     "norm": 1,
-     "raw": "100",
-     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "TH",
-      "name": "Thailand",
-      "norm": 0.6021505376344086,
-      "raw": "63",
-      "note": "Equaldex Legal Index 63 of 100 (Equality Index 66).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "VN",
-      "name": "Vietnam",
-      "norm": 0.4731182795698925,
-      "raw": "51",
-      "note": "Equaldex Legal Index 51 of 100 (Equality Index 52).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "PT",
-      "name": "Portugal",
-      "norm": 0.9354838709677419,
-      "raw": "94",
-      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "ES",
-      "name": "Spain",
-      "norm": 1,
-      "raw": "100",
-      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "EE",
-      "name": "Estonia",
-      "norm": 0.6989247311827957,
-      "raw": "72",
-      "note": "Equaldex Legal Index 72 of 100 (Equality Index 58).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "MX",
-      "name": "Mexico",
-      "norm": 0.8494623655913979,
-      "raw": "86",
-      "note": "Equaldex Legal Index 86 of 100 (Equality Index 70).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "CO",
-      "name": "Colombia",
-      "norm": 0.9139784946236559,
-      "raw": "92",
-      "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "CR",
-      "name": "Costa Rica",
-      "norm": 0.8387096774193549,
-      "raw": "85",
-      "note": "Equaldex Legal Index 85 of 100 (Equality Index 69).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     }
-    ]
-   },
-   {
     "factor": "business_registration",
     "name": "Business Registration",
-    "priority": 2,
+    "priority": 0.6,
     "gap": 0.5,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 1,
     "current": {
      "norm": 0.5,

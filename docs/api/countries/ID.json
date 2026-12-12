@@ -4,8 +4,8 @@
  "name": "Indonesia",
  "region": "Southeast Asia",
  "score": {
-  "score": 53,
-  "coverage": 81
+  "score": 50,
+  "coverage": 94
  },
  "goalScores": {
   "tax": {
@@ -286,171 +286,11 @@
  "topChanges": {
   "ranked": [
    {
-    "factor": "lgbtq",
-    "name": "LGBTQ+ Legal Climate",
-    "priority": 18.1,
-    "gap": 0.9,
-    "weight": 2,
-    "peersAhead": 10,
-    "current": {
-     "norm": 0.0967741935483871,
-     "raw": "16",
-     "note": "Equaldex Legal Index 16 of 100 (Equality Index 14).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "model": "ES",
-    "modelFact": {
-     "norm": 1,
-     "raw": "100",
-     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "TH",
-      "name": "Thailand",
-      "norm": 0.6021505376344086,
-      "raw": "63",
-      "note": "Equaldex Legal Index 63 of 100 (Equality Index 66).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "VN",
-      "name": "Vietnam",
-      "norm": 0.4731182795698925,
-      "raw": "51",
-      "note": "Equaldex Legal Index 51 of 100 (Equality Index 52).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "PH",
-      "name": "Philippines",
-      "norm": 0.45161290322580644,
-      "raw": "49",
-      "note": "Equaldex Legal Index 49 of 100 (Equality Index 54).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "PT",
-      "name": "Portugal",
-      "norm": 0.9354838709677419,
-      "raw": "94",
-      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "ES",
-      "name": "Spain",
-      "norm": 1,
-      "raw": "100",
-      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "EE",
-      "name": "Estonia",
-      "norm": 0.6989247311827957,
-      "raw": "72",
-      "note": "Equaldex Legal Index 72 of 100 (Equality Index 58).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "GE",
-      "name": "Georgia",
-      "norm": 0.41935483870967744,
-      "raw": "46",
-      "note": "Equaldex Legal Index 46 of 100 (Equality Index 30).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "MX",
-      "name": "Mexico",
-      "norm": 0.8494623655913979,
-      "raw": "86",
-      "note": "Equaldex Legal Index 86 of 100 (Equality Index 70).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "CO",
-      "name": "Colombia",
-      "norm": 0.9139784946236559,
-      "raw": "92",
-      "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "CR",
-      "name": "Costa Rica",
-      "norm": 0.8387096774193549,
-      "raw": "85",
-      "note": "Equaldex Legal Index 85 of 100 (Equality Index 69).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     }
-    ]
-   },
-   {
-    "factor": "community",
-    "name": "Nomad Community",
-    "priority": 5,
-    "gap": 0.5,
-    "weight": 5,
-    "peersAhead": 2,
-    "current": {
-     "norm": 0.5,
-     "raw": "Partial",
-     "note": "Coworking Indonesia, an association of coworking spaces.",
-     "src": "https://coworking.id/",
-     "ver": "Checked"
-    },
-    "model": "TH",
-    "modelFact": {
-     "norm": 1,
-     "raw": "Strong",
-     "note": "Bangkok Digital Nomads runs weekly meetups for nomads and locals; its next meetup is listed for 13 Dec.",
-     "src": "https://bangkokdigitalnomads.org/",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "TH",
-      "name": "Thailand",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "Bangkok Digital Nomads runs weekly meetups for nomads and locals; its next meetup is listed for 13 Dec.",
-      "src": "https://bangkokdigitalnomads.org/",
-      "ver": "Checked"
-     },
-     {
-      "code": "PT",
-      "name": "Portugal",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "Digital Nomads Association Portugal.",
-      "src": "https://dnaportugal.pt/en/",
-      "ver": "Checked"
-     }
-    ]
-   },
-   {
     "factor": "double_tax_treaties",
     "name": "Double Taxation Agreements in Force",
-    "priority": 4.5,
+    "priority": 3.4,
     "gap": 0.28,
-    "weight": 4,
+    "weight": 3,
     "peersAhead": 4,
     "current": {
      "norm": 0.7176470588235294,
@@ -510,9 +350,9 @@
    {
     "factor": "business_registration",
     "name": "Business Registration",
-    "priority": 2,
+    "priority": 0.6,
     "gap": 0.5,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 1,
     "current": {
      "norm": 0.5,

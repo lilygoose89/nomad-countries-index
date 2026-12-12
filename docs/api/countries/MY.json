@@ -4,8 +4,8 @@
  "name": "Malaysia",
  "region": "Southeast Asia",
  "score": {
-  "score": 66,
-  "coverage": 88
+  "score": 70,
+  "coverage": 99
  },
  "goalScores": {
   "tax": {
@@ -288,9 +288,9 @@
    {
     "factor": "foreign_ownership",
     "name": "100% Foreign Ownership Generally Allowed",
-    "priority": 24,
+    "priority": 7.2,
     "gap": 1,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 6,
     "current": {
      "norm": 0,
@@ -366,225 +366,11 @@
     ]
    },
    {
-    "factor": "lgbtq",
-    "name": "LGBTQ+ Legal Climate",
-    "priority": 22,
-    "gap": 1,
-    "weight": 2,
-    "peersAhead": 11,
-    "current": {
-     "norm": 0,
-     "raw": "7",
-     "note": "Equaldex Legal Index 7 of 100 (Equality Index 17).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "model": "ES",
-    "modelFact": {
-     "norm": 1,
-     "raw": "100",
-     "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-     "src": "https://www.equaldex.com/equality-index",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "TH",
-      "name": "Thailand",
-      "norm": 0.6021505376344086,
-      "raw": "63",
-      "note": "Equaldex Legal Index 63 of 100 (Equality Index 66).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "VN",
-      "name": "Vietnam",
-      "norm": 0.4731182795698925,
-      "raw": "51",
-      "note": "Equaldex Legal Index 51 of 100 (Equality Index 52).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "ID",
-      "name": "Indonesia",
-      "norm": 0.0967741935483871,
-      "raw": "16",
-      "note": "Equaldex Legal Index 16 of 100 (Equality Index 14).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "PH",
-      "name": "Philippines",
-      "norm": 0.45161290322580644,
-      "raw": "49",
-      "note": "Equaldex Legal Index 49 of 100 (Equality Index 54).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "PT",
-      "name": "Portugal",
-      "norm": 0.9354838709677419,
-      "raw": "94",
-      "note": "Equaldex Legal Index 94 of 100 (Equality Index 77).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "ES",
-      "name": "Spain",
-      "norm": 1,
-      "raw": "100",
-      "note": "Equaldex Legal Index 100 of 100 (Equality Index 83).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "EE",
-      "name": "Estonia",
-      "norm": 0.6989247311827957,
-      "raw": "72",
-      "note": "Equaldex Legal Index 72 of 100 (Equality Index 58).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "GE",
-      "name": "Georgia",
-      "norm": 0.41935483870967744,
-      "raw": "46",
-      "note": "Equaldex Legal Index 46 of 100 (Equality Index 30).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "MX",
-      "name": "Mexico",
-      "norm": 0.8494623655913979,
-      "raw": "86",
-      "note": "Equaldex Legal Index 86 of 100 (Equality Index 70).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "CO",
-      "name": "Colombia",
-      "norm": 0.9139784946236559,
-      "raw": "92",
-      "note": "Equaldex Legal Index 92 of 100 (Equality Index 70).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     },
-     {
-      "code": "CR",
-      "name": "Costa Rica",
-      "norm": 0.8387096774193549,
-      "raw": "85",
-      "note": "Equaldex Legal Index 85 of 100 (Equality Index 69).",
-      "src": "https://www.equaldex.com/equality-index",
-      "ver": "Checked"
-     }
-    ]
-   },
-   {
-    "factor": "nomad_event",
-    "name": "Annual Nomad Event",
-    "priority": 14,
-    "gap": 0.5,
-    "weight": 4,
-    "peersAhead": 7,
-    "current": {
-     "norm": 0.5,
-     "raw": "Partial",
-     "note": "Work Anywhere Fest Malaysia lists 29 Aug–9 Sep 2025 (TBC) in Kuala Lumpur. No later edition found.",
-     "src": "https://fest.workanywhere.my/",
-     "ver": "Checked"
-    },
-    "model": "TH",
-    "modelFact": {
-     "norm": 1,
-     "raw": "Strong",
-     "note": "Nomad Summit, an annual gathering: the Chiang Mai 2027 edition is listed for 15–24 Jan 2027. The organiser reports 10+ editions since 2015.",
-     "src": "https://www.nomadsummit.com/",
-     "ver": "Checked"
-    },
-    "timeline": null,
-    "evidence": [
-     {
-      "code": "TH",
-      "name": "Thailand",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "Nomad Summit, an annual gathering: the Chiang Mai 2027 edition is listed for 15–24 Jan 2027. The organiser reports 10+ editions since 2015.",
-      "src": "https://www.nomadsummit.com/",
-      "ver": "Checked"
-     },
-     {
-      "code": "VN",
-      "name": "Vietnam",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "Da Nang Nomad Fest, listed for 19–28 March 2027.",
-      "src": "https://www.danangnomadfest.com/",
-      "ver": "Checked"
-     },
-     {
-      "code": "PH",
-      "name": "Philippines",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "Nomads in Paradise festival, El Nido, listed for 30 April–9 May 2027.",
-      "src": "https://nomads-in-paradise.com/",
-      "ver": "Checked"
-     },
-     {
-      "code": "PT",
-      "name": "Portugal",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "The Nomad World, Porto.",
-      "src": "https://www.thenomadworld.org/",
-      "ver": "Checked"
-     },
-     {
-      "code": "ES",
-      "name": "Spain",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "Alicante Nomad Summit.",
-      "src": "https://alicantenomadsummit.com/editions/2026/",
-      "ver": "Checked"
-     },
-     {
-      "code": "EE",
-      "name": "Estonia",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "Nomad Summit Remote Work Edition, Tallinn, 3–5 Jul 2026, on the official e-Residency events calendar.",
-      "src": "https://www.e-resident.gov.ee/events-calendar/nomad-summit-remote-work-edition/",
-      "ver": "Checked"
-     },
-     {
-      "code": "CO",
-      "name": "Colombia",
-      "norm": 1,
-      "raw": "Strong",
-      "note": "Nomada Festival, Santa Marta, listed for 4–8 September 2027.",
-      "src": "https://nomadafestival.com/colombia/",
-      "ver": "Checked"
-     }
-    ]
-   },
-   {
     "factor": "double_tax_treaties",
     "name": "Double Taxation Agreements in Force",
-    "priority": 2.7,
+    "priority": 2,
     "gap": 0.22,
-    "weight": 4,
+    "weight": 3,
     "peersAhead": 3,
     "current": {
      "norm": 0.7764705882352941,
@@ -635,9 +421,9 @@
    {
     "factor": "business_registration",
     "name": "Business Registration",
-    "priority": 2,
+    "priority": 0.6,
     "gap": 0.5,
-    "weight": 4,
+    "weight": 1.2,
     "peersAhead": 1,
     "current": {
      "norm": 0.5,
