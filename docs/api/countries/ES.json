@@ -4,21 +4,21 @@
  "name": "Spain",
  "region": "Europe",
  "score": {
-  "score": 82,
-  "coverage": 93
+  "score": 84,
+  "coverage": 94
  },
  "goalScores": {
   "tax": {
-   "score": 82,
+   "score": 83,
    "coverage": 95
   },
   "tourism": {
-   "score": 85,
-   "coverage": 92
+   "score": 86,
+   "coverage": 93
   },
   "startups": {
-   "score": 80,
-   "coverage": 93
+   "score": 83,
+   "coverage": 94
   }
  },
  "factors": [
@@ -235,6 +235,30 @@
    "normalised": 1,
    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
    "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "foreign_ownership",
+   "name": "100% Foreign Ownership Generally Allowed",
+   "type": "changeable",
+   "category": "business",
+   "raw": "1",
+   "normalised": 1,
+   "note": "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting ",
+   "source": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "nonstop_destinations",
+   "name": "Nonstop Destinations from Main Airport",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "259",
+   "normalised": 1,
+   "note": "MAD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+   "source": "https://en.wikipedia.org/wiki/Adolfo_Su%C3%A1rez_Madrid%E2%80%93Barajas_Airport",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   }

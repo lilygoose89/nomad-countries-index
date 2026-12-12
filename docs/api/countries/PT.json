@@ -9,15 +9,15 @@
  },
  "goalScores": {
   "tax": {
-   "score": 83,
+   "score": 84,
    "coverage": 100
   },
   "tourism": {
-   "score": 80,
+   "score": 78,
    "coverage": 100
   },
   "startups": {
-   "score": 85,
+   "score": 86,
    "coverage": 100
   }
  },
@@ -235,6 +235,30 @@
    "normalised": 0.8352941176470589,
    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
    "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "foreign_ownership",
+   "name": "100% Foreign Ownership Generally Allowed",
+   "type": "changeable",
+   "category": "business",
+   "raw": "1",
+   "normalised": 1,
+   "note": "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
+   "source": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "nonstop_destinations",
+   "name": "Nonstop Destinations from Main Airport",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "177",
+   "normalised": 0.5960591133004927,
+   "note": "LIS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Wikipedia marks the Lisbon destinations list as incomplete (May 2026). Counted as unique Wikipedia airport links, so two",
+   "source": "https://en.wikipedia.org/wiki/Lisbon_Airport",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   }

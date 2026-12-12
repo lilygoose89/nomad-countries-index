@@ -19,7 +19,9 @@
   "tourism": 3,
   "startup_eco": 4,
   "lgbtq": 2,
-  "double_tax_treaties": 4
+  "double_tax_treaties": 4,
+  "foreign_ownership": 4,
+  "nonstop_destinations": 3
  },
  "countries": [
   {
@@ -27,20 +29,20 @@
    "name": "Thailand",
    "region": "Southeast Asia",
    "score": {
-    "score": 66,
+    "score": 62,
     "coverage": 100
    },
    "goalScores": {
     "tax": {
-     "score": 66,
+     "score": 63,
      "coverage": 100
     },
     "tourism": {
-     "score": 68,
+     "score": 66,
      "coverage": 100
     },
     "startups": {
-     "score": 65,
+     "score": 58,
      "coverage": 100
     }
    },
@@ -51,21 +53,21 @@
    "name": "Vietnam",
    "region": "Southeast Asia",
    "score": {
-    "score": 60,
-    "coverage": 62
+    "score": 57,
+    "coverage": 65
    },
    "goalScores": {
     "tax": {
-     "score": 61,
-     "coverage": 57
+     "score": 60,
+     "coverage": 59
     },
     "tourism": {
-     "score": 59,
-     "coverage": 64
+     "score": 55,
+     "coverage": 67
     },
     "startups": {
-     "score": 60,
-     "coverage": 64
+     "score": 57,
+     "coverage": 69
     }
    },
    "url": "countries/VN.json"
@@ -75,21 +77,21 @@
    "name": "Indonesia",
    "region": "Southeast Asia",
    "score": {
-    "score": 51,
-    "coverage": 80
+    "score": 53,
+    "coverage": 81
    },
    "goalScores": {
     "tax": {
-     "score": 58,
+     "score": 60,
      "coverage": 86
     },
     "tourism": {
-     "score": 50,
-     "coverage": 76
+     "score": 47,
+     "coverage": 78
     },
     "startups": {
-     "score": 48,
-     "coverage": 79
+     "score": 53,
+     "coverage": 81
     }
    },
    "url": "countries/ID.json"
@@ -99,21 +101,21 @@
    "name": "Malaysia",
    "region": "Southeast Asia",
    "score": {
-    "score": 71,
-    "coverage": 86
+    "score": 69,
+    "coverage": 88
    },
    "goalScores": {
     "tax": {
-     "score": 78,
+     "score": 76,
      "coverage": 86
     },
     "tourism": {
-     "score": 67,
-     "coverage": 88
+     "score": 65,
+     "coverage": 89
     },
     "startups": {
-     "score": 70,
-     "coverage": 86
+     "score": 67,
+     "coverage": 88
     }
    },
    "url": "countries/MY.json"
@@ -123,21 +125,21 @@
    "name": "Philippines",
    "region": "Southeast Asia",
    "score": {
-    "score": 52,
-    "coverage": 69
+    "score": 50,
+    "coverage": 72
    },
    "goalScores": {
     "tax": {
      "score": 47,
-     "coverage": 62
+     "coverage": 64
     },
     "tourism": {
-     "score": 55,
-     "coverage": 72
+     "score": 52,
+     "coverage": 74
     },
     "startups": {
-     "score": 51,
-     "coverage": 71
+     "score": 50,
+     "coverage": 75
     }
    },
    "url": "countries/PH.json"
@@ -152,15 +154,15 @@
    },
    "goalScores": {
     "tax": {
-     "score": 83,
+     "score": 84,
      "coverage": 100
     },
     "tourism": {
-     "score": 80,
+     "score": 78,
      "coverage": 100
     },
     "startups": {
-     "score": 85,
+     "score": 86,
      "coverage": 100
     }
    },
@@ -171,21 +173,21 @@
    "name": "Spain",
    "region": "Europe",
    "score": {
-    "score": 82,
-    "coverage": 93
+    "score": 84,
+    "coverage": 94
    },
    "goalScores": {
     "tax": {
-     "score": 82,
+     "score": 83,
      "coverage": 95
     },
     "tourism": {
-     "score": 85,
-     "coverage": 92
+     "score": 86,
+     "coverage": 93
     },
     "startups": {
-     "score": 80,
-     "coverage": 93
+     "score": 83,
+     "coverage": 94
     }
    },
    "url": "countries/ES.json"
@@ -195,21 +197,21 @@
    "name": "Estonia",
    "region": "Europe",
    "score": {
-    "score": 71,
-    "coverage": 80
+    "score": 70,
+    "coverage": 81
    },
    "goalScores": {
     "tax": {
-     "score": 71,
+     "score": 72,
      "coverage": 86
     },
     "tourism": {
-     "score": 73,
-     "coverage": 68
+     "score": 66,
+     "coverage": 70
     },
     "startups": {
-     "score": 70,
-     "coverage": 86
+     "score": 71,
+     "coverage": 88
     }
    },
    "url": "countries/EE.json"
@@ -219,21 +221,21 @@
    "name": "Georgia",
    "region": "Caucasus",
    "score": {
-    "score": 40,
-    "coverage": 68
+    "score": 43,
+    "coverage": 70
    },
    "goalScores": {
     "tax": {
-     "score": 43,
-     "coverage": 62
+     "score": 47,
+     "coverage": 64
     },
     "tourism": {
-     "score": 38,
-     "coverage": 60
+     "score": 34,
+     "coverage": 63
     },
     "startups": {
-     "score": 41,
-     "coverage": 79
+     "score": 46,
+     "coverage": 81
     }
    },
    "url": "countries/GE.json"
@@ -243,21 +245,21 @@
    "name": "Mexico",
    "region": "Latin America",
    "score": {
-    "score": 47,
-    "coverage": 72
+    "score": 50,
+    "coverage": 74
    },
    "goalScores": {
     "tax": {
-     "score": 50,
-     "coverage": 67
+     "score": 53,
+     "coverage": 68
     },
     "tourism": {
-     "score": 45,
-     "coverage": 72
+     "score": 44,
+     "coverage": 74
     },
     "startups": {
-     "score": 47,
-     "coverage": 75
+     "score": 52,
+     "coverage": 78
     }
    },
    "url": "countries/MX.json"
@@ -267,21 +269,21 @@
    "name": "Colombia",
    "region": "Latin America",
    "score": {
-    "score": 56,
-    "coverage": 84
+    "score": 57,
+    "coverage": 85
    },
    "goalScores": {
     "tax": {
-     "score": 51,
+     "score": 54,
      "coverage": 86
     },
     "tourism": {
-     "score": 60,
-     "coverage": 80
+     "score": 57,
+     "coverage": 81
     },
     "startups": {
-     "score": 57,
-     "coverage": 86
+     "score": 60,
+     "coverage": 88
     }
    },
    "url": "countries/CO.json"
@@ -291,21 +293,21 @@
    "name": "Costa Rica",
    "region": "Latin America",
    "score": {
-    "score": 46,
-    "coverage": 73
+    "score": 48,
+    "coverage": 75
    },
    "goalScores": {
     "tax": {
-     "score": 47,
-     "coverage": 81
+     "score": 50,
+     "coverage": 82
     },
     "tourism": {
-     "score": 51,
-     "coverage": 68
+     "score": 45,
+     "coverage": 70
     },
     "startups": {
-     "score": 42,
-     "coverage": 71
+     "score": 47,
+     "coverage": 75
     }
    },
    "url": "countries/CR.json"

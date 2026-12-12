@@ -4,21 +4,21 @@
  "name": "Mexico",
  "region": "Latin America",
  "score": {
-  "score": 47,
-  "coverage": 72
+  "score": 50,
+  "coverage": 74
  },
  "goalScores": {
   "tax": {
-   "score": 50,
-   "coverage": 67
+   "score": 53,
+   "coverage": 68
   },
   "tourism": {
-   "score": 45,
-   "coverage": 72
+   "score": 44,
+   "coverage": 74
   },
   "startups": {
-   "score": 47,
-   "coverage": 75
+   "score": 52,
+   "coverage": 78
   }
  },
  "factors": [
@@ -235,6 +235,30 @@
    "normalised": 0.7058823529411765,
    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
    "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "foreign_ownership",
+   "name": "100% Foreign Ownership Generally Allowed",
+   "type": "changeable",
+   "category": "business",
+   "raw": "1",
+   "normalised": 1,
+   "note": "Yes. Coded from source text: Certain professional and technical services, development banks, and the land transportation of passengers, tourists, and cargo (not including courier and parcel services) are reserved entirely for Mexican nationals. Reserved sector",
+   "source": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "nonstop_destinations",
+   "name": "Nonstop Destinations from Main Airport",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "120",
+   "normalised": 0.31527093596059114,
+   "note": "MEX: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+   "source": "https://en.wikipedia.org/wiki/Mexico_City_International_Airport",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   }

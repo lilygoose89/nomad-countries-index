@@ -4,21 +4,21 @@
  "name": "Malaysia",
  "region": "Southeast Asia",
  "score": {
-  "score": 71,
-  "coverage": 86
+  "score": 69,
+  "coverage": 88
  },
  "goalScores": {
   "tax": {
-   "score": 78,
+   "score": 76,
    "coverage": 86
   },
   "tourism": {
-   "score": 67,
-   "coverage": 88
+   "score": 65,
+   "coverage": 89
   },
   "startups": {
-   "score": 70,
-   "coverage": 86
+   "score": 67,
+   "coverage": 88
   }
  },
  "factors": [
@@ -237,6 +237,30 @@
    "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "foreign_ownership",
+   "name": "100% Foreign Ownership Generally Allowed",
+   "type": "changeable",
+   "category": "business",
+   "raw": "0.5",
+   "normalised": 0.5,
+   "note": "Partial. Coded from source text: there continue to exist requirements for local equity participation within specific sectors... this limitation most commonly manifests as a 70-30 equity split between foreign investors (maximum 70 percent) and bumiputera entiti",
+   "source": "https://www.state.gov/reports/2025-investment-climate-statements/malaysia",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "nonstop_destinations",
+   "name": "Nonstop Destinations from Main Airport",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "152",
+   "normalised": 0.4729064039408867,
+   "note": "KUL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+   "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   }
  ],
  "context": [
@@ -383,6 +407,104 @@
       "note": "Equaldex Legal Index 85 of 100 (Equality Index 69).",
       "src": "https://www.equaldex.com/equality-index",
       "ver": "Checked"
+     }
+    ]
+   },
+   {
+    "factor": "foreign_ownership",
+    "name": "100% Foreign Ownership Generally Allowed",
+    "priority": 16,
+    "gap": 0.5,
+    "weight": 4,
+    "peersAhead": 8,
+    "current": {
+     "norm": 0.5,
+     "raw": "0.5",
+     "note": "Partial. Coded from source text: there continue to exist requirements for local equity participation within specific sectors... this limitation most commonly manifests as a 70-30 equity split between foreign investors (maximum 70 percent) and bumiputera entiti",
+     "src": "https://www.state.gov/reports/2025-investment-climate-statements/malaysia",
+     "ver": "Unverified"
+    },
+    "model": "ID",
+    "modelFact": {
+     "norm": 1,
+     "raw": "1",
+     "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
+     "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+     "ver": "Unverified"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "ID",
+      "name": "Indonesia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+      "ver": "Unverified"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting ",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
+      "ver": "Unverified"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
+      "ver": "Unverified"
+     },
+     {
+      "code": "GE",
+      "name": "Georgia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MX",
+      "name": "Mexico",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Certain professional and technical services, development banks, and the land transportation of passengers, tourists, and cargo (not including courier and parcel services) are reserved entirely for Mexican nationals. Reserved sector",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+      "ver": "Unverified"
+     },
+     {
+      "code": "CO",
+      "name": "Colombia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restric",
+      "src": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
+      "ver": "Unverified"
+     },
+     {
+      "code": "CR",
+      "name": "Costa Rica",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Costa Rica recognizes and encourages the right of foreign and domestic private entities to establish and own business enterprises and engage in most forms of remunerative activity. The exceptions are in sectors that are reserved fo",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/costa-rica",
+      "ver": "Unverified"
      }
     ]
    },

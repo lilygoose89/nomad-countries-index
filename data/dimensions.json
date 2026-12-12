@@ -426,73 +426,73 @@
   }
  },
  "bready_business_entry": {
-  "label": "B-READY Business Entry",
+  "label": "B-READY Business Entry Overall Score (0-100)",
   "direction": "higher_better",
   "type": "changeable",
-  "source_name": null,
-  "source_url": null,
-  "edition": null,
+  "source_name": "World Bank, Business Ready (B-READY), indicator IC.BRE.BE.OS via World Bank API (World Development Indicators)",
+  "source_url": "https://data.worldbank.org/indicator/IC.BRE.BE.OS",
+  "edition": "Data year 2025 in the World Bank API (latest available; the 2024 data year is empty for these economies)",
   "last_checked": "2026-12-12",
   "values": {
    "TH": {
     "value": null,
-    "url": null,
-    "note": "not found yet"
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "No B-READY Business Entry score returned by the World Bank API for this economy (not covered)."
    },
    "VN": {
     "value": null,
-    "url": null,
-    "note": "not found yet"
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "No B-READY Business Entry score returned by the World Bank API for this economy (not covered)."
    },
    "ID": {
     "value": null,
-    "url": null,
-    "note": "not found yet"
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "No B-READY Business Entry score returned by the World Bank API for this economy (not covered)."
    },
    "MY": {
     "value": null,
-    "url": null,
-    "note": "not found yet"
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "No B-READY Business Entry score returned by the World Bank API for this economy (not covered)."
    },
    "PH": {
     "value": null,
-    "url": null,
-    "note": "not found yet"
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "No B-READY Business Entry score returned by the World Bank API for this economy (not covered)."
    },
    "PT": {
     "value": null,
-    "url": null,
-    "note": "not found yet"
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "No B-READY Business Entry score returned by the World Bank API for this economy (not covered)."
    },
    "ES": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 76.79,
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "Business Entry overall score."
    },
    "EE": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 89.45,
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "Business Entry overall score."
    },
    "GE": {
     "value": null,
-    "url": null,
-    "note": "not found yet"
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "No B-READY Business Entry score returned by the World Bank API for this economy (not covered)."
    },
    "MX": {
     "value": null,
-    "url": null,
-    "note": "not found yet"
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "No B-READY Business Entry score returned by the World Bank API for this economy (not covered)."
    },
    "CO": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 85.41,
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "Business Entry overall score."
    },
    "CR": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 63.92,
+    "url": "https://api.worldbank.org/v2/country/THA;VNM;IDN;MYS;PHL;PRT;ESP;EST;GEO;MEX;COL;CRI/indicator/IC.BRE.BE.OS?format=json",
+    "note": "Business Entry overall score."
    }
   }
  },
@@ -500,141 +500,141 @@
   "label": "100% Foreign Ownership Generally Allowed",
   "direction": "higher_better",
   "type": "changeable",
-  "source_name": null,
-  "source_url": null,
-  "edition": null,
+  "source_name": "U.S. Department of State, 2025 Investment Climate Statements, section 'Limits on Foreign Control and Right to Private Ownership and Establishment'",
+  "source_url": "https://www.state.gov/reports/2025-investment-climate-statements",
+  "edition": "2025 Investment Climate Statements",
   "last_checked": "2026-12-12",
   "values": {
    "TH": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "no",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/thailand",
+    "note": "Coded from source text: Various Thai laws set forth foreign-ownership restrictions in certain sectors... The FBA details the types of business activities reserved for Thai nationals. Foreign investment in such businesses must comprise less than 50 percent of share capital, unless specially permitted or otherwise exempt."
    },
    "VN": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "partial",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/vietnam",
+    "note": "Coded from source text: Vietnam has some statutory restrictions on foreign investment, including FOLs or requirements for joint partnerships... Regulations introduced in March 2021 identified 25 business lines in which foreigners are prohibited to invest and 59 other business lines with restrictions in place."
    },
    "ID": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "yes",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+    "note": "Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now, in theory, 100 percent open to foreign investment, in practice, technical and sectoral regulations may stipulate different or conflicting requirements"
    },
    "MY": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "partial",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/malaysia",
+    "note": "Coded from source text: there continue to exist requirements for local equity participation within specific sectors... this limitation most commonly manifests as a 70-30 equity split between foreign investors (maximum 70 percent) and bumiputera entities (minimum 30 percent)."
    },
    "PH": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "partial",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/philippines",
+    "note": "Coded from source text: The Philippines' Foreign Investment Negative List (FINL) outlines sectors in which foreign investment is restricted."
    },
    "PT": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "yes",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
+    "note": "Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors."
    },
    "ES": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "yes",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
+    "note": "Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting national security."
    },
    "EE": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "yes",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
+    "note": "Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership."
    },
    "GE": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "yes",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
+    "note": "Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds."
    },
    "MX": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "yes",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+    "note": "Coded from source text: Certain professional and technical services, development banks, and the land transportation of passengers, tourists, and cargo (not including courier and parcel services) are reserved entirely for Mexican nationals. Reserved sectors are limited; coded yes = generally allowed outside reserved sectors (judgment call)."
    },
    "CO": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "yes",
+    "url": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
+    "note": "Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restricted in the amount of foreign capital')."
    },
    "CR": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": "yes",
+    "url": "https://www.state.gov/reports/2025-investment-climate-statements/costa-rica",
+    "note": "Coded from source text: Costa Rica recognizes and encourages the right of foreign and domestic private entities to establish and own business enterprises and engage in most forms of remunerative activity. The exceptions are in sectors that are reserved for the state ... or those that require participation of at least a certain percentage of Costa Rican citizens or residents"
    }
   }
  },
  "nonstop_destinations": {
-  "label": "Nonstop Destinations from Main Airport",
+  "label": "Nonstop Destinations from Main Airport (Passenger, Incl. Domestic and Seasonal)",
   "direction": "higher_better",
   "type": "changeable",
-  "source_name": null,
-  "source_url": null,
-  "edition": null,
+  "source_name": "Wikipedia airport articles, 'Airlines and destinations' passenger tables (counted by this job)",
+  "source_url": "https://en.wikipedia.org/",
+  "edition": "Wikipedia pages as of 2026-12-12",
   "last_checked": "2026-12-12",
   "values": {
    "TH": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 158,
+    "url": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+    "note": "BKK: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "VN": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 103,
+    "url": "https://en.wikipedia.org/wiki/Noi_Bai_International_Airport",
+    "note": "HAN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "ID": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 106,
+    "url": "https://en.wikipedia.org/wiki/Soekarno%E2%80%93Hatta_International_Airport",
+    "note": "CGK: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "MY": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 152,
+    "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
+    "note": "KUL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "PH": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 97,
+    "url": "https://en.wikipedia.org/wiki/Ninoy_Aquino_International_Airport",
+    "note": "MNL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "PT": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 177,
+    "url": "https://en.wikipedia.org/wiki/Lisbon_Airport",
+    "note": "LIS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Wikipedia marks the Lisbon destinations list as incomplete (May 2026). Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "ES": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 259,
+    "url": "https://en.wikipedia.org/wiki/Adolfo_Su%C3%A1rez_Madrid%E2%80%93Barajas_Airport",
+    "note": "MAD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "EE": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 58,
+    "url": "https://en.wikipedia.org/wiki/Tallinn_Airport",
+    "note": "TLL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "GE": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 63,
+    "url": "https://en.wikipedia.org/wiki/Tbilisi_International_Airport",
+    "note": "TBS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "MX": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 120,
+    "url": "https://en.wikipedia.org/wiki/Mexico_City_International_Airport",
+    "note": "MEX: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "CO": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 116,
+    "url": "https://en.wikipedia.org/wiki/El_Dorado_International_Airport",
+    "note": "BOG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    },
    "CR": {
-    "value": null,
-    "url": null,
-    "note": "not found yet"
+    "value": 56,
+    "url": "https://en.wikipedia.org/wiki/Juan_Santamar%C3%ADa_International_Airport",
+    "note": "SJO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
    }
   }
  },

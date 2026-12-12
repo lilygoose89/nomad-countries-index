@@ -16,7 +16,7 @@ const metrics={...X.metrics};
 const EXTRA={double_tax_treaties:{type:"changeable",cat:"tax",g:[3,0,1]},bready_business_entry:{type:"changeable",cat:"business",g:[1,0,3]},foreign_ownership:{type:"changeable",cat:"business",g:[1,0,3]},nonstop_destinations:{type:"fixed",cat:"lifestyle",g:[0,2,1]}};
 if(fs.existsSync(R+"/data/dimensions.json")){ const dd=J(R+"/data/dimensions.json"); for(const [k,e] of Object.entries(EXTRA)){ const d=dd[k]; if(!d||!d.values)continue;
   const dir=/low/i.test(String(d.direction))||d.direction===-1?-1:1; const values={};
-  for(const [c,v] of Object.entries(d.values)){ if(!D[c]||v==null||v.value==null||v.value===""||isNaN(Number(v.value)))continue; values[c]=[Number(v.value),String(v.note||d.label+": "+v.value).slice(0,260),v.url||d.source_url,false]; }
+  for(const [c,v0] of Object.entries(d.values)){ const YN={yes:1,partial:0.5,no:0}; const v=v0&&typeof v0.value==="string"&&(v0.value.toLowerCase() in YN)?{...v0,value:YN[v0.value.toLowerCase()],note:v0.value[0].toUpperCase()+v0.value.slice(1)+". "+(v0.note||"")}:v0; if(!D[c]||v==null||v.value==null||v.value===""||isNaN(Number(v.value)))continue; values[c]=[Number(v.value),String(v.note||d.label+": "+v.value).slice(0,260),v.url||d.source_url,false]; }
   if(Object.keys(values).length>=6){ metrics[k]={name:String(d.label).replace(/\s*\(.*?\)\s*/g," ").trim(),type:e.type,cat:e.cat,dir,values,extra:true}; MG[k]=e.g; } } }
 // Factor list
 const F=[]; for(const k of LEV){const f=M.factors[k]; F.push({key:k,name:f.name,type:"changeable",cat:LCAT[k],kind:"lever",g:OBJ.map(o=>f.w[o])});}
@@ -53,7 +53,7 @@ const page=(t,cur,body,desc)=>'<!doctype html><html lang="en"><head><meta charse
 const badge=v=>v.src?'<a class="src" href="'+esc(v.src)+'" rel="noopener">'+esc(host(v.src))+'</a> <span class="ver '+v.ver.toLowerCase()+'">'+v.ver+'</span>':'<span class="ver none">Not yet sourced</span>';
 const TYPE={changeable:"Changeable",fixed:"Fixed"};
 // Home
-const SRCN={internet:"Speedtest Global Index",safety:"Global Peace Index",healthcare:"Numbeo",air:"IQAir",english:"EF EPI",cost:"Numbeo",tourism:"UN Tourism and national statistics",startup_eco:"StartupBlink",lgbtq:"Equaldex",double_tax_treaties:"Nomadino"};
+const SRCN={internet:"Speedtest Global Index",safety:"Global Peace Index",healthcare:"Numbeo",air:"IQAir",english:"EF EPI",cost:"Numbeo",tourism:"UN Tourism and national statistics",startup_eco:"StartupBlink",lgbtq:"Equaldex",double_tax_treaties:"Nomadino",foreign_ownership:"US State Department Investment Climate Statements 2025",nonstop_destinations:"Wikipedia airport destination tables"};
 const STRIP='<section class="wrap strip"><h2 class="h3">What Goes Into the Score</h2><ul>'+F.map(f=>'<li><strong>'+esc(f.name)+'</strong> <span class="tag '+f.type+'">'+TYPE[f.type]+'</span> <span class="small">'+esc(f.kind==="lever"?"Official sources via Exa":SRCN[f.key]||"Public source")+'</span></li>').join('')+'</ul></section>';
 const VIEWS=[["all","All"],["visa","Visa"],["banking","Banking"],["business","Business"],["tax","Tax"],["lifestyle","Lifestyle and Context"],["changeable","Changeable Only"],["fixed","Fixed Only"]];
 const home='<section class="hero wrap"><h1>Know Which Levers Bring Remote Talent, and What They Bring Back</h1><p class="lede">Make the case for remote work policy with numbers anyone can check. Choose your view, set your priorities, and follow every score back to its source.</p><p class="line">'+LINE+'</p></section>'+

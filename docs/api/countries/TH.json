@@ -4,20 +4,20 @@
  "name": "Thailand",
  "region": "Southeast Asia",
  "score": {
-  "score": 66,
+  "score": 62,
   "coverage": 100
  },
  "goalScores": {
   "tax": {
-   "score": 66,
+   "score": 63,
    "coverage": 100
   },
   "tourism": {
-   "score": 68,
+   "score": 66,
    "coverage": 100
   },
   "startups": {
-   "score": 65,
+   "score": 58,
    "coverage": 100
   }
  },
@@ -237,6 +237,30 @@
    "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "foreign_ownership",
+   "name": "100% Foreign Ownership Generally Allowed",
+   "type": "changeable",
+   "category": "business",
+   "raw": "0",
+   "normalised": 0,
+   "note": "No. Coded from source text: Various Thai laws set forth foreign-ownership restrictions in certain sectors... The FBA details the types of business activities reserved for Thai nationals. Foreign investment in such businesses must comprise less than 50 percent ",
+   "source": "https://www.state.gov/reports/2025-investment-climate-statements/thailand",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "nonstop_destinations",
+   "name": "Nonstop Destinations from Main Airport",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "158",
+   "normalised": 0.5024630541871922,
+   "note": "BKK: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+   "source": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
   }
  ],
  "context": [
@@ -261,6 +285,131 @@
  ],
  "topChanges": {
   "ranked": [
+   {
+    "factor": "foreign_ownership",
+    "name": "100% Foreign Ownership Generally Allowed",
+    "priority": 44,
+    "gap": 1,
+    "weight": 4,
+    "peersAhead": 11,
+    "current": {
+     "norm": 0,
+     "raw": "0",
+     "note": "No. Coded from source text: Various Thai laws set forth foreign-ownership restrictions in certain sectors... The FBA details the types of business activities reserved for Thai nationals. Foreign investment in such businesses must comprise less than 50 percent ",
+     "src": "https://www.state.gov/reports/2025-investment-climate-statements/thailand",
+     "ver": "Unverified"
+    },
+    "model": "ID",
+    "modelFact": {
+     "norm": 1,
+     "raw": "1",
+     "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
+     "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+     "ver": "Unverified"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "VN",
+      "name": "Vietnam",
+      "norm": 0.5,
+      "raw": "0.5",
+      "note": "Partial. Coded from source text: Vietnam has some statutory restrictions on foreign investment, including FOLs or requirements for joint partnerships... Regulations introduced in March 2021 identified 25 business lines in which foreigners are prohibited to inv",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/vietnam",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ID",
+      "name": "Indonesia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MY",
+      "name": "Malaysia",
+      "norm": 0.5,
+      "raw": "0.5",
+      "note": "Partial. Coded from source text: there continue to exist requirements for local equity participation within specific sectors... this limitation most commonly manifests as a 70-30 equity split between foreign investors (maximum 70 percent) and bumiputera entiti",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/malaysia",
+      "ver": "Unverified"
+     },
+     {
+      "code": "PH",
+      "name": "Philippines",
+      "norm": 0.5,
+      "raw": "0.5",
+      "note": "Partial. Coded from source text: The Philippines' Foreign Investment Negative List (FINL) outlines sectors in which foreign investment is restricted.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/philippines",
+      "ver": "Unverified"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
+      "ver": "Unverified"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting ",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
+      "ver": "Unverified"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
+      "ver": "Unverified"
+     },
+     {
+      "code": "GE",
+      "name": "Georgia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
+      "ver": "Unverified"
+     },
+     {
+      "code": "MX",
+      "name": "Mexico",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Certain professional and technical services, development banks, and the land transportation of passengers, tourists, and cargo (not including courier and parcel services) are reserved entirely for Mexican nationals. Reserved sector",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+      "ver": "Unverified"
+     },
+     {
+      "code": "CO",
+      "name": "Colombia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restric",
+      "src": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
+      "ver": "Unverified"
+     },
+     {
+      "code": "CR",
+      "name": "Costa Rica",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Costa Rica recognizes and encourages the right of foreign and domestic private entities to establish and own business enterprises and engage in most forms of remunerative activity. The exceptions are in sectors that are reserved fo",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/costa-rica",
+      "ver": "Unverified"
+     }
+    ]
+   },
    {
     "factor": "long_stay",
     "name": "Long Stay or Residence Path",

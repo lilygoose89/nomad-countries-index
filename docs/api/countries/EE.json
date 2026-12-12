@@ -4,21 +4,21 @@
  "name": "Estonia",
  "region": "Europe",
  "score": {
-  "score": 71,
-  "coverage": 80
+  "score": 70,
+  "coverage": 81
  },
  "goalScores": {
   "tax": {
-   "score": 71,
+   "score": 72,
    "coverage": 86
   },
   "tourism": {
-   "score": 73,
-   "coverage": 68
+   "score": 66,
+   "coverage": 70
   },
   "startups": {
-   "score": 70,
-   "coverage": 86
+   "score": 71,
+   "coverage": 88
   }
  },
  "factors": [
@@ -235,6 +235,30 @@
    "normalised": 0.611764705882353,
    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
    "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "foreign_ownership",
+   "name": "100% Foreign Ownership Generally Allowed",
+   "type": "changeable",
+   "category": "business",
+   "raw": "1",
+   "normalised": 1,
+   "note": "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
+   "source": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "nonstop_destinations",
+   "name": "Nonstop Destinations from Main Airport",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "58",
+   "normalised": 0.009852216748768473,
+   "note": "TLL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+   "source": "https://en.wikipedia.org/wiki/Tallinn_Airport",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   }

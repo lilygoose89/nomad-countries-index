@@ -4,21 +4,21 @@
  "name": "Colombia",
  "region": "Latin America",
  "score": {
-  "score": 56,
-  "coverage": 84
+  "score": 57,
+  "coverage": 85
  },
  "goalScores": {
   "tax": {
-   "score": 51,
+   "score": 54,
    "coverage": 86
   },
   "tourism": {
-   "score": 60,
-   "coverage": 80
+   "score": 57,
+   "coverage": 81
   },
   "startups": {
-   "score": 57,
-   "coverage": 86
+   "score": 60,
+   "coverage": 88
   }
  },
  "factors": [
@@ -235,6 +235,30 @@
    "normalised": 0.08235294117647059,
    "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
    "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "foreign_ownership",
+   "name": "100% Foreign Ownership Generally Allowed",
+   "type": "changeable",
+   "category": "business",
+   "raw": "1",
+   "normalised": 1,
+   "note": "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restric",
+   "source": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
+   "verification": "Unverified",
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "key": "nonstop_destinations",
+   "name": "Nonstop Destinations from Main Airport",
+   "type": "fixed",
+   "category": "lifestyle",
+   "raw": "116",
+   "normalised": 0.2955665024630542,
+   "note": "BOG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+   "source": "https://en.wikipedia.org/wiki/El_Dorado_International_Airport",
    "verification": "Unverified",
    "lastChecked": "2026-12-12"
   }
