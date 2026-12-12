@@ -7,10 +7,11 @@ export const submitVote = mutation({
   handler: async (ctx, { weights, goal }) => {
     const clean: Record<string, number> = {};
     for (const [k, x] of Object.entries(weights)) {
-      if (!LEVERS.includes(k)) throw new Error("Unknown factor: " + k);
+      if (!/^[a-z0-9_]{1,40}$/.test(k)) throw new Error("Bad factor key: " + k);
       if (typeof x !== "number" || !Number.isFinite(x) || x < 0 || x > 100) throw new Error("Weight out of range 0-100: " + k);
       clean[k] = x;
     }
+    if (Object.keys(clean).length > 60) throw new Error("Too many factors");
     if (Object.keys(clean).length === 0) throw new Error("No weights");
     return await ctx.db.insert("votes", { weights: clean, goal: (goal ?? "all").slice(0, 40), createdAt: Date.now() });
   },
