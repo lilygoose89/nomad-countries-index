@@ -4,12 +4,12 @@
  "name": "Mexico",
  "region": "Latin America",
  "score": {
-  "score": 50,
+  "score": 43,
   "coverage": 74
  },
  "goalScores": {
   "tax": {
-   "score": 53,
+   "score": 46,
    "coverage": 68
   },
   "tourism": {
@@ -17,7 +17,7 @@
    "coverage": 74
   },
   "startups": {
-   "score": 52,
+   "score": 40,
    "coverage": 78
   }
  },
@@ -243,11 +243,11 @@
    "name": "100% Foreign Ownership Generally Allowed",
    "type": "changeable",
    "category": "business",
-   "raw": "1",
-   "normalised": 1,
-   "note": "Yes. Coded from source text: Certain professional and technical services, development banks, and the land transportation of passengers, tourists, and cargo (not including courier and parcel services) are reserved entirely for Mexican nationals. Reserved sector",
+   "raw": "0.5",
+   "normalised": 0,
+   "note": "Partial. Read in the 2025 Investment Climate Statement: certain professional and technical services, development banks and land transportation of passengers and cargo are reserved entirely for Mexican nationals.",
    "source": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
-   "verification": "Unverified",
+   "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
@@ -285,6 +285,86 @@
  ],
  "topChanges": {
   "ranked": [
+   {
+    "factor": "foreign_ownership",
+    "name": "100% Foreign Ownership Generally Allowed",
+    "priority": 24,
+    "gap": 1,
+    "weight": 4,
+    "peersAhead": 6,
+    "current": {
+     "norm": 0,
+     "raw": "0.5",
+     "note": "Partial. Read in the 2025 Investment Climate Statement: certain professional and technical services, development banks and land transportation of passengers and cargo are reserved entirely for Mexican nationals.",
+     "src": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+     "ver": "Checked"
+    },
+    "model": "ID",
+    "modelFact": {
+     "norm": 1,
+     "raw": "1",
+     "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
+     "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+     "ver": "Checked"
+    },
+    "timeline": null,
+    "evidence": [
+     {
+      "code": "ID",
+      "name": "Indonesia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+      "ver": "Checked"
+     },
+     {
+      "code": "PT",
+      "name": "Portugal",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
+      "ver": "Checked"
+     },
+     {
+      "code": "ES",
+      "name": "Spain",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting ",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
+      "ver": "Checked"
+     },
+     {
+      "code": "EE",
+      "name": "Estonia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
+      "ver": "Checked"
+     },
+     {
+      "code": "GE",
+      "name": "Georgia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
+      "src": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
+      "ver": "Checked"
+     },
+     {
+      "code": "CO",
+      "name": "Colombia",
+      "norm": 1,
+      "raw": "1",
+      "note": "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restric",
+      "src": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
+      "ver": "Checked"
+     }
+    ]
+   },
    {
     "factor": "long_stay",
     "name": "Long Stay or Residence Path",

@@ -87,3 +87,8 @@ main section.wrap+section.wrap{margin-top:8px}
 @media(max-width:820px){.lgrid,.roles{grid-template-columns:1fr}.gb{grid-template-columns:120px 1fr 64px}.people{columns:1}}
 
 @media(max-width:820px){.sl.big{grid-template-columns:1fr;gap:4px}.sl.big b{text-align:left}}
+
+.ns{display:block;font-style:normal;font-size:12px;color:var(--muted);font-weight:400}.subh{margin:20px 0 4px;font-size:18px;border-top:2px solid var(--ink);padding-top:12px}
+.rform textarea{display:block;width:100%;font:16px var(--sans);padding:12px;border:1px solid var(--ink);background:#fff;margin-top:6px;border-radius:0}
+.why{border-top:2px solid var(--ink);margin-top:32px;padding-top:8px;font-size:15px}
+.mylink{display:flex;gap:8px}.mylink input{flex:1;font:14px var(--sans);padding:10px;border:1px solid var(--ink);background:#fff;border-radius:0;min-width:0}#savebox{border-top:2px solid var(--ink);margin-top:28px;padding-top:12px}

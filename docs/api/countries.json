@@ -53,12 +53,12 @@
    "name": "Vietnam",
    "region": "Southeast Asia",
    "score": {
-    "score": 57,
+    "score": 53,
     "coverage": 65
    },
    "goalScores": {
     "tax": {
-     "score": 60,
+     "score": 57,
      "coverage": 59
     },
     "tourism": {
@@ -66,7 +66,7 @@
      "coverage": 67
     },
     "startups": {
-     "score": 57,
+     "score": 50,
      "coverage": 69
     }
    },
@@ -101,12 +101,12 @@
    "name": "Malaysia",
    "region": "Southeast Asia",
    "score": {
-    "score": 69,
+    "score": 66,
     "coverage": 88
    },
    "goalScores": {
     "tax": {
-     "score": 76,
+     "score": 73,
      "coverage": 86
     },
     "tourism": {
@@ -114,7 +114,7 @@
      "coverage": 89
     },
     "startups": {
-     "score": 67,
+     "score": 61,
      "coverage": 88
     }
    },
@@ -125,12 +125,12 @@
    "name": "Philippines",
    "region": "Southeast Asia",
    "score": {
-    "score": 50,
+    "score": 46,
     "coverage": 72
    },
    "goalScores": {
     "tax": {
-     "score": 47,
+     "score": 43,
      "coverage": 64
     },
     "tourism": {
@@ -138,7 +138,7 @@
      "coverage": 74
     },
     "startups": {
-     "score": 50,
+     "score": 44,
      "coverage": 75
     }
    },
@@ -245,12 +245,12 @@
    "name": "Mexico",
    "region": "Latin America",
    "score": {
-    "score": 50,
+    "score": 43,
     "coverage": 74
    },
    "goalScores": {
     "tax": {
-     "score": 53,
+     "score": 46,
      "coverage": 68
     },
     "tourism": {
@@ -258,7 +258,7 @@
      "coverage": 74
     },
     "startups": {
-     "score": 52,
+     "score": 40,
      "coverage": 78
     }
    },
@@ -293,12 +293,12 @@
    "name": "Costa Rica",
    "region": "Latin America",
    "score": {
-    "score": 48,
+    "score": 41,
     "coverage": 75
    },
    "goalScores": {
     "tax": {
-     "score": 50,
+     "score": 45,
      "coverage": 82
     },
     "tourism": {
@@ -306,7 +306,7 @@
      "coverage": 70
     },
     "startups": {
-     "score": 47,
+     "score": 35,
      "coverage": 75
     }
    },

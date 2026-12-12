@@ -4,12 +4,12 @@
  "name": "Vietnam",
  "region": "Southeast Asia",
  "score": {
-  "score": 57,
+  "score": 53,
   "coverage": 65
  },
  "goalScores": {
   "tax": {
-   "score": 60,
+   "score": 57,
    "coverage": 59
   },
   "tourism": {
@@ -17,7 +17,7 @@
    "coverage": 67
   },
   "startups": {
-   "score": 57,
+   "score": 50,
    "coverage": 69
   }
  },
@@ -244,10 +244,10 @@
    "type": "changeable",
    "category": "business",
    "raw": "0.5",
-   "normalised": 0.5,
+   "normalised": 0,
    "note": "Partial. Coded from source text: Vietnam has some statutory restrictions on foreign investment, including FOLs or requirements for joint partnerships... Regulations introduced in March 2021 identified 25 business lines in which foreigners are prohibited to inv",
    "source": "https://www.state.gov/reports/2025-investment-climate-statements/vietnam",
-   "verification": "Unverified",
+   "verification": "Checked",
    "lastChecked": "2026-12-12"
   },
   {
@@ -288,16 +288,16 @@
    {
     "factor": "foreign_ownership",
     "name": "100% Foreign Ownership Generally Allowed",
-    "priority": 16,
-    "gap": 0.5,
+    "priority": 24,
+    "gap": 1,
     "weight": 4,
-    "peersAhead": 8,
+    "peersAhead": 6,
     "current": {
-     "norm": 0.5,
+     "norm": 0,
      "raw": "0.5",
      "note": "Partial. Coded from source text: Vietnam has some statutory restrictions on foreign investment, including FOLs or requirements for joint partnerships... Regulations introduced in March 2021 identified 25 business lines in which foreigners are prohibited to inv",
      "src": "https://www.state.gov/reports/2025-investment-climate-statements/vietnam",
-     "ver": "Unverified"
+     "ver": "Checked"
     },
     "model": "ID",
     "modelFact": {
@@ -305,7 +305,7 @@
      "raw": "1",
      "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
      "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
-     "ver": "Unverified"
+     "ver": "Checked"
     },
     "timeline": null,
     "evidence": [
@@ -316,7 +316,7 @@
       "raw": "1",
       "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now,",
       "src": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
-      "ver": "Unverified"
+      "ver": "Checked"
      },
      {
       "code": "PT",
@@ -325,7 +325,7 @@
       "raw": "1",
       "note": "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
       "src": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
-      "ver": "Unverified"
+      "ver": "Checked"
      },
      {
       "code": "ES",
@@ -334,7 +334,7 @@
       "raw": "1",
       "note": "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting ",
       "src": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
-      "ver": "Unverified"
+      "ver": "Checked"
      },
      {
       "code": "EE",
@@ -343,7 +343,7 @@
       "raw": "1",
       "note": "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
       "src": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
-      "ver": "Unverified"
+      "ver": "Checked"
      },
      {
       "code": "GE",
@@ -352,16 +352,7 @@
       "raw": "1",
       "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
       "src": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
-      "ver": "Unverified"
-     },
-     {
-      "code": "MX",
-      "name": "Mexico",
-      "norm": 1,
-      "raw": "1",
-      "note": "Yes. Coded from source text: Certain professional and technical services, development banks, and the land transportation of passengers, tourists, and cargo (not including courier and parcel services) are reserved entirely for Mexican nationals. Reserved sector",
-      "src": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
-      "ver": "Unverified"
+      "ver": "Checked"
      },
      {
       "code": "CO",
@@ -370,16 +361,7 @@
       "raw": "1",
       "note": "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restric",
       "src": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
-      "ver": "Unverified"
-     },
-     {
-      "code": "CR",
-      "name": "Costa Rica",
-      "norm": 1,
-      "raw": "1",
-      "note": "Yes. Coded from source text: Costa Rica recognizes and encourages the right of foreign and domestic private entities to establish and own business enterprises and engage in most forms of remunerative activity. The exceptions are in sectors that are reserved fo",
-      "src": "https://www.state.gov/reports/2025-investment-climate-statements/costa-rica",
-      "ver": "Unverified"
+      "ver": "Checked"
      }
     ]
    },
